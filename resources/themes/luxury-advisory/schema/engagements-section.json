@@ -1,0 +1,168 @@
+{
+ "label": "Engagements",
+ "id": null,
+ "pages": [
+  "home"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t5",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t6",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Text",
+     "tag": "div"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "a1",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t7",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "t8",
+   "kind": "text",
+   "label": "Label",
+   "tag": "span"
+  },
+  {
+   "k": "t9",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t10",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t11",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "g2",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Text",
+     "tag": "div"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "a2",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t12",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "t13",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t14",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t15",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "g3",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Text",
+     "tag": "div"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "a3",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t16",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  }
+ ]
+}

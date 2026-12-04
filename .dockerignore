@@ -1,0 +1,13 @@
+.env
+node_modules
+vendor
+public/build
+public/storage
+storage/logs/*.log
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/app/public/media
+bootstrap/cache/*.php
+database/*.sqlite
+.phpunit.result.cache

@@ -1,0 +1,79 @@
+{
+ "label": "Page header",
+ "id": "top",
+ "pages": [
+  "about",
+  "blog",
+  "contact",
+  "portfolio",
+  "post",
+  "service",
+  "services",
+  "team"
+ ],
+ "fields": [
+  {
+   "k": "a1",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Label",
+   "tag": "span"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Label",
+     "tag": "span"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "span"
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "span"
+  },
+  {
+   "k": "t5",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "a2",
+   "kind": "image",
+   "label": "Image",
+   "tag": "img"
+  },
+  {
+   "k": "a3",
+   "kind": "alt",
+   "label": "Image alt text",
+   "tag": "img"
+  }
+ ]
+}

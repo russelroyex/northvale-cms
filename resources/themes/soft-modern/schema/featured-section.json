@@ -1,0 +1,51 @@
+{
+ "label": "Featured",
+ "id": "featured",
+ "pages": [
+  "blog"
+ ],
+ "fields": [
+  {
+   "k": "a1",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "a2",
+   "kind": "image",
+   "label": "Image",
+   "tag": "img"
+  },
+  {
+   "k": "a3",
+   "kind": "alt",
+   "label": "Image alt text",
+   "tag": "img"
+  },
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "span"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Link text",
+   "tag": "div"
+  },
+  {
+   "k": "t3",
+   "kind": "textarea",
+   "label": "Link text",
+   "tag": "p"
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "span"
+  }
+ ]
+}

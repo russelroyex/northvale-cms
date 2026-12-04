@@ -1,0 +1,35 @@
+{
+ "label": "Header",
+ "fields": [
+  {
+   "k": "a1",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "span"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "span"
+  },
+  {
+   "k": "a2",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  }
+ ]
+}

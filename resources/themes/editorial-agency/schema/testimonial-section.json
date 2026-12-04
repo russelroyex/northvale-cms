@@ -1,0 +1,72 @@
+{
+ "label": "Testimonial",
+ "id": "voices",
+ "pages": [
+  "home"
+ ],
+ "fields": [
+  {
+   "k": "a1",
+   "kind": "image",
+   "label": "Image",
+   "tag": "img"
+  },
+  {
+   "k": "a2",
+   "kind": "alt",
+   "label": "Image alt text",
+   "tag": "img"
+  },
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Label",
+   "tag": "div"
+  },
+  {
+   "k": "t2",
+   "kind": "textarea",
+   "label": "Quote",
+   "tag": "blockquote"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Quote",
+   "tag": "span"
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t5",
+   "kind": "text",
+   "label": "Label",
+   "tag": "div"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Number",
+     "tag": "div"
+    },
+    {
+     "k": "t2",
+     "kind": "text",
+     "label": "Text",
+     "tag": "div"
+    }
+   ],
+   "min": 0
+  }
+ ]
+}

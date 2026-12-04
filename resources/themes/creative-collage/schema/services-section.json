@@ -1,0 +1,126 @@
+{
+ "label": "Services",
+ "id": "services",
+ "pages": [
+  "home"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "a1",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "a2",
+   "kind": "image",
+   "label": "Image",
+   "tag": "img"
+  },
+  {
+   "k": "a3",
+   "kind": "alt",
+   "label": "Image alt text",
+   "tag": "img"
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "div"
+  },
+  {
+   "k": "t5",
+   "kind": "textarea",
+   "label": "Link text",
+   "tag": "p"
+  },
+  {
+   "k": "t6",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "span"
+  },
+  {
+   "k": "a4",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t7",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "div"
+  },
+  {
+   "k": "t8",
+   "kind": "textarea",
+   "label": "Link text",
+   "tag": "p"
+  },
+  {
+   "k": "a5",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t9",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "div"
+  },
+  {
+   "k": "t10",
+   "kind": "textarea",
+   "label": "Link text",
+   "tag": "p"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Links",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "a1",
+     "kind": "link",
+     "label": "Link URL",
+     "tag": "a"
+    },
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "div"
+    },
+    {
+     "k": "t2",
+     "kind": "textarea",
+     "label": "Link text",
+     "tag": "p"
+    }
+   ],
+   "min": 0
+  }
+ ]
+}

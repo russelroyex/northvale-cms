@@ -1,0 +1,102 @@
+{
+ "label": "Clients",
+ "id": null,
+ "pages": [
+  "home"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "a1",
+   "kind": "image",
+   "label": "Image",
+   "tag": "img"
+  },
+  {
+   "k": "a2",
+   "kind": "alt",
+   "label": "Image alt text",
+   "tag": "img"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Images",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "a1",
+     "kind": "image",
+     "label": "Image",
+     "tag": "img"
+    },
+    {
+     "k": "a2",
+     "kind": "alt",
+     "label": "Image alt text",
+     "tag": "img"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Bold text",
+   "tag": "b"
+  },
+  {
+   "k": "t5",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "g2",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Text",
+     "tag": "span"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "g3",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Text",
+     "tag": "span"
+    }
+   ],
+   "min": 0
+  }
+ ]
+}

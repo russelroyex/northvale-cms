@@ -1,0 +1,120 @@
+{
+ "label": "Article",
+ "id": "article",
+ "pages": [
+  "post"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h3"
+  },
+  {
+   "k": "t3",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h3"
+  },
+  {
+   "k": "t5",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "t6",
+   "kind": "textarea",
+   "label": "Quote",
+   "tag": "blockquote"
+  },
+  {
+   "k": "t7",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h3"
+  },
+  {
+   "k": "t8",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "List items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "List item",
+     "tag": "li"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "t9",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h3"
+  },
+  {
+   "k": "t10",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "t11",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h3"
+  },
+  {
+   "k": "t12",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "a1",
+   "kind": "image",
+   "label": "Image",
+   "tag": "img"
+  },
+  {
+   "k": "a2",
+   "kind": "alt",
+   "label": "Image alt text",
+   "tag": "img"
+  },
+  {
+   "k": "t13",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t14",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "div"
+  }
+ ]
+}

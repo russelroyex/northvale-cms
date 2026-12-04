@@ -1,0 +1,17 @@
+{
+    "min read": "دقائق للقراءة",
+    "Featured": "مميز",
+    "Services": "الخدمات",
+    "By :name": "بقلم :name",
+    "By :name, :role": "بقلم :name، :role",
+    "Newer": "الأحدث",
+    "Older": "الأقدم",
+    "Please enter your name.": "يرجى إدخال اسمك.",
+    "Please enter your email address.": "يرجى إدخال بريدك الإلكتروني.",
+    "Please enter a valid email address.": "يرجى إدخال بريد إلكتروني صالح.",
+    "Please enter a valid phone number.": "يرجى إدخال رقم هاتف صالح.",
+    "We could not verify the request. Please try again.": "تعذّر التحقق من الطلب. يرجى المحاولة مرة أخرى.",
+    "Too many attempts. Please wait a minute and try again.": "محاولات كثيرة. يرجى الانتظار دقيقة ثم المحاولة مرة أخرى.",
+    "Something went wrong. Please try again.": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+    "LAST UPDATED": "آخر تحديث"
+}

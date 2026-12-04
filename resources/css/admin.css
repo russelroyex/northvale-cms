@@ -1,0 +1,123 @@
+@import "tailwindcss";
+@source "../views/admin";
+@source "../views/livewire";
+@source "../views/components";
+@source "../../app/Livewire";
+
+@font-face { font-family: "Schibsted Grotesk"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("/admin-assets/fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2-variations"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Schibsted Grotesk"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("/admin-assets/fonts/schibsted-grotesk-latin-ext-wght-normal.woff2") format("woff2-variations"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "DM Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("/admin-assets/fonts/dm-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url("/admin-assets/fonts/dm-mono-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Newsreader"; font-style: italic; font-weight: 200 800; font-display: swap; src: url("/admin-assets/fonts/newsreader-latin-opsz-italic.woff2") format("woff2-variations"); }
+
+/* NorthVale Partners design tokens — extracted from the logo */
+@theme {
+  --font-sans: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Newsreader", Georgia, serif;
+
+  --color-ink: #0B1320;
+  --color-ink-2: #121C2C;
+  --color-navy: #1B3150;
+  --color-navy-600: #22406A;
+  --color-navy-500: #2E5283;
+  --color-navy-100: #DCE3EE;
+  --color-navy-50: #EEF2F7;
+  --color-gold: #D4A24C;
+  --color-gold-light: #F2CF7A;
+  --color-gold-dark: #C8902F;
+  --color-gold-50: #FBF4E6;
+  --color-gold-100: #F5E6C6;
+  --color-paper: #F2F0EA;
+  --color-canvas: #F6F4EF;
+  --color-line: #E6E3DA;
+  --color-line-2: #D9D5CA;
+  --color-muted: #6B7584;
+  --color-muted-2: #8C95A3;
+  --color-success: #2F7D5B;
+  --color-success-50: #E8F3EC;
+  --color-danger: #B4412F;
+  --color-danger-50: #F8E9E6;
+  --color-warning: #A86B12;
+  --color-warning-50: #FBF0DC;
+  --radius-card: 14px;
+  --shadow-card: 0 1px 2px rgba(11, 19, 32, .04), 0 1px 1px rgba(11, 19, 32, .03);
+  --shadow-pop: 0 12px 40px -8px rgba(11, 19, 32, .22), 0 2px 6px rgba(11, 19, 32, .08);
+}
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; }
+  body { @apply bg-canvas text-ink font-sans; font-feature-settings: "ss01"; }
+  [x-cloak] { display: none !important; }
+  ::selection { background: var(--color-gold-100); }
+  :focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
+}
+
+@layer components {
+  .eyebrow { @apply font-mono text-[11px] uppercase tracking-[.14em] text-muted; }
+  .card { @apply bg-white border border-line rounded-[var(--radius-card)] shadow-[var(--shadow-card)]; }
+  .card-head { @apply flex items-center justify-between gap-3 px-5 py-4 border-b border-line; }
+  .card-title { @apply text-[15px] font-semibold text-ink; }
+  .card-body { @apply p-5; }
+
+  .btn { @apply inline-flex items-center justify-center gap-2 h-9 px-3.5 rounded-lg text-sm font-medium whitespace-nowrap transition-colors disabled:opacity-50 disabled:pointer-events-none cursor-pointer select-none; }
+  .btn svg { @apply size-4 shrink-0; }
+  .btn-primary { @apply bg-navy text-white hover:bg-navy-600 shadow-sm; }
+  .btn-gold { @apply bg-gold text-ink hover:bg-gold-light shadow-sm; }
+  .btn-secondary { @apply bg-white text-ink border border-line-2 hover:bg-paper; }
+  .btn-ghost { @apply text-ink/80 hover:bg-ink/5 hover:text-ink; }
+  .btn-danger { @apply bg-white text-danger border border-danger/30 hover:bg-danger-50; }
+  .btn-sm { @apply h-8 px-2.5 text-[13px]; }
+  .btn-icon { @apply h-8 w-8 px-0; }
+
+  .label { @apply block text-[13px] font-medium text-ink mb-1.5; }
+  .hint { @apply text-xs text-muted mt-1.5; }
+  .input { @apply block w-full h-10 rounded-lg border border-line-2 bg-white px-3 text-sm text-ink placeholder:text-muted-2 shadow-[inset_0_1px_1px_rgba(11,19,32,.03)] focus:border-navy-500 focus:ring-4 focus:ring-navy-500/10 focus:outline-none transition; }
+  textarea.input { @apply h-auto py-2.5 leading-relaxed; }
+  select.input { @apply pr-8; }
+  .input-error { @apply border-danger focus:border-danger focus:ring-danger/10; }
+  .error { @apply text-xs text-danger mt-1.5; }
+  .checkbox { @apply size-4 rounded border-line-2 text-navy focus:ring-navy-500/20; }
+
+  .badge { @apply inline-flex items-center gap-1 h-6 px-2 rounded-full text-xs font-medium whitespace-nowrap; }
+  .badge-new { @apply bg-gold-50 text-gold-dark ring-1 ring-gold/30; }
+  .badge-progress { @apply bg-navy-50 text-navy ring-1 ring-navy-100; }
+  .badge-done { @apply bg-success-50 text-success ring-1 ring-success/20; }
+  .badge-muted { @apply bg-ink/5 text-muted; }
+  .badge-danger { @apply bg-danger-50 text-danger ring-1 ring-danger/20; }
+  .badge-warn { @apply bg-warning-50 text-warning ring-1 ring-warning/20; }
+
+  .table { @apply w-full text-sm; }
+  .table th { @apply text-left font-mono text-[11px] uppercase tracking-[.12em] text-muted font-normal px-4 py-3 border-b border-line bg-paper/50; }
+  .table td { @apply px-4 py-3 border-b border-line/70 align-middle; }
+  .table tbody tr:hover { @apply bg-paper/40; }
+
+  .tab { @apply px-3 h-9 inline-flex items-center gap-2 text-sm font-medium text-muted border-b-2 border-transparent -mb-px hover:text-ink transition-colors; }
+  .tab-active { @apply text-ink border-gold; }
+
+  .nav-item { @apply relative flex items-center gap-3 h-9 px-3 rounded-lg text-[14px] text-[#C9D0DA] hover:text-white hover:bg-white/5 transition-colors; }
+  .nav-item svg { @apply size-[18px] shrink-0 opacity-80; }
+  .nav-item-active { @apply text-white bg-gold/[.12]; }
+  .nav-item-active::before { content: ""; @apply absolute -left-3 top-2 bottom-2 w-[3px] rounded-r bg-gold; }
+  .nav-item-active svg { @apply opacity-100 text-gold-light; }
+  .nav-group { @apply px-3 pt-5 pb-2 font-mono text-[10.5px] uppercase tracking-[.18em] text-[#7D8797]; }
+
+  .kpi { @apply bg-white border border-line rounded-[var(--radius-card)] shadow-[var(--shadow-card)] p-5 flex flex-col gap-3; }
+  .kpi-value { @apply text-[30px] leading-none font-semibold tracking-tight text-ink; }
+
+  .prose-editor { @apply min-h-[420px] px-6 py-5 text-[15.5px] leading-[1.7] text-ink focus:outline-none; }
+  .prose-editor p { @apply mb-4; }
+  .prose-editor h2 { @apply text-2xl font-semibold mt-8 mb-3 tracking-tight; }
+  .prose-editor h3 { @apply text-xl font-semibold mt-6 mb-2; }
+  .prose-editor ul { @apply list-disc pl-6 mb-4; }
+  .prose-editor ol { @apply list-decimal pl-6 mb-4; }
+  .prose-editor ul.nv-stats { @apply list-none pl-0 grid grid-cols-3 gap-3; }
+  .prose-editor ul.nv-stats li { @apply border border-line rounded-lg p-3 text-sm text-muted; }
+  .prose-editor ul.nv-stats li strong { @apply block text-2xl text-ink font-semibold mb-1; }
+  .prose-editor blockquote { @apply border-l-[3px] border-gold pl-4 my-6 font-serif italic text-xl text-ink/85; }
+  .prose-editor blockquote cite { @apply block not-italic font-mono text-[11px] uppercase tracking-[.12em] text-muted mt-2; }
+  .prose-editor img { @apply rounded-lg my-4 max-w-full; }
+  .prose-editor figure figcaption { @apply font-mono text-[11px] uppercase tracking-[.12em] text-muted; }
+  .prose-editor a { @apply text-navy-500 underline underline-offset-2; }
+  .prose-editor p.is-editor-empty:first-child::before { content: attr(data-placeholder); @apply text-muted-2 float-left h-0 pointer-events-none; }
+}

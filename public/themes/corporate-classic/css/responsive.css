@@ -1,0 +1,38 @@
+/* Generated from the per-page inline rules of the source HTML. Ids are derived from the rule itself, so a
+   section keeps its responsive behaviour on any page it is placed on. */
+.nv-scrolled [data-h="h52f390e"]{color:rgb(11, 19, 32) !important}
+.nv-scrolled [data-h="h8deb438"]{border:1px solid rgba(11, 19, 32, 0.2) !important;color:rgb(11, 19, 32) !important}
+.nv-scrolled [data-h="h9fd9e16"]{background:rgba(255, 255, 255, 0.92) !important;border-bottom:1px solid rgba(11, 19, 32, 0.1) !important;color:rgb(11, 19, 32) !important;backdrop-filter:blur(16px) !important}
+.nv-scrolled [data-h="hc79dbd8"]{padding:14px clamp(20px, 3.4vw, 64px) !important}
+@media (max-width:900px){
+[data-r="r13d9654"]{min-height:calc(3.05 * clamp(48px, 7.4vw, 136px)) !important}
+[data-r="r256be49"]{position:relative !important;height:auto !important;padding:96px 0px !important}
+[data-r="r2625f19"]{width:60% !important}
+[data-r="r36fcf0e"]{aspect-ratio:4 / 3 !important}
+[data-r="r41d7a71"]{width:min(84vw, 420px) !important;height:520px !important}
+[data-r="r43ce348"]{width:82% !important}
+[data-r="r450d551"]{min-height:360px !important}
+[data-r="r45eb49d"]{min-height:max(100svh, 720px) !important}
+[data-r="r551e654"]{width:min(84vw, 420px) !important}
+[data-r="r59a8b2e"]{transform:translate3d(0px, 135px, 0px) !important}
+[data-r="r60a7ea9"]{min-height:280px !important}
+[data-r="r61bf028"]{display:none!important}
+[data-r="r6371fcc"]{grid-template-columns:repeat(3, minmax(0px, 1fr)) !important}
+[data-r="r737543e"]{height:auto !important}
+[data-r="r7cb49b8"]{min-height:auto !important}
+[data-r="r87f490e"]{position:relative !important}
+[data-r="r889e711"]{overflow-x:auto !important;max-width:100vw !important;transform:none !important}
+[data-r="r8a0d45e"]{width:min(70vw, 320px) !important;height:520px !important}
+[data-r="r9f91d7a"]{width:76% !important}
+[data-r="ra0dde47"]{width:94% !important}
+[data-r="ra14e664"]{grid-column:span 1 !important}
+[data-r="rb31da28"]{position:relative !important;grid-template-columns:1fr !important;min-height:auto !important}
+[data-r="rb585809"]{padding:120px clamp(20px, 3.4vw, 64px) 28px !important}
+[data-r="rba7fa3d"]{width:75.8088% !important}
+[data-r="rbae4669"]{width:93.7636% !important}
+[data-r="rbb9f687"]{width:81.7937% !important}
+[data-r="rdfa6d9e"]{grid-template-columns:1fr !important}
+[data-r="re4393f6"]{height:440px !important}
+[data-r="rf8b71f3"]{width:59.8491% !important}
+[data-r="rfd06f36"]{gap:16px !important}
+}

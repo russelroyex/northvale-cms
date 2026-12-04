@@ -1,0 +1,5 @@
+<section class="portfolio-section" data-screen-label="Portfolio" id="work">
+<div class="portfolio__div">
+<div class="portfolio__div-2 nv-reveal" data-reveal="" style="--nv-d: 0.08s;"><div><div class="portfolio__div-3"><span class="portfolio__span"></span>{{ $c['t1'] ?? '' }}</div><h2 class="portfolio__h2">{{ $c['t2'] ?? '' }} <span class="portfolio__span-2">{{ $c['t3'] ?? '' }}</span></h2></div><a class="portfolio__a" href="{{ $c['a1'] ?? '' }}">{{ $c['t4'] ?? '' }}</a></div>
+<div class="portfolio__div-4">@foreach(($c['g1'] ?? []) as $g1)<a class="portfolio__a-2 nv-reveal" data-reveal="" href="{{ $g1['a1'] ?? '' }}" @if(isset($g1['v1']))style="{{ $g1['v1'] }}"@endif><img alt="{{ $g1['a3'] ?? '' }}" class="portfolio__img" src="{{ $g1['a2'] ?? '' }}"/><div class="portfolio__div-5"></div><span class="portfolio__span-3">{{ $g1['t1'] ?? '' }}</span><div class="portfolio__div-6"><div><div class="portfolio__div-7">{{ $g1['t2'] ?? '' }}</div><div class="portfolio__div-8">{{ $g1['t3'] ?? '' }}</div></div><span class="portfolio__span-4"><span data-arrow="">↗</span></span></div></a>@endforeach</div>
+</div></section>

@@ -1,0 +1,102 @@
+{
+ "label": "About",
+ "id": "about",
+ "pages": [
+  "home"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "t4",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Number",
+     "tag": "div"
+    },
+    {
+     "k": "t2",
+     "kind": "text",
+     "label": "Text",
+     "tag": "div"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "a1",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t5",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "a2",
+   "kind": "image",
+   "label": "Image",
+   "tag": "img"
+  },
+  {
+   "k": "a3",
+   "kind": "alt",
+   "label": "Image alt text",
+   "tag": "img"
+  },
+  {
+   "k": "a4",
+   "kind": "image",
+   "label": "Image",
+   "tag": "img"
+  },
+  {
+   "k": "a5",
+   "kind": "alt",
+   "label": "Image alt text",
+   "tag": "img"
+  },
+  {
+   "k": "t6",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t7",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  }
+ ]
+}

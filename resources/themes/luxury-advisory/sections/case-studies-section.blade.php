@@ -1,0 +1,8 @@
+<section class="case-studies-section" data-screen-label="Case studies" id="work">
+<div class="case-studies__div">
+<div class="case-studies__div-2 nv-reveal" data-reveal="" style="--nv-d: 0.16s;"><div><div class="case-studies__div-3"><span class="case-studies__span"></span>{{ $c['t1'] ?? '' }}</div><h2 class="case-studies__h2">{{ $c['t2'] ?? '' }} <span class="case-studies__span-2">{{ $c['t3'] ?? '' }}</span></h2></div><a class="case-studies__a" href="{{ $c['a1'] ?? '' }}">{{ $c['t4'] ?? '' }}<span data-arrow="">→</span></a></div>
+<div class="case-studies__div-4">
+<a class="case-studies__a-2 nv-reveal" data-reveal="" href="{{ $c['a2'] ?? '' }}" style="--nv-d: 0.24s;"><img alt="{{ $c['a4'] ?? '' }}" class="case-studies__img" src="{{ $c['a3'] ?? '' }}"/><div class="case-studies__div-5"></div><div class="case-studies__div-6"><span class="case-studies__span-3">{{ $c['t5'] ?? '' }}</span><div class="case-studies__div-7">{{ $c['t6'] ?? '' }}</div><div class="case-studies__div-8">{{ $c['t7'] ?? '' }}</div></div></a>
+<div class="case-studies__div-9">@foreach(($c['g1'] ?? []) as $g1)<a class="case-studies__a-3 nv-reveal" data-reveal="" href="{{ $g1['a1'] ?? '' }}" @if(isset($g1['v1']))style="{{ $g1['v1'] }}"@endif><div class="case-studies__div-10"><img alt="{{ $g1['a3'] ?? '' }}" class="case-studies__img-2" src="{{ $g1['a2'] ?? '' }}"/></div><div class="case-studies__div-11"><div class="case-studies__div-12">{{ $g1['t1'] ?? '' }}</div><div class="case-studies__div-13">{{ $g1['t2'] ?? '' }}</div><div class="case-studies__div-14">{{ $g1['t3'] ?? '' }}</div></div></a>@endforeach</div>
+</div>
+</div></section>

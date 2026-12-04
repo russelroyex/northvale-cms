@@ -1,0 +1,9 @@
+# Static landing page (served by Apache directly, without Laravel).
+DirectoryIndex index.html
+<IfModule mod_headers.c>
+    # Which sites may show this page in an iframe. Keep in line with ALLOW_FRAMING_FROM in .env, e.g.
+    #   Header always set Content-Security-Policy "frame-ancestors 'self' https://portfolio.example.com"
+    Header always unset X-Frame-Options
+    Header always set Content-Security-Policy "frame-ancestors 'self'"
+    Header always set X-Content-Type-Options "nosniff"
+</IfModule>

@@ -1,0 +1,5 @@
+<section class="testimonial-section" data-screen-label="Testimonial" id="voices">
+<div class="container testimonial__div">
+<div class="testimonial__div-2 nv-reveal" data-reveal="" style="--nv-d: 0.24s;"><div class="testimonial__div-3"><img alt="{{ $c['a2'] ?? '' }}" class="testimonial__img" src="{{ $c['a1'] ?? '' }}"/></div><div class="testimonial__div-4">“</div></div>
+<div class="nv-reveal" data-reveal=""><div class="testimonial__div-5"><span class="testimonial__span"></span>{{ $c['t1'] ?? '' }}</div><div class="testimonial__div-6">★★★★★</div><blockquote class="testimonial__blockquote">{{ $c['t2'] ?? '' }} <span class="testimonial__span-2">{{ $c['t3'] ?? '' }}</span></blockquote><div class="testimonial__div-7"><div><div class="testimonial__div-8">{{ $c['t4'] ?? '' }}</div><div class="testimonial__div-9">{{ $c['t5'] ?? '' }}</div></div><div class="testimonial__div-10">@foreach(($c['g1'] ?? []) as $g1)<div><div class="testimonial__div-11">{{ $g1['t1'] ?? '' }}</div><div class="testimonial__div-12">{{ $g1['t2'] ?? '' }}</div></div>@endforeach</div></div></div>
+</div></section>

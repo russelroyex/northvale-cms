@@ -1,0 +1,179 @@
+{
+ "label": "Policy",
+ "id": "legal",
+ "pages": [
+  "legal:cookie-policy",
+  "legal:privacy-policy",
+  "legal:terms-of-service"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Label",
+   "tag": "div"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Links",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "a1",
+     "kind": "link",
+     "label": "Link URL",
+     "tag": "a"
+    },
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "span"
+    },
+    {
+     "k": "t2",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "a"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t3",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "a1",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "t5",
+   "kind": "text",
+   "label": "Label",
+   "tag": "span"
+  },
+  {
+   "k": "t6",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "t7",
+   "kind": "text",
+   "label": "Number",
+   "tag": "span"
+  },
+  {
+   "k": "t8",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t9",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "t10",
+   "kind": "text",
+   "label": "Number",
+   "tag": "span"
+  },
+  {
+   "k": "t11",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t12",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "g2",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Text",
+     "tag": "div"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "g3",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Number",
+     "tag": "span"
+    },
+    {
+     "k": "t2",
+     "kind": "text",
+     "label": "Heading",
+     "tag": "h2"
+    },
+    {
+     "k": "t3",
+     "kind": "textarea",
+     "label": "Paragraph",
+     "tag": "p"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "g4",
+   "kind": "group",
+   "label": "Links",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "a1",
+     "kind": "link",
+     "label": "Link URL",
+     "tag": "a"
+    },
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "a"
+    }
+   ],
+   "min": 0
+  }
+ ]
+}

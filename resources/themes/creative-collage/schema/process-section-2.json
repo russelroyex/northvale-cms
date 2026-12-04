@@ -1,0 +1,75 @@
+{
+ "label": "Process 2",
+ "id": "process",
+ "pages": [
+  "services"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Label",
+   "tag": "div"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t5",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "t6",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t7",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "t8",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t9",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "t10",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t11",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  }
+ ]
+}

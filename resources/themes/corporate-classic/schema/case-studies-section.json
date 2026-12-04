@@ -1,0 +1,139 @@
+{
+ "label": "Case studies",
+ "id": "work",
+ "pages": [
+  "home",
+  "portfolio"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Label",
+   "tag": "div"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "t4",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "t5",
+   "kind": "text",
+   "label": "Label",
+   "tag": "div"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "a1",
+     "kind": "link",
+     "label": "Link URL",
+     "tag": "a"
+    },
+    {
+     "k": "a2",
+     "kind": "image",
+     "label": "Image",
+     "tag": "img"
+    },
+    {
+     "k": "a3",
+     "kind": "alt",
+     "label": "Image alt text",
+     "tag": "img"
+    },
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "span"
+    },
+    {
+     "k": "t2",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "span"
+    },
+    {
+     "k": "t3",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "div"
+    },
+    {
+     "k": "t4",
+     "kind": "textarea",
+     "label": "Link text",
+     "tag": "p"
+    },
+    {
+     "k": "t5",
+     "kind": "text",
+     "label": "Text",
+     "tag": "span"
+    },
+    {
+     "k": "t6",
+     "kind": "text",
+     "label": "Label",
+     "tag": "span"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "a1",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t6",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "span"
+  },
+  {
+   "k": "t7",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "span"
+  },
+  {
+   "k": "t8",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "span"
+  },
+  {
+   "k": "t9",
+   "kind": "text",
+   "label": "Number",
+   "tag": "span"
+  },
+  {
+   "k": "t10",
+   "kind": "text",
+   "label": "Number",
+   "tag": "span"
+  }
+ ]
+}

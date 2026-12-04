@@ -1,0 +1,67 @@
+{
+ "label": "Faq",
+ "id": "faq",
+ "pages": [
+  "contact",
+  "services"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Label",
+   "tag": "div"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "t4",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "a1",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t5",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "span"
+    },
+    {
+     "k": "t2",
+     "kind": "textarea",
+     "label": "Paragraph",
+     "tag": "p"
+    }
+   ],
+   "min": 0
+  }
+ ]
+}

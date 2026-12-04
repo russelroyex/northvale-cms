@@ -1,0 +1,10 @@
+/* Generated from the per-page inline rules of the source HTML. Ids are derived from the rule itself, so a
+   section keeps its responsive behaviour on any page it is placed on. */
+.nv-scrolled [data-h="h52f390e"]{color:rgb(11, 19, 32) !important}
+.nv-scrolled [data-h="h8deb438"]{border:1px solid rgba(11, 19, 32, 0.2) !important;color:rgb(11, 19, 32) !important}
+.nv-scrolled [data-h="h9fd9e16"]{background:rgba(255, 255, 255, 0.92) !important;border-bottom:1px solid rgba(11, 19, 32, 0.1) !important;color:rgb(11, 19, 32) !important;backdrop-filter:blur(16px) !important}
+.nv-scrolled [data-h="hf23284e"]{padding:14px clamp(20px, 3vw, 48px) !important}
+@media (max-width:900px){
+[data-r="ra14e664"]{grid-column:span 1 !important}
+[data-r="rdfa6d9e"]{grid-template-columns:1fr !important}
+}

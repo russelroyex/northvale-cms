@@ -1,0 +1,5 @@
+<section class="services-section" data-screen-label="Services" id="services">
+<div class="container">
+<div class="services__div nv-reveal" data-reveal=""><div><div class="services__div-2"><span class="services__span"></span>{{ $c['t1'] ?? '' }}</div><h2 class="services__h2">{{ $c['t2'] ?? '' }} <span class="services__span-2">{{ $c['t3'] ?? '' }}</span></h2></div><p class="services__p">{{ $c['t4'] ?? '' }}</p></div>
+<div class="services__div-3" data-r="rdfa6d9e" style="grid-template-columns: repeat(3, minmax(0px, 1fr));">@foreach(($c['g1'] ?? []) as $g1)<a class="services__a nv-reveal" data-reveal="" href="{{ $g1['a1'] ?? '' }}" @if(isset($g1['v1']))style="{{ $g1['v1'] }}"@endif><span class="services__span-3"><span class="{{ $g1['v2'] ?? '' }}"></span></span><div class="services__div-4">{{ $g1['t1'] ?? '' }}</div><p class="services__p-2">{{ $g1['t2'] ?? '' }}</p><span class="services__span-5">{{ $g1['t3'] ?? '' }} <span class="services__span-6"><span data-arrow="">↗</span></span></span></a>@endforeach</div>
+</div></section>

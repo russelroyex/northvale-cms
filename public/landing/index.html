@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="/landing/"><!-- keep: makes css/…, js/…, assets/… work at /landing and /landing/ -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Live demo · NorthVale Partners</title>
+<!--
+  Static landing page for a public live demo (optional).
+  Edit this folder freely: index.html, css/, js/, assets/. Use paths relative to this folder (css/landing.css,
+  assets/images/x.jpg). Site links: "/" = website, "/?theme=<slug>" = a design, "/admin/login" = admin panel.
+  Delete the folder to go back to the built-in overview page.
+-->
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="/?theme=default"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="nvl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2CF7A"/><stop offset="1" stop-color="#C8902F"/></linearGradient></defs><path d="M77 7 H7 V93 H93 V25" fill="none" stroke="#13243C" stroke-width="6"/><rect x="82" y="3" width="14" height="14" fill="url(#nvl)"/><rect x="23" y="24" width="15" height="56" fill="#13243C"/><rect x="62" y="24" width="15" height="56" fill="#13243C"/><polygon points="23,24 40,24 77,72 77,80 60,80 23,32" fill="url(#nvl)"/></svg><span><b>Northvale</b><small>PARTNERS</small></span></a>
+    <a class="btn btn-line" href="/admin/login" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span>Open the admin panel</span></a>
+  </header>
+
+  <section class="intro">
+    <div>
+      <h1>Six designs, one admin panel</h1>
+      <p>This is a working website and content management system for NorthVale Partners. Open any design to browse the live site, then sign in to the admin panel to change it.</p>
+    </div>
+    <div class="count" aria-hidden="true"><strong>6</strong>homepage designs</div>
+  </section>
+
+  <section class="designs" aria-label="Designs">
+    <article class="design">
+      <a class="shot" href="/?theme=corporate-classic" aria-label="View Corporate Classic">
+        <img src="assets/images/corporate-classic.jpg" alt="Corporate Classic homepage" loading="eager" width="1200" height="750">
+        <span class="tag">Active on the site</span>
+      </a>
+      <h3>Corporate Classic</h3>
+      <p>Navy and gold corporate layout with a cinematic hero slider and scroll-driven case studies.</p>
+      <div class="links">
+        <a href="/?theme=corporate-classic">View design</a>
+        <a href="/ar?theme=corporate-classic" lang="ar">النسخة العربية</a>
+      </div>
+    </article>
+    <article class="design">
+      <a class="shot" href="/?theme=editorial-agency" aria-label="View Editorial Agency">
+        <img src="assets/images/editorial-agency.jpg" alt="Editorial Agency homepage" loading="eager" width="1200" height="750">
+      </a>
+      <h3>Editorial Agency</h3>
+      <p>Bold editorial agency layout in charcoal and vermilion with arched imagery and magazine-style journal.</p>
+      <div class="links">
+        <a href="/?theme=editorial-agency">View design</a>
+        <a href="/ar?theme=editorial-agency" lang="ar">النسخة العربية</a>
+      </div>
+    </article>
+    <article class="design">
+      <a class="shot" href="/?theme=luxury-advisory" aria-label="View Luxury Advisory">
+        <img src="assets/images/luxury-advisory.jpg" alt="Luxury Advisory homepage" loading="eager" width="1200" height="750">
+      </a>
+      <h3>Luxury Advisory</h3>
+      <p>Deep emerald and antique gold luxury layout with elegant serif accents and a refined advisory tone.</p>
+      <div class="links">
+        <a href="/?theme=luxury-advisory">View design</a>
+        <a href="/ar?theme=luxury-advisory" lang="ar">النسخة العربية</a>
+      </div>
+    </article>
+    <article class="design">
+      <a class="shot" href="/?theme=swiss-studio" aria-label="View Swiss Studio">
+        <img src="assets/images/swiss-studio.jpg" alt="Swiss Studio homepage" loading="lazy" width="1200" height="750">
+      </a>
+      <h3>Swiss Studio</h3>
+      <p>Swiss-style grid in cobalt and sunflower yellow with a product-window hero and systematic layouts.</p>
+      <div class="links">
+        <a href="/?theme=swiss-studio">View design</a>
+        <a href="/ar?theme=swiss-studio" lang="ar">النسخة العربية</a>
+      </div>
+    </article>
+    <article class="design">
+      <a class="shot" href="/?theme=soft-modern" aria-label="View Soft Modern">
+        <img src="assets/images/soft-modern.jpg" alt="Soft Modern homepage" loading="lazy" width="1200" height="750">
+      </a>
+      <h3>Soft Modern</h3>
+      <p>Soft, friendly layout in plum and coral with rounded cards, gradients and result widgets.</p>
+      <div class="links">
+        <a href="/?theme=soft-modern">View design</a>
+        <a href="/ar?theme=soft-modern" lang="ar">النسخة العربية</a>
+      </div>
+    </article>
+    <article class="design">
+      <a class="shot" href="/?theme=creative-collage" aria-label="View Creative Collage">
+        <img src="assets/images/creative-collage.jpg" alt="Creative Collage homepage" loading="lazy" width="1200" height="750">
+      </a>
+      <h3>Creative Collage</h3>
+      <p>Creative collage layout in navy and gold with layered imagery, rotating badges and bold type.</p>
+      <div class="links">
+        <a href="/?theme=creative-collage">View design</a>
+        <a href="/ar?theme=creative-collage" lang="ar">النسخة العربية</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="admin" aria-labelledby="admin-title">
+    <div class="admin-main">
+      <h2 id="admin-title">Try the admin panel</h2>
+      <p>Sign in with the demo account and edit the site the way its owner would.</p>
+      <dl class="cred">
+        <dt>Email</dt><dd id="demo-email">demo@example.com</dd><button class="copy" type="button" data-copy="demo-email">Copy</button>
+        <dt>Password</dt><dd id="demo-password">your-demo-password</dd><button class="copy" type="button" data-copy="demo-password">Copy</button>
+      </dl>
+      <a class="btn btn-gold" href="/admin/login" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Open the admin panel</a>
+      <p class="note">Opens in a new tab. Everything you change is undone every 60 minutes.</p>
+    </div>
+    <div class="try">
+      <h3>Things to try</h3>
+      <ul>
+        <li>Change a heading, an image or a list in any section, preview it, then publish.</li>
+        <li>Switch the homepage design under Themes and change its colours.</li>
+        <li>Write a blog article with headings, images and quotes.</li>
+        <li>Edit the Arabic text and view the right-to-left site.</li>
+        <li>Send the contact form on the site, then find the enquiry under Leads.</li>
+        <li>Reorder, hide or add sections with the homepage builder.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>In the demo, settings, users, exports and uploads are view-only, and contact details are masked.</footer>
+</div>
+<script src="js/landing.js"></script>
+</body>
+</html>

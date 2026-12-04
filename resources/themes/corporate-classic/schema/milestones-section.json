@@ -1,0 +1,66 @@
+{
+ "label": "Milestones",
+ "id": "milestones",
+ "pages": [
+  "about"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Label",
+   "tag": "div"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Number",
+     "tag": "div"
+    },
+    {
+     "k": "t2",
+     "kind": "text",
+     "label": "Text",
+     "tag": "div"
+    },
+    {
+     "k": "t3",
+     "kind": "textarea",
+     "label": "Paragraph",
+     "tag": "p"
+    },
+    {
+     "k": "a1",
+     "kind": "image",
+     "label": "Image",
+     "tag": "img"
+    },
+    {
+     "k": "a2",
+     "kind": "alt",
+     "label": "Image alt text",
+     "tag": "img"
+    }
+   ],
+   "min": 0
+  }
+ ]
+}

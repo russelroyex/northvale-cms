@@ -1,0 +1,6 @@
+<section class="clients-section" data-screen-label="Clients">
+<div class="clients__div">
+<div class="clients__div-2"><span class="clients__span"></span><span class="clients__span-2">{{ $c['t1'] ?? '' }} <span class="clients__span-3">{{ $c['t2'] ?? '' }}</span> {{ $c['t3'] ?? '' }}</span></div>
+<div class="clients__div-3"><div class="clients__div-4"><img alt="{{ $c['a2'] ?? '' }}" class="clients__img" src="{{ $c['a1'] ?? '' }}"/>@foreach(($c['g1'] ?? []) as $g1)<img alt="{{ $g1['a2'] ?? '' }}" class="clients__img-2" src="{{ $g1['a1'] ?? '' }}"/>@endforeach</div><div><div class="clients__div-5">★★★★★</div><div class="clients__div-6"><b class="clients__b">{{ $c['t4'] ?? '' }}</b> {{ $c['t5'] ?? '' }}</div></div></div>
+</div>
+<div class="clients__div-7"><div class="clients__div-8">@foreach(($c['g2'] ?? []) as $g1)<span class="clients__span-4"><span class="clients__span-5"><span class="{{ $g1['v1'] ?? '' }}"></span></span><span class="{{ $g1['v2'] ?? '' }}">{{ $g1['t1'] ?? '' }}</span></span>@endforeach</div><div class="clients__div-9">@foreach(($c['g3'] ?? []) as $g1)<span class="clients__span-4"><span class="clients__span-5"><span class="{{ $g1['v1'] ?? '' }}"></span></span><span class="{{ $g1['v2'] ?? '' }}">{{ $g1['t1'] ?? '' }}</span></span>@endforeach</div></div></section>

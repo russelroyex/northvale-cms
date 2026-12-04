@@ -1,0 +1,1 @@
+<section class="clients-section" data-screen-label="Clients"><div class="clients__div"><span class="clients__span">{{ $c['t1'] ?? '' }}</span>@foreach(($c['g1'] ?? []) as $g1)<span class="clients__span-2">{{ $g1['t1'] ?? '' }}</span>@endforeach</div></section>

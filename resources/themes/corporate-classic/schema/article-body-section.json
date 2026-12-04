@@ -1,0 +1,348 @@
+{
+ "label": "Article body",
+ "id": "article",
+ "pages": [
+  "post"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Label",
+   "tag": "div"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Links",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "a1",
+     "kind": "link",
+     "label": "Link URL",
+     "tag": "a"
+    },
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "span"
+    },
+    {
+     "k": "t2",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "a"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "g2",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Label",
+     "tag": "span"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t3",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "a1",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "t5",
+   "kind": "text",
+   "label": "Label",
+   "tag": "span"
+  },
+  {
+   "k": "t6",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "t7",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "t8",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "g3",
+   "kind": "group",
+   "label": "Paragraphs",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "textarea",
+     "label": "Paragraph",
+     "tag": "p"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "t9",
+   "kind": "textarea",
+   "label": "Quote",
+   "tag": "blockquote"
+  },
+  {
+   "k": "t10",
+   "kind": "text",
+   "label": "Quote",
+   "tag": "span"
+  },
+  {
+   "k": "t11",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "t12",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t13",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "g4",
+   "kind": "group",
+   "label": "List items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "List item",
+     "tag": "li"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "a2",
+   "kind": "image",
+   "label": "Image",
+   "tag": "img"
+  },
+  {
+   "k": "a3",
+   "kind": "alt",
+   "label": "Image alt text",
+   "tag": "img"
+  },
+  {
+   "k": "t14",
+   "kind": "text",
+   "label": "Text",
+   "tag": "figcaption"
+  },
+  {
+   "k": "t15",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "t16",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t17",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "g5",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Number",
+     "tag": "div"
+    },
+    {
+     "k": "t2",
+     "kind": "text",
+     "label": "Text",
+     "tag": "div"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "t18",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "t19",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "g6",
+   "kind": "group",
+   "label": "Paragraphs",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "textarea",
+     "label": "Paragraph",
+     "tag": "p"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "g7",
+   "kind": "group",
+   "label": "Links",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "a1",
+     "kind": "link",
+     "label": "Link URL",
+     "tag": "a"
+    },
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "a"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "a4",
+   "kind": "image",
+   "label": "Image",
+   "tag": "img"
+  },
+  {
+   "k": "a5",
+   "kind": "alt",
+   "label": "Image alt text",
+   "tag": "img"
+  },
+  {
+   "k": "t20",
+   "kind": "text",
+   "label": "Label",
+   "tag": "div"
+  },
+  {
+   "k": "t21",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t22",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "a6",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t23",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "a7",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t24",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "span"
+  },
+  {
+   "k": "t25",
+   "kind": "text",
+   "label": "Link text",
+   "tag": "span"
+  },
+  {
+   "k": "a8",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t26",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "span"
+  },
+  {
+   "k": "t27",
+   "kind": "text",
+   "label": "Link text",
+   "tag": "span"
+  }
+ ]
+}

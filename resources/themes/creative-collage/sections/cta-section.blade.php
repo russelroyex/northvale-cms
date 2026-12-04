@@ -1,0 +1,4 @@
+<section class="cta-section" data-screen-label="CTA" id="cta">
+<div class="cta__div" data-par="0.15"><img alt="{{ $c['a2'] ?? '' }}" class="cta__img" src="{{ $c['a1'] ?? '' }}"/></div>
+<div class="cta__div-2"></div>
+<div class="cta__div-3"></div><div class="cta__div-4"><span class="cta__span"></span></div><div class="cta__div-5 nv-reveal" data-reveal="" style="--nv-d: 0.24s;"><div class="cta__div-6"><span class="cta__span-2"></span>{{ $c['t1'] ?? '' }}</div><h2 class="cta__h2">{{ $c['t2'] ?? '' }} <span class="cta__span-3">{{ $c['t3'] ?? '' }}</span></h2><p class="cta__p">{{ $c['t4'] ?? '' }}</p><div class="cta__div-7"><a class="cta__a" href="{{ $c['a3'] ?? '' }}">{{ $c['t5'] ?? '' }}<span data-arrow="">→</span></a><a class="cta__a-2" href="{{ $c['a4'] ?? '' }}">{{ $c['t6'] ?? '' }}</a></div></div></section>

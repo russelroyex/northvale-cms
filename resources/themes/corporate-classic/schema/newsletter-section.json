@@ -1,0 +1,46 @@
+{
+ "label": "Newsletter",
+ "id": "newsletter",
+ "pages": [
+  "blog",
+  "post"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Label",
+   "tag": "div"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "a1",
+   "kind": "placeholder",
+   "label": "Placeholder",
+   "tag": "input"
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "button"
+  },
+  {
+   "k": "t5",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  }
+ ]
+}

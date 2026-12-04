@@ -1,0 +1,5 @@
+<section class="blog-section" data-screen-label="Blog" id="journal">
+<div class="blog__div">
+<div class="blog__div-2 nv-reveal" data-reveal="" style="--nv-d: 0.24s;"><div><span class="blog__span"><span class="blog__span-2"></span>{{ $c['t1'] ?? '' }}</span><h2 class="blog__h2">{{ $c['t2'] ?? '' }} <span class="blog__span-3">{{ $c['t3'] ?? '' }}</span></h2></div><a class="blog__a" href="{{ $c['a1'] ?? '' }}">{{ $c['t4'] ?? '' }}</a></div>
+<div class="blog__div-3" data-r="rdfa6d9e" style="grid-template-columns: repeat(3, minmax(0px, 1fr));">@foreach(($c['g1'] ?? []) as $g1)<a class="blog__a-2 nv-reveal" data-reveal="" href="{{ $g1['a1'] ?? '' }}" @if(isset($g1['v1']))style="{{ $g1['v1'] }}"@endif><div class="blog__div-4"><img alt="{{ $g1['a3'] ?? '' }}" class="blog__img" src="{{ $g1['a2'] ?? '' }}"/></div><div class="blog__div-5"><div class="blog__div-6"><span class="blog__span-4">{{ $g1['t1'] ?? '' }}</span><span class="blog__span-5">{{ $g1['t2'] ?? '' }}</span></div><div class="blog__div-7">{{ $g1['t3'] ?? '' }}</div><span class="blog__span-6">{{ $g1['t4'] ?? '' }} <span data-arrow="">→</span></span></div></a>@endforeach</div>
+</div></section>

@@ -1,0 +1,30 @@
+{
+ "label": "Clients",
+ "id": null,
+ "pages": [
+  "home"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Text",
+     "tag": "span"
+    }
+   ],
+   "min": 0
+  }
+ ]
+}

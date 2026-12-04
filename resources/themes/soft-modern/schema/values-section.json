@@ -1,0 +1,48 @@
+{
+ "label": "Values",
+ "id": "values",
+ "pages": [
+  "about"
+ ],
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Text",
+     "tag": "div"
+    },
+    {
+     "k": "t2",
+     "kind": "textarea",
+     "label": "Paragraph",
+     "tag": "p"
+    }
+   ],
+   "min": 0
+  }
+ ]
+}

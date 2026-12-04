@@ -1,0 +1,3037 @@
+{
+ "header": {
+  "a1": "#top",
+  "t1": "Northvale",
+  "t2": "PARTNERS",
+  "a2": "/contact#contact",
+  "t3": "Let’s talk",
+  "_variants": {},
+  "_default": {}
+ },
+ "footer": {
+  "t1": "Northvale",
+  "t2": "Northvale",
+  "t3": "An independent agency for strategy, brand and digital growth. One considered note a month, straight to your inbox.",
+  "a1": "Your work email",
+  "t4": "Subscribe",
+  "g1": [
+   {
+    "t1": "COMPANY",
+    "g1": [
+     {
+      "a1": "/about-us",
+      "t1": "About"
+     },
+     {
+      "a1": "/about-us#team",
+      "t1": "Leadership"
+     },
+     {
+      "a1": "/portfolio",
+      "t1": "Case studies"
+     },
+     {
+      "a1": "/blog",
+      "t1": "Insights"
+     },
+     {
+      "a1": "/contact",
+      "t1": "Contact"
+     }
+    ]
+   },
+   {
+    "t1": "SERVICES",
+    "g1": [
+     {
+      "a1": "/services",
+      "t1": "Strategy & Growth"
+     },
+     {
+      "a1": "/services",
+      "t1": "Brand & Identity"
+     },
+     {
+      "a1": "/services",
+      "t1": "Operations"
+     },
+     {
+      "a1": "/services",
+      "t1": "Brand & Digital"
+     }
+    ]
+   },
+   {
+    "t1": "OFFICES",
+    "g1": [
+     {
+      "a1": "/contact#offices",
+      "t1": "New York"
+     },
+     {
+      "a1": "/contact#offices",
+      "t1": "London"
+     },
+     {
+      "a1": "/contact#offices",
+      "t1": "Singapore"
+     }
+    ]
+   }
+  ],
+  "t5": "© 2026 Northvale Partners LLC. All rights reserved.",
+  "g2": [
+   {
+    "a1": "/privacy-policy",
+    "t1": "Privacy"
+   },
+   {
+    "a1": "/terms-of-service",
+    "t1": "Terms"
+   },
+   {
+    "a1": "/cookie-policy",
+    "t1": "Cookies"
+   }
+  ],
+  "_variants": {},
+  "_default": {}
+ },
+ "pages": [
+  {
+   "key": "home",
+   "slug": "",
+   "title": "Home",
+   "meta_title": "Home 01 | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "hero-section",
+     "content": {
+      "g1": [
+       {
+        "v1": "z-index: 3; clip-path: inset(0px); transition: clip-path 1.3s cubic-bezier(0.7, 0, 0.2, 1);",
+        "a1": "assets/images/photo-1486406146926-c627a92ad1ab-2400.jpg",
+        "a2": ""
+       },
+       {
+        "v1": "z-index: 1; clip-path: inset(0px 0px 0px 100%); transition: none;",
+        "a1": "assets/images/photo-1542744173-8e7e53415bb0-2400.jpg",
+        "a2": ""
+       },
+       {
+        "v1": "z-index: 2; clip-path: inset(0px); transition: none;",
+        "a1": "assets/images/photo-1497366216548-37526070297c-2400.jpg",
+        "a2": ""
+       }
+      ],
+      "t1": "STRATEGY · BRAND · DIGITAL",
+      "g2": [
+       {
+        "g1": [
+         {
+          "v1": "font-family: inherit; font-style: normal; font-weight: 500; color: rgb(242, 240, 234); letter-spacing: -0.055em; transition-delay: 0.35s; transform: translateY(0px);",
+          "t1": "Shaping decisions"
+         },
+         {
+          "v1": "font-family: inherit; font-style: normal; font-weight: 500; color: rgb(242, 240, 234); letter-spacing: -0.055em; transition-delay: 0.44s; transform: translateY(0px);",
+          "t1": "that define"
+         },
+         {
+          "v1": "font-family: \"Newsreader\", serif; font-style: italic; font-weight: 300; color: var(--ac, #D4A24C); letter-spacing: -0.03em; transition-delay: 0.53s; transform: translateY(0px);",
+          "t1": "the decade."
+         }
+        ]
+       },
+       {
+        "g1": [
+         {
+          "v1": "font-family: inherit; font-style: normal; font-weight: 500; color: rgb(242, 240, 234); letter-spacing: -0.055em; transition-delay: 0s; transform: translateY(110%);",
+          "t1": "Brands, products"
+         },
+         {
+          "v1": "font-family: inherit; font-style: normal; font-weight: 500; color: rgb(242, 240, 234); letter-spacing: -0.055em; transition-delay: 0s; transform: translateY(110%);",
+          "t1": "and campaigns"
+         },
+         {
+          "v1": "font-family: \"Newsreader\", serif; font-style: italic; font-weight: 300; color: var(--ac, #D4A24C); letter-spacing: -0.03em; transition-delay: 0s; transform: translateY(110%);",
+          "t1": "in one partner."
+         }
+        ]
+       },
+       {
+        "g1": [
+         {
+          "v1": "font-family: inherit; font-style: normal; font-weight: 500; color: rgb(242, 240, 234); letter-spacing: -0.055em; transition-delay: 0s; transform: translateY(110%);",
+          "t1": "Built for leaders"
+         },
+         {
+          "v1": "font-family: inherit; font-style: normal; font-weight: 500; color: rgb(242, 240, 234); letter-spacing: -0.055em; transition-delay: 0s; transform: translateY(110%);",
+          "t1": "who measure"
+         },
+         {
+          "v1": "font-family: \"Newsreader\", serif; font-style: italic; font-weight: 300; color: var(--ac, #D4A24C); letter-spacing: -0.03em; transition-delay: 0s; transform: translateY(110%);",
+          "t1": "what matters."
+         }
+        ]
+       }
+      ],
+      "t2": "Northvale is an independent business and agency partner for strategy, brand and digital growth. Partner-led since 2006, across New York, London and Singapore.",
+      "a1": "#services",
+      "t3": "Explore our services",
+      "a2": "#work",
+      "t4": "View case studies",
+      "t5": "01",
+      "t6": "Strategy & growth",
+      "g3": [
+       {
+        "t1": "02",
+        "t2": "Branding"
+       },
+       {
+        "t1": "03",
+        "t2": "Growth"
+       }
+      ],
+      "a3": "#about",
+      "t7": "SCROLL"
+     }
+    },
+    {
+     "type": "about-section",
+     "content": {
+      "t1": "( 01 ) WHO WE ARE",
+      "t2": "Senior advisors for the decisions that",
+      "t3": "shape what comes next.",
+      "t4": "We stay small on purpose. The partners you meet are the partners who do the work, from first diagnosis to delivery. Twenty years and more than 400 engagements later, that model still sets us apart.",
+      "a1": "assets/images/photo-1519085360753-af0119f7cbe7-160x160.jpg",
+      "a2": "",
+      "t5": "Eleanor Hayes",
+      "t6": "MANAGING PARTNER",
+      "a3": "assets/images/photo-1497366216548-37526070297c-2400.jpg",
+      "a4": "Northvale office",
+      "g1": [
+       {
+        "t1": "20+",
+        "t2": "YEARS"
+       },
+       {
+        "t1": "400+",
+        "t2": "ENGAGEMENTS"
+       },
+       {
+        "t1": "3",
+        "t2": "GLOBAL OFFICES"
+       }
+      ],
+      "t7": "NEW YORK HEADQUARTERS · 350 PARK AVE",
+      "g2": [
+       {
+        "v1": "--nv-d: 0.16s;",
+        "t1": "01",
+        "t2": "Independent",
+        "t3": "No products to sell and no conflicts of interest. Our only incentive is your result."
+       },
+       {
+        "v1": "--nv-d: 0.24s;",
+        "t1": "02",
+        "t2": "Partner-led",
+        "t3": "A named partner on every engagement, in the room every week, accountable for the outcome."
+       },
+       {
+        "v1": null,
+        "t1": "03",
+        "t2": "Measured",
+        "t3": "Every plan is tied to targets we track and report on with you, quarter by quarter."
+       }
+      ]
+     }
+    },
+    {
+     "type": "services-section",
+     "content": {
+      "t1": "( 02 ) WHAT WE DO",
+      "t2": "Four practices.",
+      "t3": "One team.",
+      "t4": "Every engagement is led by a partner who brings in specialists from across the firm as the work requires.",
+      "g1": [
+       {
+        "v1": "position: sticky; top: 96px; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); min-height: 560px; background: rgb(255, 255, 255); color: rgb(11, 19, 32); border: 1px solid rgba(11, 19, 32, 0.1);",
+        "v2": "color: rgb(27, 49, 80);",
+        "t1": "01 / 04",
+        "t2": "For leadership teams",
+        "t3": "Strategy & Growth",
+        "t4": "Market entry, portfolio choices and growth plans built on evidence, with the economics laid out for your board.",
+        "g1": [
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Market analysis"
+         },
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Growth strategy"
+         },
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Portfolio review"
+         },
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Creative workshops"
+         }
+        ],
+        "a1": "#contact",
+        "v3": "border-bottom: 1.5px solid rgb(27, 49, 80); color: rgb(11, 19, 32);",
+        "t5": "Discuss a project",
+        "a2": "assets/images/photo-1497366216548-37526070297c-1400.jpg",
+        "a3": "Strategy & Growth",
+        "t6": "120+",
+        "t7": "GROWTH PLANS"
+       },
+       {
+        "v1": "position: sticky; top: 124px; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); min-height: 560px; background: rgb(222, 227, 234); color: rgb(11, 19, 32); border: 1px solid rgba(11, 19, 32, 0.1);",
+        "v2": "color: rgb(27, 49, 80);",
+        "t1": "02 / 04",
+        "t2": "For founders & marketers",
+        "t3": "Brand & Identity",
+        "t4": "Positioning, naming and visual identity systems that make your company recognisable and easy to choose.",
+        "g1": [
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Positioning"
+         },
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Visual identity"
+         },
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Valuation"
+         },
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Integration"
+         }
+        ],
+        "a1": "#contact",
+        "v3": "border-bottom: 1.5px solid rgb(27, 49, 80); color: rgb(11, 19, 32);",
+        "t5": "Discuss a project",
+        "a2": "assets/images/photo-1556761175-5973dc0f32e7-1400.jpg",
+        "a3": "Brand & Identity",
+        "t6": "$12B",
+        "t7": "PROJECTS LAUNCHED"
+       },
+       {
+        "v1": "position: sticky; top: 152px; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); min-height: 560px; background: rgb(27, 49, 80); color: rgb(242, 240, 234); border: 1px solid rgba(242, 240, 234, 0.1);",
+        "v2": "color: var(--ac, #D4A24C);",
+        "t1": "03 / 04",
+        "t2": "For product & marketing teams",
+        "t3": "Digital Products",
+        "t4": "Websites, platforms and apps designed and built by one team, from first prototype to launch.",
+        "g1": [
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Websites"
+         },
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Web apps"
+         },
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Supply chain"
+         },
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Interim leadership"
+         }
+        ],
+        "a1": "#contact",
+        "v3": "border-bottom: 1.5px solid var(--ac, #D4A24C); color: rgb(242, 240, 234);",
+        "t5": "Discuss a project",
+        "a2": "assets/images/photo-1460925895917-afdab827c52f-1400.jpg",
+        "a3": "Digital Products",
+        "t6": "+18%",
+        "t7": "AVG. EBITDA LIFT"
+       },
+       {
+        "v1": "position: sticky; top: 180px; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); min-height: 560px; background: rgb(11, 19, 32); color: rgb(242, 240, 234); border: 1px solid rgba(242, 240, 234, 0.1);",
+        "v2": "color: var(--ac, #D4A24C);",
+        "t1": "04 / 04",
+        "t2": "For growth teams",
+        "t3": "Growth Marketing",
+        "t4": "Campaigns, content and performance media measured against revenue, not vanity metrics.",
+        "g1": [
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Campaigns"
+         },
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Content"
+         },
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "ESG reporting"
+         },
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Risk frameworks"
+         }
+        ],
+        "a1": "#contact",
+        "v3": "border-bottom: 1.5px solid var(--ac, #D4A24C); color: rgb(242, 240, 234);",
+        "t5": "Discuss a project",
+        "a2": "assets/images/photo-1454165804606-c3d57bc86b40-1400.jpg",
+        "a3": "Growth Marketing",
+        "t6": "0",
+        "t7": "MISSED DEADLINES"
+       }
+      ]
+     }
+    },
+    {
+     "type": "numbers-section",
+     "content": {
+      "t1": "Twenty years of results,",
+      "t2": "measured honestly.",
+      "t3": "Figures for calendar year 2025. We report outcomes the same way we ask our clients to: against the plan, every quarter.",
+      "g1": [
+       {
+        "v1": "width: 82%;",
+        "t1": "SINCE 2006",
+        "t2": "546",
+        "t3": "Engagements delivered"
+       },
+       {
+        "v1": "width: 94%;",
+        "t1": "RETENTION",
+        "t2": "94%",
+        "t3": "Client retention rate"
+       },
+       {
+        "v1": "width: 60%;",
+        "t1": "PARTNERS",
+        "t2": "38",
+        "t3": "Senior partners"
+       },
+       {
+        "v1": "width: 76%;",
+        "t1": "CAMPAIGN REACH",
+        "t2": "1200+",
+        "t3": "Campaigns launched"
+       }
+      ],
+      "g2": [
+       {
+        "a1": "assets/images/logos/visa-f2f0ea.png",
+        "a2": "Visa",
+        "t1": "Visa"
+       },
+       {
+        "a1": "assets/images/logos/mastercard-f2f0ea.png",
+        "a2": "Mastercard",
+        "t1": "Mastercard"
+       },
+       {
+        "a1": "assets/images/logos/stripe-f2f0ea.png",
+        "a2": "Stripe",
+        "t1": "Stripe"
+       },
+       {
+        "a1": "assets/images/logos/paypal-f2f0ea.png",
+        "a2": "PayPal",
+        "t1": "PayPal"
+       },
+       {
+        "a1": "assets/images/logos/intel-f2f0ea.png",
+        "a2": "Intel",
+        "t1": "Intel"
+       },
+       {
+        "a1": "assets/images/logos/samsung-f2f0ea.png",
+        "a2": "Samsung",
+        "t1": "Samsung"
+       },
+       {
+        "a1": "assets/images/logos/sony-f2f0ea.png",
+        "a2": "Sony",
+        "t1": "Sony"
+       },
+       {
+        "a1": "assets/images/logos/airbnb-f2f0ea.png",
+        "a2": "Airbnb",
+        "t1": "Airbnb"
+       },
+       {
+        "a1": "assets/images/logos/spotify-f2f0ea.png",
+        "a2": "Spotify",
+        "t1": "Spotify"
+       },
+       {
+        "a1": "assets/images/logos/netflix-f2f0ea.png",
+        "a2": "Netflix",
+        "t1": "Netflix"
+       },
+       {
+        "a1": "assets/images/logos/visa-f2f0ea.png",
+        "a2": "Visa",
+        "t1": "Visa"
+       },
+       {
+        "a1": "assets/images/logos/mastercard-f2f0ea.png",
+        "a2": "Mastercard",
+        "t1": "Mastercard"
+       },
+       {
+        "a1": "assets/images/logos/stripe-f2f0ea.png",
+        "a2": "Stripe",
+        "t1": "Stripe"
+       },
+       {
+        "a1": "assets/images/logos/paypal-f2f0ea.png",
+        "a2": "PayPal",
+        "t1": "PayPal"
+       },
+       {
+        "a1": "assets/images/logos/intel-f2f0ea.png",
+        "a2": "Intel",
+        "t1": "Intel"
+       },
+       {
+        "a1": "assets/images/logos/samsung-f2f0ea.png",
+        "a2": "Samsung",
+        "t1": "Samsung"
+       },
+       {
+        "a1": "assets/images/logos/sony-f2f0ea.png",
+        "a2": "Sony",
+        "t1": "Sony"
+       },
+       {
+        "a1": "assets/images/logos/airbnb-f2f0ea.png",
+        "a2": "Airbnb",
+        "t1": "Airbnb"
+       },
+       {
+        "a1": "assets/images/logos/spotify-f2f0ea.png",
+        "a2": "Spotify",
+        "t1": "Spotify"
+       },
+       {
+        "a1": "assets/images/logos/netflix-f2f0ea.png",
+        "a2": "Netflix",
+        "t1": "Netflix"
+       }
+      ]
+     }
+    },
+    {
+     "type": "leadership-section",
+     "content": {
+      "t1": "( 04 ) LEADERSHIP",
+      "t2": "The partners",
+      "t3": "behind the work.",
+      "a1": "#contact",
+      "t4": "Meet all 38 partners",
+      "g1": [
+       {
+        "v1": "margin-top:0px",
+        "a1": "assets/images/photo-1573497019940-1c28c88b4f3e-800.jpg",
+        "a2": "Eleanor Hayes",
+        "g1": [
+         {
+          "a1": "#",
+          "t1": "LINKEDIN"
+         },
+         {
+          "a1": "mailto:hello@northvale.co",
+          "t1": "EMAIL"
+         }
+        ],
+        "t1": "Eleanor Hayes",
+        "t2": "MANAGING PARTNER"
+       },
+       {
+        "v1": "margin-top: 56px; --nv-d: 0.08s;",
+        "a1": "assets/images/photo-1500648767791-00dcc994a43e-800.jpg",
+        "a2": "Marcus Bell",
+        "g1": [
+         {
+          "a1": "#",
+          "t1": "LINKEDIN"
+         },
+         {
+          "a1": "mailto:hello@northvale.co",
+          "t1": "EMAIL"
+         }
+        ],
+        "t1": "Marcus Bell",
+        "t2": "BRAND STRATEGY"
+       },
+       {
+        "v1": "margin-top: 0px; --nv-d: 0.16s;",
+        "a1": "assets/images/photo-1494790108377-be9c29b29330-800.jpg",
+        "a2": "Sofia Lindqvist",
+        "g1": [
+         {
+          "a1": "#",
+          "t1": "LINKEDIN"
+         },
+         {
+          "a1": "mailto:hello@northvale.co",
+          "t1": "EMAIL"
+         }
+        ],
+        "t1": "Sofia Lindqvist",
+        "t2": "OPERATIONS"
+       },
+       {
+        "v1": "margin-top: 56px; --nv-d: 0.24s;",
+        "a1": "assets/images/photo-1472099645785-5658abf4ff4e-800.jpg",
+        "a2": "David Okafor",
+        "g1": [
+         {
+          "a1": "#",
+          "t1": "LINKEDIN"
+         },
+         {
+          "a1": "mailto:hello@northvale.co",
+          "t1": "EMAIL"
+         }
+        ],
+        "t1": "David Okafor",
+        "t2": "BRAND & DIGITAL"
+       }
+      ]
+     }
+    },
+    {
+     "type": "case-studies-section",
+     "content": {
+      "t1": "( 03 ) SELECTED WORK",
+      "t2": "Results our clients",
+      "t3": "can count.",
+      "t4": "A selection of recent engagements across banking, real estate, consumer goods and payments.",
+      "t5": "KEEP SCROLLING",
+      "g1": [
+       {
+        "a1": "#contact",
+        "a2": "assets/images/photo-1611974789855-9c2a0a7236a3-1200.jpg",
+        "a3": "Halden Capital",
+        "t1": "01",
+        "t2": "BANKING · 2025",
+        "t3": "Halden Capital",
+        "t4": "Rebrand and digital banking website for a regional lender, lifting online applications.",
+        "t5": "+31%",
+        "t6": "LOAN VOLUME"
+       },
+       {
+        "a1": "#contact",
+        "a2": "assets/images/photo-1560518883-ce09059eeffa-1200.jpg",
+        "a3": "Arbor & Stone",
+        "t1": "02",
+        "t2": "REAL ESTATE · 2025",
+        "t3": "Arbor & Stone",
+        "t4": "New brand identity and leasing campaign for a mixed-use property portfolio.",
+        "t5": "$240M",
+        "t6": "PIPELINE GENERATED"
+       },
+       {
+        "a1": "#contact",
+        "a2": "assets/images/photo-1500382017468-9049fed747ef-1200.jpg",
+        "a3": "Fieldgrain Foods",
+        "t1": "03",
+        "t2": "CONSUMER · 2024",
+        "t3": "Fieldgrain Foods",
+        "t4": "Packaging refresh and e-commerce launch across 14 markets.",
+        "t5": "+4.2 pts",
+        "t6": "ONLINE SALES"
+       },
+       {
+        "a1": "#contact",
+        "a2": "assets/images/photo-1556761175-5973dc0f32e7-1200.jpg",
+        "a3": "Meridian Pay",
+        "t1": "04",
+        "t2": "PAYMENTS · 2024",
+        "t3": "Meridian Pay",
+        "t4": "Market-entry strategy and partner selection for a payments platform expanding into the EU.",
+        "t5": "3 markets",
+        "t6": "IN 12 MONTHS"
+       }
+      ],
+      "a1": "#contact",
+      "t6": "YOUR COMPANY",
+      "t7": "Could be our next case study.",
+      "t8": "Start a conversation",
+      "t9": "01",
+      "t10": "04"
+     }
+    },
+    {
+     "type": "testimonials-section",
+     "content": {
+      "g1": [
+       {
+        "a1": "assets/images/photo-1573497019940-1c28c88b4f3e-900.jpg",
+        "a2": "Dalia Moreno",
+        "v1": "clip-path: inset(0px); z-index: 3;"
+       },
+       {
+        "a1": "assets/images/photo-1500648767791-00dcc994a43e-900.jpg",
+        "a2": "James Whitcombe",
+        "v1": "clip-path: inset(100% 0px 0px); z-index: 1;"
+       },
+       {
+        "a1": "assets/images/photo-1494790108377-be9c29b29330-900.jpg",
+        "a2": "Priya Natarajan",
+        "v1": "clip-path: inset(0px); z-index: 2;"
+       }
+      ],
+      "t1": "4.9 / 5",
+      "t2": "400+ CLIENT REVIEWS",
+      "t3": "( 05 ) CLIENT VOICES",
+      "g2": [
+       {
+        "v1": "opacity: 1; transform: none; pointer-events: auto;",
+        "t1": "“Northvale asked the questions our board had been avoiding. The plan they built is one we could actually execute.”",
+        "t2": "Dalia Moreno",
+        "t3": "CEO · HALDEN CAPITAL"
+       },
+       {
+        "v1": "opacity: 0; transform: translateY(24px); pointer-events: none;",
+        "t1": "“The partners were in the room every week. That level of senior attention made the difference on a complex rebrand.”",
+        "t2": "James Whitcombe",
+        "t3": "CFO · ARBOR & STONE"
+       },
+       {
+        "v1": "opacity: 0; transform: translateY(24px); pointer-events: none;",
+        "t1": "“Practical, fast and candid. They helped us launch a new brand in record time.”",
+        "t2": "Priya Natarajan",
+        "t3": "COO · FIELDGRAIN FOODS"
+       }
+      ]
+     }
+    },
+    {
+     "type": "insights-section",
+     "content": {
+      "t1": "( 06 ) INSIGHTS",
+      "t2": "Latest",
+      "t3": "thinking.",
+      "a1": "#insights",
+      "t4": "All insights",
+      "g1": [
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1486312338219-ce68d2c6f44d-1000.jpg",
+        "a3": "",
+        "t1": "MARKETS",
+        "t2": "SEP 24, 2026",
+        "t3": "6 MIN READ",
+        "t4": "How AI is changing brand search"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1517245386807-bb43f82c33c4-1000.jpg",
+        "a3": "",
+        "t1": "OPERATIONS",
+        "t2": "SEP 10, 2026",
+        "t3": "8 MIN READ",
+        "t4": "A practical guide to the first 100 days after a merger"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1499951360447-b19be8fe80f5-1000.jpg",
+        "a3": "",
+        "t1": "LEADERSHIP",
+        "t2": "AUG 28, 2026",
+        "t3": "5 MIN READ",
+        "t4": "What high-growth brands do differently"
+       }
+      ]
+     }
+    },
+    {
+     "type": "contact-section",
+     "content": {
+      "a1": "assets/images/photo-1486406146926-c627a92ad1ab-2400.jpg",
+      "a2": "",
+      "t1": "( 07 ) START A CONVERSATION",
+      "t2": "Let’s shape",
+      "t3": "what’s next.",
+      "g1": [
+       {
+        "a1": "mailto:hello@northvale.co",
+        "t1": "EMAIL",
+        "t2": "hello@northvale.co"
+       },
+       {
+        "a1": "tel:+12126205682",
+        "t1": "PHONE",
+        "t2": "+1 212 620 5682"
+       },
+       {
+        "a1": "#contact",
+        "t1": "OFFICE",
+        "t2": "350 Park Ave, New York"
+       }
+      ],
+      "t4": "Request a consultation",
+      "g2": [
+       {
+        "t1": "FULL NAME *",
+        "v1": "text",
+        "a1": "Jane Cooper"
+       },
+       {
+        "t1": "WORK EMAIL *",
+        "v1": "email",
+        "a1": "jane@company.com"
+       },
+       {
+        "t1": "COMPANY",
+        "v1": "text",
+        "a1": "Company Inc."
+       },
+       {
+        "t1": "PHONE",
+        "v1": "tel",
+        "a1": "+1 000 000 0000"
+       }
+      ],
+      "t5": "HOW CAN WE HELP? *",
+      "a3": "A few lines about your goals",
+      "t6": "Send request"
+     }
+    },
+    {
+     "type": "faq-section",
+     "content": {
+      "t1": "FAQ",
+      "t2": "Questions,",
+      "t3": "answered.",
+      "t4": "Everything you need to know before working with us. Can’t find your answer? Our team replies within one business day.",
+      "a1": "#contact",
+      "t5": "Ask a question",
+      "g1": [
+       {
+        "t1": "How are engagements priced?",
+        "v1": "flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: rgb(27, 49, 80); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: center; font-size: 20px; transition: transform 0.35s; transform: rotate(45deg);",
+        "v2": "display: grid; grid-template-rows: 1fr; transition: grid-template-rows 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);",
+        "t2": "Most work is scoped at a fixed fee after a short diagnostic, so you know the cost before we start. Longer programmes can include a performance-linked component."
+       },
+       {
+        "t1": "What size of company do you work with?",
+        "v1": "flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: rgb(27, 49, 80); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: center; font-size: 20px; transition: transform 0.35s; transform: none;",
+        "v2": "display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);",
+        "t2": "Typically businesses with revenue between $50M and $2B, along with the investors and boards behind them."
+       },
+       {
+        "t1": "How quickly can you start?",
+        "v1": "flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: rgb(27, 49, 80); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: center; font-size: 20px; transition: transform 0.35s; transform: none;",
+        "v2": "display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);",
+        "t2": "A partner-led team can usually be in place within two weeks of agreeing scope."
+       },
+       {
+        "t1": "Do you work outside the United States?",
+        "v1": "flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: rgb(27, 49, 80); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: center; font-size: 20px; transition: transform 0.35s; transform: none;",
+        "v2": "display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);",
+        "t2": "Yes. Offices in New York, London and Singapore let us run engagements across North America, Europe and Asia."
+       },
+       {
+        "t1": "Will a partner really be involved day to day?",
+        "v1": "flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: rgb(27, 49, 80); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: center; font-size: 20px; transition: transform 0.35s; transform: none;",
+        "v2": "display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);",
+        "t2": "Yes. Every engagement has a named partner who attends weekly sessions and is accountable for the outcome."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "about",
+   "slug": "about-us",
+   "title": "About Us",
+   "meta_title": "Home 01 – About Us | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "assets/images/photo-1522071820081-009f0129c71c-2400.jpg",
+      "a2": "",
+      "a3": "/",
+      "t1": "HOME",
+      "t2": "ABOUT US",
+      "t3": "A partner for",
+      "t4": "decisive leaders.",
+      "t5": "Independent, partner-led advisory since 2006. We help boards, founders and investors make the decisions that define the next decade.",
+      "g1": [
+       {
+        "a1": "#about",
+        "t1": "Who we are"
+       },
+       {
+        "a1": "#milestones",
+        "t1": "Our story"
+       },
+       {
+        "a1": "#team",
+        "t1": "Leadership"
+       }
+      ]
+     }
+    },
+    {
+     "type": "about-section-2",
+     "content": {
+      "t1": "WHO WE ARE",
+      "t2": "Senior advisors for the decisions that",
+      "t3": "shape what comes next.",
+      "t4": "We stay small on purpose. The partners you meet are the partners who do the work, from first diagnosis to delivery. Twenty years and more than 400 engagements later, that model still sets us apart.",
+      "a1": "assets/images/photo-1519085360753-af0119f7cbe7-160x160.jpg",
+      "a2": "",
+      "t5": "Eleanor Hayes",
+      "t6": "MANAGING PARTNER",
+      "a3": "assets/images/photo-1497366216548-37526070297c-2400.jpg",
+      "a4": "Northvale office",
+      "g1": [
+       {
+        "t1": "20+",
+        "t2": "YEARS"
+       },
+       {
+        "t1": "400+",
+        "t2": "ENGAGEMENTS"
+       },
+       {
+        "t1": "3",
+        "t2": "GLOBAL OFFICES"
+       }
+      ],
+      "t7": "NEW YORK HEADQUARTERS · 350 PARK AVE",
+      "g2": [
+       {
+        "v1": "--nv-d: 0.16s;",
+        "t1": "01",
+        "t2": "Independent",
+        "t3": "No products to sell and no conflicts of interest. Our only incentive is your result."
+       },
+       {
+        "v1": "--nv-d: 0.24s;",
+        "t1": "02",
+        "t2": "Partner-led",
+        "t3": "A named partner on every engagement, in the room every week, accountable for the outcome."
+       },
+       {
+        "v1": null,
+        "t1": "03",
+        "t2": "Measured",
+        "t3": "Every plan is tied to targets we track and report on with you, quarter by quarter."
+       }
+      ]
+     }
+    },
+    {
+     "type": "milestones-section",
+     "content": {
+      "t1": "OUR STORY",
+      "t2": "Twenty years,",
+      "t3": "one standard.",
+      "g1": [
+       {
+        "v1": "--nv-d: 0.16s;",
+        "t1": "2006",
+        "t2": "Founded in New York",
+        "t3": "Three partners leave a global firm to build a senior-led practice.",
+        "a1": "assets/images/photo-1486406146926-c627a92ad1ab-700.jpg",
+        "a2": ""
+       },
+       {
+        "v1": "--nv-d: 0.24s;",
+        "t1": "2011",
+        "t2": "London office opens",
+        "t3": "Our first European base, serving clients across the UK and EU.",
+        "a1": "assets/images/photo-1497366216548-37526070297c-700.jpg",
+        "a2": ""
+       },
+       {
+        "v1": null,
+        "t1": "2016",
+        "t2": "M&A practice launched",
+        "t3": "A dedicated transactions team joins to support buy- and sell-side work.",
+        "a1": "assets/images/photo-1556761175-5973dc0f32e7-700.jpg",
+        "a2": ""
+       },
+       {
+        "v1": "--nv-d: 0.08s;",
+        "t1": "2020",
+        "t2": "Singapore office opens",
+        "t3": "Expanding into Asia Pacific with a regional leadership team.",
+        "a1": "assets/images/photo-1600880292203-757bb62b4baf-700.jpg",
+        "a2": ""
+       },
+       {
+        "v1": "--nv-d: 0.16s;",
+        "t1": "2026",
+        "t2": "400+ engagements",
+        "t3": "Twenty years in, 38 partners and a 94% client return rate.",
+        "a1": "assets/images/photo-1522071820081-009f0129c71c-700.jpg",
+        "a2": ""
+       }
+      ]
+     }
+    },
+    {
+     "type": "numbers-section-2",
+     "content": {
+      "v1": "grid-template-columns: minmax(0px, 1.3fr) minmax(0px, 0.7fr); --nv-d: 0.24s;",
+      "t1": "Twenty years of results,",
+      "t2": "measured honestly.",
+      "t3": "Figures for calendar year 2025. We report outcomes the same way we ask our clients to: against the plan, every quarter.",
+      "g1": [
+       {
+        "v1": "width: 63.4789%;",
+        "v2": "rbb9f687",
+        "t1": "SINCE 2006",
+        "t2": "423",
+        "t3": "Engagements delivered"
+       },
+       {
+        "v1": "width: 72.7686%;",
+        "v2": "rbae4669",
+        "t1": "RETENTION",
+        "t2": "73%",
+        "t3": "Client retention rate"
+       },
+       {
+        "v1": "width: 46.448%;",
+        "v2": "rf8b71f3",
+        "t1": "PARTNERS",
+        "t2": "29",
+        "t3": "Senior partners"
+       },
+       {
+        "v1": "width: 58.8341%;",
+        "v2": "rba7fa3d",
+        "t1": "CAMPAIGN REACH",
+        "t2": "929+",
+        "t3": "Campaigns launched"
+       }
+      ],
+      "g2": [
+       {
+        "a1": "assets/images/logos/visa-f2f0ea.png",
+        "a2": "Visa",
+        "t1": "Visa"
+       },
+       {
+        "a1": "assets/images/logos/mastercard-f2f0ea.png",
+        "a2": "Mastercard",
+        "t1": "Mastercard"
+       },
+       {
+        "a1": "assets/images/logos/stripe-f2f0ea.png",
+        "a2": "Stripe",
+        "t1": "Stripe"
+       },
+       {
+        "a1": "assets/images/logos/paypal-f2f0ea.png",
+        "a2": "PayPal",
+        "t1": "PayPal"
+       },
+       {
+        "a1": "assets/images/logos/intel-f2f0ea.png",
+        "a2": "Intel",
+        "t1": "Intel"
+       },
+       {
+        "a1": "assets/images/logos/samsung-f2f0ea.png",
+        "a2": "Samsung",
+        "t1": "Samsung"
+       },
+       {
+        "a1": "assets/images/logos/sony-f2f0ea.png",
+        "a2": "Sony",
+        "t1": "Sony"
+       },
+       {
+        "a1": "assets/images/logos/airbnb-f2f0ea.png",
+        "a2": "Airbnb",
+        "t1": "Airbnb"
+       },
+       {
+        "a1": "assets/images/logos/spotify-f2f0ea.png",
+        "a2": "Spotify",
+        "t1": "Spotify"
+       },
+       {
+        "a1": "assets/images/logos/netflix-f2f0ea.png",
+        "a2": "Netflix",
+        "t1": "Netflix"
+       },
+       {
+        "a1": "assets/images/logos/visa-f2f0ea.png",
+        "a2": "Visa",
+        "t1": "Visa"
+       },
+       {
+        "a1": "assets/images/logos/mastercard-f2f0ea.png",
+        "a2": "Mastercard",
+        "t1": "Mastercard"
+       },
+       {
+        "a1": "assets/images/logos/stripe-f2f0ea.png",
+        "a2": "Stripe",
+        "t1": "Stripe"
+       },
+       {
+        "a1": "assets/images/logos/paypal-f2f0ea.png",
+        "a2": "PayPal",
+        "t1": "PayPal"
+       },
+       {
+        "a1": "assets/images/logos/intel-f2f0ea.png",
+        "a2": "Intel",
+        "t1": "Intel"
+       },
+       {
+        "a1": "assets/images/logos/samsung-f2f0ea.png",
+        "a2": "Samsung",
+        "t1": "Samsung"
+       },
+       {
+        "a1": "assets/images/logos/sony-f2f0ea.png",
+        "a2": "Sony",
+        "t1": "Sony"
+       },
+       {
+        "a1": "assets/images/logos/airbnb-f2f0ea.png",
+        "a2": "Airbnb",
+        "t1": "Airbnb"
+       },
+       {
+        "a1": "assets/images/logos/spotify-f2f0ea.png",
+        "a2": "Spotify",
+        "t1": "Spotify"
+       },
+       {
+        "a1": "assets/images/logos/netflix-f2f0ea.png",
+        "a2": "Netflix",
+        "t1": "Netflix"
+       }
+      ]
+     }
+    },
+    {
+     "type": "leadership-section-2",
+     "content": {
+      "t1": "LEADERSHIP",
+      "t2": "The partners",
+      "t3": "behind the work.",
+      "a1": "/contact#contact",
+      "t4": "Meet all 38 partners",
+      "g1": [
+       {
+        "v1": "margin-top: 0px; --nv-d: 0.08s;",
+        "a1": "assets/images/photo-1573497019940-1c28c88b4f3e-800.jpg",
+        "a2": "Eleanor Hayes",
+        "g1": [
+         {
+          "a1": "#",
+          "t1": "LINKEDIN"
+         },
+         {
+          "a1": "mailto:hello@northvale.co",
+          "t1": "EMAIL"
+         }
+        ],
+        "t1": "Eleanor Hayes",
+        "t2": "MANAGING PARTNER"
+       },
+       {
+        "v1": "margin-top: 56px; --nv-d: 0.16s;",
+        "a1": "assets/images/photo-1500648767791-00dcc994a43e-800.jpg",
+        "a2": "Marcus Bell",
+        "g1": [
+         {
+          "a1": "#",
+          "t1": "LINKEDIN"
+         },
+         {
+          "a1": "mailto:hello@northvale.co",
+          "t1": "EMAIL"
+         }
+        ],
+        "t1": "Marcus Bell",
+        "t2": "BRAND STRATEGY"
+       },
+       {
+        "v1": "margin-top: 0px; --nv-d: 0.24s;",
+        "a1": "assets/images/photo-1494790108377-be9c29b29330-800.jpg",
+        "a2": "Sofia Lindqvist",
+        "g1": [
+         {
+          "a1": "#",
+          "t1": "LINKEDIN"
+         },
+         {
+          "a1": "mailto:hello@northvale.co",
+          "t1": "EMAIL"
+         }
+        ],
+        "t1": "Sofia Lindqvist",
+        "t2": "OPERATIONS"
+       },
+       {
+        "v1": "margin-top:56px",
+        "a1": "assets/images/photo-1472099645785-5658abf4ff4e-800.jpg",
+        "a2": "David Okafor",
+        "g1": [
+         {
+          "a1": "#",
+          "t1": "LINKEDIN"
+         },
+         {
+          "a1": "mailto:hello@northvale.co",
+          "t1": "EMAIL"
+         }
+        ],
+        "t1": "David Okafor",
+        "t2": "BRAND & DIGITAL"
+       }
+      ]
+     }
+    },
+    {
+     "type": "testimonials-section-2",
+     "content": {
+      "g1": [
+       {
+        "a1": "assets/images/photo-1573497019940-1c28c88b4f3e-900.jpg",
+        "a2": "Dalia Moreno",
+        "v1": "clip-path: inset(0px); z-index: 3;"
+       },
+       {
+        "a1": "assets/images/photo-1500648767791-00dcc994a43e-900.jpg",
+        "a2": "James Whitcombe",
+        "v1": "clip-path: inset(100% 0px 0px); z-index: 1;"
+       },
+       {
+        "a1": "assets/images/photo-1494790108377-be9c29b29330-900.jpg",
+        "a2": "Priya Natarajan",
+        "v1": "clip-path: inset(0px); z-index: 2;"
+       }
+      ],
+      "t1": "4.9 / 5",
+      "t2": "400+ CLIENT REVIEWS",
+      "t3": "CLIENT VOICES",
+      "g2": [
+       {
+        "v1": "opacity: 1; transform: none; pointer-events: auto;",
+        "t1": "“Northvale asked the questions our board had been avoiding. The plan they built is one we could actually execute.”",
+        "t2": "Dalia Moreno",
+        "t3": "CEO · HALDEN CAPITAL"
+       },
+       {
+        "v1": "opacity: 0; transform: translateY(24px); pointer-events: none;",
+        "t1": "“The partners were in the room every week. That level of senior attention made the difference on a complex rebrand.”",
+        "t2": "James Whitcombe",
+        "t3": "CFO · ARBOR & STONE"
+       },
+       {
+        "v1": "opacity: 0; transform: translateY(24px); pointer-events: none;",
+        "t1": "“Practical, fast and candid. They helped us launch a new brand in record time.”",
+        "t2": "Priya Natarajan",
+        "t3": "COO · FIELDGRAIN FOODS"
+       }
+      ]
+     }
+    },
+    {
+     "type": "cta-section",
+     "content": {
+      "v1": "--nv-d: 0.08s;",
+      "t1": "START A CONVERSATION",
+      "t2": "Have a decision in front of you?",
+      "t3": "Let’s talk.",
+      "a1": "/contact#contact",
+      "t4": "Book a consultation",
+      "a2": "tel:+12126205682",
+      "t5": "+1 212 620 5682"
+     }
+    }
+   ]
+  },
+  {
+   "key": "services",
+   "slug": "services",
+   "title": "Services",
+   "meta_title": "Home 01 – Services | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "assets/images/photo-1556761175-5973dc0f32e7-2400.jpg",
+      "a2": "",
+      "a3": "/",
+      "t1": "HOME",
+      "t2": "SERVICES",
+      "t3": "Advice that moves",
+      "t4": "the numbers.",
+      "t5": "Four integrated practices: strategy, transactions, operations and risk. Each is led by partners with operating experience.",
+      "g1": [
+       {
+        "a1": "#services",
+        "t1": "Practices"
+       },
+       {
+        "a1": "#process",
+        "t1": "How we work"
+       },
+       {
+        "a1": "#faq",
+        "t1": "FAQ"
+       }
+      ]
+     }
+    },
+    {
+     "type": "services-section-2",
+     "content": {
+      "t1": "WHAT WE DO",
+      "t2": "Four practices.",
+      "t3": "One team.",
+      "t4": "Every engagement is led by a partner who brings in specialists from across the firm as the work requires.",
+      "g1": [
+       {
+        "v1": "position: sticky; top: 96px; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); min-height: 560px; background: rgb(255, 255, 255); color: rgb(11, 19, 32); border: 1px solid rgba(11, 19, 32, 0.1);",
+        "v2": "color: rgb(27, 49, 80);",
+        "t1": "01 / 04",
+        "t2": "For leadership teams",
+        "t3": "Strategy & Growth",
+        "t4": "Market entry, portfolio choices and growth plans built on evidence, with the economics laid out for your board.",
+        "g1": [
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Market analysis"
+         },
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Growth strategy"
+         },
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Portfolio review"
+         },
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Creative workshops"
+         }
+        ],
+        "a1": "/contact#contact",
+        "v3": "border-bottom: 1.5px solid rgb(27, 49, 80); color: rgb(11, 19, 32);",
+        "t5": "Discuss a project",
+        "a2": "assets/images/photo-1497366216548-37526070297c-1400.jpg",
+        "a3": "Strategy & Growth",
+        "t6": "120+",
+        "t7": "GROWTH PLANS"
+       },
+       {
+        "v1": "position: sticky; top: 124px; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); min-height: 560px; background: rgb(222, 227, 234); color: rgb(11, 19, 32); border: 1px solid rgba(11, 19, 32, 0.1);",
+        "v2": "color: rgb(27, 49, 80);",
+        "t1": "02 / 04",
+        "t2": "For founders & marketers",
+        "t3": "Brand & Identity",
+        "t4": "Positioning, naming and visual identity systems that make your company recognisable and easy to choose.",
+        "g1": [
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Positioning"
+         },
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Visual identity"
+         },
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Valuation"
+         },
+         {
+          "v1": "background: rgb(27, 49, 80);",
+          "t1": "Integration"
+         }
+        ],
+        "a1": "/contact#contact",
+        "v3": "border-bottom: 1.5px solid rgb(27, 49, 80); color: rgb(11, 19, 32);",
+        "t5": "Discuss a project",
+        "a2": "assets/images/photo-1556761175-5973dc0f32e7-1400.jpg",
+        "a3": "Brand & Identity",
+        "t6": "$12B",
+        "t7": "PROJECTS LAUNCHED"
+       },
+       {
+        "v1": "position: sticky; top: 152px; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); min-height: 560px; background: rgb(27, 49, 80); color: rgb(242, 240, 234); border: 1px solid rgba(242, 240, 234, 0.1);",
+        "v2": "color: var(--ac, #D4A24C);",
+        "t1": "03 / 04",
+        "t2": "For product & marketing teams",
+        "t3": "Digital Products",
+        "t4": "Websites, platforms and apps designed and built by one team, from first prototype to launch.",
+        "g1": [
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Websites"
+         },
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Web apps"
+         },
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Supply chain"
+         },
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Interim leadership"
+         }
+        ],
+        "a1": "/contact#contact",
+        "v3": "border-bottom: 1.5px solid var(--ac, #D4A24C); color: rgb(242, 240, 234);",
+        "t5": "Discuss a project",
+        "a2": "assets/images/photo-1460925895917-afdab827c52f-1400.jpg",
+        "a3": "Digital Products",
+        "t6": "+18%",
+        "t7": "AVG. EBITDA LIFT"
+       },
+       {
+        "v1": "position: sticky; top: 180px; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); min-height: 560px; background: rgb(11, 19, 32); color: rgb(242, 240, 234); border: 1px solid rgba(242, 240, 234, 0.1);",
+        "v2": "color: var(--ac, #D4A24C);",
+        "t1": "04 / 04",
+        "t2": "For growth teams",
+        "t3": "Growth Marketing",
+        "t4": "Campaigns, content and performance media measured against revenue, not vanity metrics.",
+        "g1": [
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Campaigns"
+         },
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Content"
+         },
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "ESG reporting"
+         },
+         {
+          "v1": "background: var(--ac, #D4A24C);",
+          "t1": "Risk frameworks"
+         }
+        ],
+        "a1": "/contact#contact",
+        "v3": "border-bottom: 1.5px solid var(--ac, #D4A24C); color: rgb(242, 240, 234);",
+        "t5": "Discuss a project",
+        "a2": "assets/images/photo-1454165804606-c3d57bc86b40-1400.jpg",
+        "a3": "Growth Marketing",
+        "t6": "0",
+        "t7": "MISSED DEADLINES"
+       }
+      ]
+     }
+    },
+    {
+     "type": "process-section",
+     "content": {
+      "t1": "HOW WE WORK",
+      "t2": "A clear path from",
+      "t3": "question to result.",
+      "t4": "Fixed scopes, weekly checkpoints and one partner accountable from start to finish.",
+      "g1": [
+       {
+        "v1": "border: 1px solid rgba(242, 240, 234, 0.12); background: transparent;",
+        "v2": "width: 100%;",
+        "v3": "color: transparent;",
+        "t1": "01",
+        "t2": "Diagnose",
+        "t3": "We map the problem, the data and the people involved, then agree what success looks like.",
+        "t4": "WEEKS 1–2"
+       },
+       {
+        "v1": "border: 1px solid rgba(212, 162, 76, 0.5); background: rgba(242, 240, 234, 0.06);",
+        "v2": "width: 100%;",
+        "v3": "color: var(--ac, #D4A24C);",
+        "t1": "02",
+        "t2": "Design",
+        "t3": "Options are tested against your economics and constraints before we commit to a plan.",
+        "t4": "WEEKS 3–5"
+       },
+       {
+        "v1": "border: 1px solid rgba(242, 240, 234, 0.12); background: transparent;",
+        "v2": "width: 0%;",
+        "v3": "color: transparent;",
+        "t1": "03",
+        "t2": "Deliver",
+        "t3": "Our team works inside yours to implement, with weekly checkpoints and clear owners.",
+        "t4": "WEEKS 6–16"
+       },
+       {
+        "v1": "border: 1px solid rgba(242, 240, 234, 0.12); background: transparent;",
+        "v2": "width: 0%;",
+        "v3": "color: transparent;",
+        "t1": "04",
+        "t2": "Sustain",
+        "t3": "We hand over tools, dashboards and routines so the results hold after we leave.",
+        "t4": "ONGOING"
+       }
+      ]
+     }
+    },
+    {
+     "type": "numbers-section-2",
+     "content": {
+      "v1": "grid-template-columns: minmax(0px, 1.3fr) minmax(0px, 0.7fr); --nv-d: 0.16s;",
+      "t1": "Twenty years of results,",
+      "t2": "measured honestly.",
+      "t3": "Figures for calendar year 2025. We report outcomes the same way we ask our clients to: against the plan, every quarter.",
+      "g1": [
+       {
+        "v1": "width: 81.9988%;",
+        "v2": "r43ce348",
+        "t1": "SINCE 2006",
+        "t2": "546",
+        "t3": "Engagements delivered"
+       },
+       {
+        "v1": "width: 93.9986%;",
+        "v2": "ra0dde47",
+        "t1": "RETENTION",
+        "t2": "94%",
+        "t3": "Client retention rate"
+       },
+       {
+        "v1": "width: 59.9991%;",
+        "v2": "r2625f19",
+        "t1": "PARTNERS",
+        "t2": "38",
+        "t3": "Senior partners"
+       },
+       {
+        "v1": "width: 75.9989%;",
+        "v2": "r9f91d7a",
+        "t1": "CAMPAIGN REACH",
+        "t2": "1200+",
+        "t3": "Campaigns launched"
+       }
+      ],
+      "g2": [
+       {
+        "a1": "assets/images/logos/visa-f2f0ea.png",
+        "a2": "Visa",
+        "t1": "Visa"
+       },
+       {
+        "a1": "assets/images/logos/mastercard-f2f0ea.png",
+        "a2": "Mastercard",
+        "t1": "Mastercard"
+       },
+       {
+        "a1": "assets/images/logos/stripe-f2f0ea.png",
+        "a2": "Stripe",
+        "t1": "Stripe"
+       },
+       {
+        "a1": "assets/images/logos/paypal-f2f0ea.png",
+        "a2": "PayPal",
+        "t1": "PayPal"
+       },
+       {
+        "a1": "assets/images/logos/intel-f2f0ea.png",
+        "a2": "Intel",
+        "t1": "Intel"
+       },
+       {
+        "a1": "assets/images/logos/samsung-f2f0ea.png",
+        "a2": "Samsung",
+        "t1": "Samsung"
+       },
+       {
+        "a1": "assets/images/logos/sony-f2f0ea.png",
+        "a2": "Sony",
+        "t1": "Sony"
+       },
+       {
+        "a1": "assets/images/logos/airbnb-f2f0ea.png",
+        "a2": "Airbnb",
+        "t1": "Airbnb"
+       },
+       {
+        "a1": "assets/images/logos/spotify-f2f0ea.png",
+        "a2": "Spotify",
+        "t1": "Spotify"
+       },
+       {
+        "a1": "assets/images/logos/netflix-f2f0ea.png",
+        "a2": "Netflix",
+        "t1": "Netflix"
+       },
+       {
+        "a1": "assets/images/logos/visa-f2f0ea.png",
+        "a2": "Visa",
+        "t1": "Visa"
+       },
+       {
+        "a1": "assets/images/logos/mastercard-f2f0ea.png",
+        "a2": "Mastercard",
+        "t1": "Mastercard"
+       },
+       {
+        "a1": "assets/images/logos/stripe-f2f0ea.png",
+        "a2": "Stripe",
+        "t1": "Stripe"
+       },
+       {
+        "a1": "assets/images/logos/paypal-f2f0ea.png",
+        "a2": "PayPal",
+        "t1": "PayPal"
+       },
+       {
+        "a1": "assets/images/logos/intel-f2f0ea.png",
+        "a2": "Intel",
+        "t1": "Intel"
+       },
+       {
+        "a1": "assets/images/logos/samsung-f2f0ea.png",
+        "a2": "Samsung",
+        "t1": "Samsung"
+       },
+       {
+        "a1": "assets/images/logos/sony-f2f0ea.png",
+        "a2": "Sony",
+        "t1": "Sony"
+       },
+       {
+        "a1": "assets/images/logos/airbnb-f2f0ea.png",
+        "a2": "Airbnb",
+        "t1": "Airbnb"
+       },
+       {
+        "a1": "assets/images/logos/spotify-f2f0ea.png",
+        "a2": "Spotify",
+        "t1": "Spotify"
+       },
+       {
+        "a1": "assets/images/logos/netflix-f2f0ea.png",
+        "a2": "Netflix",
+        "t1": "Netflix"
+       }
+      ]
+     }
+    },
+    {
+     "type": "faq-section--2",
+     "content": {
+      "t1": "FAQ",
+      "t2": "Questions clients",
+      "t3": "ask first.",
+      "t4": "Can’t find what you need? Speak directly with a partner.",
+      "a1": "tel:+12126205682",
+      "t5": "Call +1 212 620 5682",
+      "g1": [
+       {
+        "t1": "How are engagements priced?",
+        "v1": "background: rgb(11, 19, 32); color: rgb(242, 240, 234); transform: rotate(45deg);",
+        "v2": "grid-template-rows: 1fr;",
+        "t2": "Most work is scoped at a fixed fee after a short diagnostic, so you know the cost before we start. Longer programmes can include a performance-linked component."
+       },
+       {
+        "t1": "What size of company do you work with?",
+        "v1": "background: transparent; color: var(--ink, #0B1320); transform: none;",
+        "v2": "grid-template-rows: 0fr;",
+        "t2": "Typically businesses with revenue between $50M and $2B, along with the investors and boards behind them."
+       },
+       {
+        "t1": "How quickly can you start?",
+        "v1": "background: transparent; color: var(--ink, #0B1320); transform: none;",
+        "v2": "grid-template-rows: 0fr;",
+        "t2": "A partner-led team can usually be in place within two weeks of agreeing scope."
+       },
+       {
+        "t1": "Do you work outside the United States?",
+        "v1": "background: transparent; color: var(--ink, #0B1320); transform: none;",
+        "v2": "grid-template-rows: 0fr;",
+        "t2": "Yes. Offices in New York, London and Singapore let us run engagements across North America, Europe and Asia."
+       },
+       {
+        "t1": "Will a partner really be involved day to day?",
+        "v1": "background: transparent; color: var(--ink, #0B1320); transform: none;",
+        "v2": "grid-template-rows: 0fr;",
+        "t2": "Yes. Every engagement has a named partner who attends weekly sessions and is accountable for the outcome."
+       }
+      ]
+     }
+    },
+    {
+     "type": "cta-section",
+     "content": {
+      "v1": null,
+      "t1": "START A CONVERSATION",
+      "t2": "Have a decision in front of you?",
+      "t3": "Let’s talk.",
+      "a1": "/contact#contact",
+      "t4": "Book a consultation",
+      "a2": "tel:+12126205682",
+      "t5": "+1 212 620 5682"
+     }
+    }
+   ]
+  },
+  {
+   "key": "portfolio",
+   "slug": "portfolio",
+   "title": "Portfolio",
+   "meta_title": "Home 01 – Case Studies | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "assets/images/photo-1486406146926-c627a92ad1ab-2400.jpg",
+      "a2": "",
+      "a3": "/",
+      "t1": "HOME",
+      "t2": "CASE STUDIES",
+      "t3": "Work that",
+      "t4": "speaks for itself.",
+      "t5": "Selected engagements across banking, real estate, consumer goods and payments, with the results our clients measured.",
+      "g1": [
+       {
+        "a1": "#work",
+        "t1": "Selected work"
+       },
+       {
+        "a1": "#numbers",
+        "t1": "By the numbers"
+       },
+       {
+        "a1": "#voices",
+        "t1": "Client voices"
+       }
+      ]
+     }
+    },
+    {
+     "type": "case-studies-section",
+     "content": {
+      "t1": "SELECTED WORK",
+      "t2": "Results our clients",
+      "t3": "can count.",
+      "t4": "A selection of recent engagements across banking, real estate, consumer goods and payments.",
+      "t5": "KEEP SCROLLING",
+      "g1": [
+       {
+        "a1": "/contact#contact",
+        "a2": "assets/images/photo-1611974789855-9c2a0a7236a3-1200.jpg",
+        "a3": "Halden Capital",
+        "t1": "01",
+        "t2": "BANKING · 2025",
+        "t3": "Halden Capital",
+        "t4": "Rebrand and digital banking website for a regional lender, lifting online applications.",
+        "t5": "+31%",
+        "t6": "LOAN VOLUME"
+       },
+       {
+        "a1": "/contact#contact",
+        "a2": "assets/images/photo-1560518883-ce09059eeffa-1200.jpg",
+        "a3": "Arbor & Stone",
+        "t1": "02",
+        "t2": "REAL ESTATE · 2025",
+        "t3": "Arbor & Stone",
+        "t4": "New brand identity and leasing campaign for a mixed-use property portfolio.",
+        "t5": "$240M",
+        "t6": "PIPELINE GENERATED"
+       },
+       {
+        "a1": "/contact#contact",
+        "a2": "assets/images/photo-1500382017468-9049fed747ef-1200.jpg",
+        "a3": "Fieldgrain Foods",
+        "t1": "03",
+        "t2": "CONSUMER · 2024",
+        "t3": "Fieldgrain Foods",
+        "t4": "Packaging refresh and e-commerce launch across 14 markets.",
+        "t5": "+4.2 pts",
+        "t6": "ONLINE SALES"
+       },
+       {
+        "a1": "/contact#contact",
+        "a2": "assets/images/photo-1556761175-5973dc0f32e7-1200.jpg",
+        "a3": "Meridian Pay",
+        "t1": "04",
+        "t2": "PAYMENTS · 2024",
+        "t3": "Meridian Pay",
+        "t4": "Market-entry strategy and partner selection for a payments platform expanding into the EU.",
+        "t5": "3 markets",
+        "t6": "IN 12 MONTHS"
+       }
+      ],
+      "a1": "/contact#contact",
+      "t6": "YOUR COMPANY",
+      "t7": "Could be our next case study.",
+      "t8": "Start a conversation",
+      "t9": "01",
+      "t10": "04"
+     }
+    },
+    {
+     "type": "numbers-section-2",
+     "content": {
+      "v1": "grid-template-columns:minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+      "t1": "Twenty years of results,",
+      "t2": "measured honestly.",
+      "t3": "Figures for calendar year 2025. We report outcomes the same way we ask our clients to: against the plan, every quarter.",
+      "g1": [
+       {
+        "v1": "width: 82%;",
+        "v2": null,
+        "t1": "SINCE 2006",
+        "t2": "546",
+        "t3": "Engagements delivered"
+       },
+       {
+        "v1": "width: 94%;",
+        "v2": null,
+        "t1": "RETENTION",
+        "t2": "94%",
+        "t3": "Client retention rate"
+       },
+       {
+        "v1": "width: 60%;",
+        "v2": null,
+        "t1": "PARTNERS",
+        "t2": "38",
+        "t3": "Senior partners"
+       },
+       {
+        "v1": "width: 76%;",
+        "v2": null,
+        "t1": "CAMPAIGN REACH",
+        "t2": "1200+",
+        "t3": "Campaigns launched"
+       }
+      ],
+      "g2": [
+       {
+        "a1": "assets/images/logos/visa-f2f0ea.png",
+        "a2": "Visa",
+        "t1": "Visa"
+       },
+       {
+        "a1": "assets/images/logos/mastercard-f2f0ea.png",
+        "a2": "Mastercard",
+        "t1": "Mastercard"
+       },
+       {
+        "a1": "assets/images/logos/stripe-f2f0ea.png",
+        "a2": "Stripe",
+        "t1": "Stripe"
+       },
+       {
+        "a1": "assets/images/logos/paypal-f2f0ea.png",
+        "a2": "PayPal",
+        "t1": "PayPal"
+       },
+       {
+        "a1": "assets/images/logos/intel-f2f0ea.png",
+        "a2": "Intel",
+        "t1": "Intel"
+       },
+       {
+        "a1": "assets/images/logos/samsung-f2f0ea.png",
+        "a2": "Samsung",
+        "t1": "Samsung"
+       },
+       {
+        "a1": "assets/images/logos/sony-f2f0ea.png",
+        "a2": "Sony",
+        "t1": "Sony"
+       },
+       {
+        "a1": "assets/images/logos/airbnb-f2f0ea.png",
+        "a2": "Airbnb",
+        "t1": "Airbnb"
+       },
+       {
+        "a1": "assets/images/logos/spotify-f2f0ea.png",
+        "a2": "Spotify",
+        "t1": "Spotify"
+       },
+       {
+        "a1": "assets/images/logos/netflix-f2f0ea.png",
+        "a2": "Netflix",
+        "t1": "Netflix"
+       },
+       {
+        "a1": "assets/images/logos/visa-f2f0ea.png",
+        "a2": "Visa",
+        "t1": "Visa"
+       },
+       {
+        "a1": "assets/images/logos/mastercard-f2f0ea.png",
+        "a2": "Mastercard",
+        "t1": "Mastercard"
+       },
+       {
+        "a1": "assets/images/logos/stripe-f2f0ea.png",
+        "a2": "Stripe",
+        "t1": "Stripe"
+       },
+       {
+        "a1": "assets/images/logos/paypal-f2f0ea.png",
+        "a2": "PayPal",
+        "t1": "PayPal"
+       },
+       {
+        "a1": "assets/images/logos/intel-f2f0ea.png",
+        "a2": "Intel",
+        "t1": "Intel"
+       },
+       {
+        "a1": "assets/images/logos/samsung-f2f0ea.png",
+        "a2": "Samsung",
+        "t1": "Samsung"
+       },
+       {
+        "a1": "assets/images/logos/sony-f2f0ea.png",
+        "a2": "Sony",
+        "t1": "Sony"
+       },
+       {
+        "a1": "assets/images/logos/airbnb-f2f0ea.png",
+        "a2": "Airbnb",
+        "t1": "Airbnb"
+       },
+       {
+        "a1": "assets/images/logos/spotify-f2f0ea.png",
+        "a2": "Spotify",
+        "t1": "Spotify"
+       },
+       {
+        "a1": "assets/images/logos/netflix-f2f0ea.png",
+        "a2": "Netflix",
+        "t1": "Netflix"
+       }
+      ]
+     }
+    },
+    {
+     "type": "testimonials-section-2",
+     "content": {
+      "g1": [
+       {
+        "a1": "assets/images/photo-1573497019940-1c28c88b4f3e-900.jpg",
+        "a2": "Dalia Moreno",
+        "v1": "clip-path: inset(0px); z-index: 3;"
+       },
+       {
+        "a1": "assets/images/photo-1500648767791-00dcc994a43e-900.jpg",
+        "a2": "James Whitcombe",
+        "v1": "clip-path: inset(100% 0px 0px); z-index: 1;"
+       },
+       {
+        "a1": "assets/images/photo-1494790108377-be9c29b29330-900.jpg",
+        "a2": "Priya Natarajan",
+        "v1": "clip-path: inset(0px); z-index: 2;"
+       }
+      ],
+      "t1": "4.9 / 5",
+      "t2": "400+ CLIENT REVIEWS",
+      "t3": "CLIENT VOICES",
+      "g2": [
+       {
+        "v1": "opacity: 1; transform: none; pointer-events: auto;",
+        "t1": "“Northvale asked the questions our board had been avoiding. The plan they built is one we could actually execute.”",
+        "t2": "Dalia Moreno",
+        "t3": "CEO · HALDEN CAPITAL"
+       },
+       {
+        "v1": "opacity: 0; transform: translateY(24px); pointer-events: none;",
+        "t1": "“The partners were in the room every week. That level of senior attention made the difference on a complex rebrand.”",
+        "t2": "James Whitcombe",
+        "t3": "CFO · ARBOR & STONE"
+       },
+       {
+        "v1": "opacity: 0; transform: translateY(24px); pointer-events: none;",
+        "t1": "“Practical, fast and candid. They helped us launch a new brand in record time.”",
+        "t2": "Priya Natarajan",
+        "t3": "COO · FIELDGRAIN FOODS"
+       }
+      ]
+     }
+    },
+    {
+     "type": "cta-section",
+     "content": {
+      "v1": "--nv-d: 0.08s;",
+      "t1": "START A CONVERSATION",
+      "t2": "Have a decision in front of you?",
+      "t3": "Let’s talk.",
+      "a1": "/contact#contact",
+      "t4": "Book a consultation",
+      "a2": "tel:+12126205682",
+      "t5": "+1 212 620 5682"
+     }
+    }
+   ]
+  },
+  {
+   "key": "post",
+   "slug": null,
+   "title": "Blog Details",
+   "meta_title": "Home 01 – Blog Details | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "header__div-7",
+     "content": {}
+    },
+    {
+     "type": "article-header-section",
+     "content": {
+      "a1": "/",
+      "t1": "HOME",
+      "a2": "/blog",
+      "t2": "INSIGHTS",
+      "t3": "MARKETS",
+      "t4": "How private credit is reshaping",
+      "t5": "mid-market deals.",
+      "t6": "Non-bank lenders now fund a growing share of mid-market buyouts. We look at what that changes for owners, boards and deal timelines.",
+      "a3": "assets/images/photo-1494790108377-be9c29b29330-160x160.jpg",
+      "a4": "",
+      "t7": "Marcus Bell",
+      "t8": "PARTNER, TRANSACTIONS · SEP 24, 2026 · 6 MIN READ",
+      "g1": [
+       {
+        "v1": "Share on LinkedIn",
+        "v2": "article-header__span-9"
+       },
+       {
+        "v1": "Share on X",
+        "v2": "article-header__span-10"
+       },
+       {
+        "v1": "Share by email",
+        "v2": "article-header__span-11"
+       },
+       {
+        "v1": "Copy link",
+        "v2": "article-header__span-12"
+       }
+      ]
+     }
+    },
+    {
+     "type": "article-header__div-10",
+     "content": {
+      "a1": "assets/images/photo-1486312338219-ce68d2c6f44d-2200.jpg",
+      "a2": "Analyst reviewing financial data",
+      "g1": [
+       {
+        "t1": "DEAL TEAMS ARE SPENDING MORE TIME WITH NON-BANK LENDERS"
+       },
+       {
+        "t1": "PHOTO · UNSPLASH"
+       }
+      ]
+     }
+    },
+    {
+     "type": "article-body-section",
+     "content": {
+      "t1": "IN THIS ARTICLE",
+      "g1": [
+       {
+        "a1": "#art-1",
+        "t1": "01",
+        "t2": "Why the shift is happening"
+       },
+       {
+        "a1": "#art-2",
+        "t1": "02",
+        "t2": "What changes for owners"
+       },
+       {
+        "a1": "#art-3",
+        "t1": "03",
+        "t2": "The numbers behind it"
+       },
+       {
+        "a1": "#art-4",
+        "t1": "04",
+        "t2": "How boards should respond"
+       }
+      ],
+      "g2": [
+       {
+        "t1": "READING PROGRESS"
+       },
+       {
+        "t1": "0%"
+       }
+      ],
+      "t2": "Discuss this with a partner",
+      "t3": "Thirty minutes, no obligation.",
+      "a1": "/contact#contact",
+      "t4": "Book a call",
+      "t5": "F",
+      "t6": "ive years ago, a mid-market buyout was almost always financed by a syndicate of banks. Today, a growing share of those deals close with a single private credit fund on the other side of the table, and that changes more than the cost of capital.",
+      "t7": "01",
+      "t8": "Why the shift is happening",
+      "g3": [
+       {
+        "t1": "Tighter bank capital rules and a long period of strong fundraising have pushed direct lenders into deals that used to belong to banks. They can offer speed, certainty of execution and flexible structures that a syndicate struggles to match."
+       },
+       {
+        "t1": "For sponsors and founders, the appeal is simple: fewer counterparties, faster answers and terms negotiated with one decision-maker rather than many."
+       }
+      ],
+      "t9": "“The question is no longer whether private credit will be in the room. It is whether the board understands the terms it is agreeing to.”",
+      "t10": "MARCUS BELL, PARTNER",
+      "t11": "02",
+      "t12": "What changes for owners",
+      "t13": "Direct lenders tend to hold loans to maturity, which means the relationship lasts for the life of the deal. That can be an advantage in a downturn, but it also means covenants and reporting obligations need to be negotiated with care from day one.",
+      "g4": [
+       {
+        "t1": "Pricing is typically higher than bank debt, offset by speed and flexibility"
+       },
+       {
+        "t1": "Covenant packages vary widely between lenders and deserve close review"
+       },
+       {
+        "t1": "Reporting expectations are more frequent and more detailed"
+       },
+       {
+        "t1": "Refinancing options can narrow if performance slips"
+       }
+      ],
+      "a2": "assets/images/photo-1556761175-5973dc0f32e7-1600.jpg",
+      "a3": "Board meeting",
+      "t14": "BOARDS ARE TAKING A MORE ACTIVE ROLE IN FINANCING DECISIONS",
+      "t15": "03",
+      "t16": "The numbers behind it",
+      "t17": "Across the engagements we advised on in the past two years, the pattern is consistent.",
+      "g5": [
+       {
+        "t1": "62%",
+        "t2": "of deals included a direct lender"
+       },
+       {
+        "t1": "4.5 wks",
+        "t2": "faster average time to close"
+       },
+       {
+        "t1": "+180 bps",
+        "t2": "average pricing premium"
+       }
+      ],
+      "t18": "04",
+      "t19": "How boards should respond",
+      "g6": [
+       {
+        "t1": "Treat the financing as a strategic decision, not a box to tick at the end of a process. Run a competitive lender process early, model downside scenarios against the proposed covenants, and agree in advance who on the board owns the lender relationship."
+       },
+       {
+        "t1": "Done well, private credit can give a company room to execute its plan. Done in a hurry, it can quietly constrain the next five years."
+       }
+      ],
+      "g7": [
+       {
+        "a1": "/blog",
+        "t1": "Private credit"
+       },
+       {
+        "a1": "/blog",
+        "t1": "M&A"
+       },
+       {
+        "a1": "/blog",
+        "t1": "Capital markets"
+       },
+       {
+        "a1": "/blog",
+        "t1": "Board governance"
+       }
+      ],
+      "a4": "assets/images/photo-1494790108377-be9c29b29330-200x200.jpg",
+      "a5": "",
+      "t20": "ABOUT THE AUTHOR",
+      "t21": "Marcus Bell",
+      "t22": "Partner in our transactions practice. Marcus has advised on more than 80 buy- and sell-side deals across North America and Europe.",
+      "a6": "/about-us#team",
+      "t23": "View profile",
+      "a7": "/blog/__first_post__",
+      "t24": "PREVIOUS",
+      "t25": "Five signals to watch as interest rates settle",
+      "a8": "/blog/__first_post__",
+      "t26": "NEXT",
+      "t27": "A practical guide to the first 100 days after a merger"
+     }
+    },
+    {
+     "type": "related-section",
+     "content": {
+      "t1": "KEEP READING",
+      "t2": "Related",
+      "t3": "reading.",
+      "a1": "/blog",
+      "t4": "All insights",
+      "g1": [
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1486312338219-ce68d2c6f44d-1000.jpg",
+        "a3": "",
+        "t1": "MARKETS",
+        "t2": "SEP 24, 2026",
+        "t3": "6 MIN READ",
+        "t4": "How AI is changing brand search"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1517245386807-bb43f82c33c4-1000.jpg",
+        "a3": "",
+        "t1": "OPERATIONS",
+        "t2": "SEP 10, 2026",
+        "t3": "8 MIN READ",
+        "t4": "A practical guide to the first 100 days after a merger"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1499951360447-b19be8fe80f5-1000.jpg",
+        "a3": "",
+        "t1": "LEADERSHIP",
+        "t2": "AUG 28, 2026",
+        "t3": "5 MIN READ",
+        "t4": "What high-growth brands do differently"
+       }
+      ]
+     }
+    },
+    {
+     "type": "newsletter-section",
+     "content": {
+      "t1": "NEWSLETTER",
+      "t2": "One considered note",
+      "t3": "a month.",
+      "a1": "Your work email",
+      "t4": "Subscribe",
+      "t5": "No spam. Unsubscribe at any time."
+     }
+    },
+    {
+     "type": "cta-section",
+     "content": {
+      "v1": null,
+      "t1": "START A CONVERSATION",
+      "t2": "Have a decision in front of you?",
+      "t3": "Let’s talk.",
+      "a1": "/contact#contact",
+      "t4": "Book a consultation",
+      "a2": "tel:+12126205682",
+      "t5": "+1 212 620 5682"
+     }
+    }
+   ]
+  },
+  {
+   "key": "blog",
+   "slug": "blog",
+   "title": "Blog",
+   "meta_title": "Home 01 – Blog | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "assets/images/photo-1499951360447-b19be8fe80f5-2400.jpg",
+      "a2": "",
+      "a3": "/",
+      "t1": "HOME",
+      "t2": "INSIGHTS",
+      "t3": "Perspectives from",
+      "t4": "our partners.",
+      "t5": "Research, notes and outlooks on markets, management and capital, written by the people doing the work.",
+      "g1": [
+       {
+        "a1": "#featured",
+        "t1": "Featured"
+       },
+       {
+        "a1": "#insights",
+        "t1": "All articles"
+       },
+       {
+        "a1": "#newsletter",
+        "t1": "Newsletter"
+       }
+      ]
+     }
+    },
+    {
+     "type": "featured-section",
+     "content": {
+      "a1": "/blog/__first_post__",
+      "a2": "assets/images/photo-1542744173-8e7e53415bb0-1600.jpg",
+      "a3": "",
+      "t1": "FEATURED",
+      "t2": "OUTLOOK · OCT 01, 2026 · 12 MIN READ",
+      "t3": "2026 Capital Markets Outlook:",
+      "t4": "what boards should prepare for",
+      "t5": "Our annual view on financing conditions, deal activity and the operating priorities we expect to matter most over the next eighteen months.",
+      "a4": "assets/images/photo-1519085360753-af0119f7cbe7-160x160.jpg",
+      "a5": "",
+      "t6": "Eleanor Hayes",
+      "t7": "Managing Partner",
+      "t8": "Read the report"
+     }
+    },
+    {
+     "type": "insights-section-2",
+     "content": {
+      "t1": "INSIGHTS",
+      "t2": "Latest",
+      "t3": "thinking.",
+      "a1": "#insights",
+      "t4": "All insights",
+      "g1": [
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1486312338219-ce68d2c6f44d-1000.jpg",
+        "a3": "",
+        "t1": "MARKETS",
+        "t2": "SEP 24, 2026",
+        "t3": "6 MIN READ",
+        "t4": "How AI is changing brand search"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1517245386807-bb43f82c33c4-1000.jpg",
+        "a3": "",
+        "t1": "OPERATIONS",
+        "t2": "SEP 10, 2026",
+        "t3": "8 MIN READ",
+        "t4": "A practical guide to the first 100 days after a merger"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": null,
+        "a2": "assets/images/photo-1499951360447-b19be8fe80f5-1000.jpg",
+        "a3": "",
+        "t1": "LEADERSHIP",
+        "t2": "AUG 28, 2026",
+        "t3": "5 MIN READ",
+        "t4": "What high-growth brands do differently"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1460925895917-afdab827c52f-1000.jpg",
+        "a3": "",
+        "t1": "FINANCE",
+        "t2": "AUG 02, 2026",
+        "t3": "4 MIN READ",
+        "t4": "Five signals to watch as interest rates settle"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1454165804606-c3d57bc86b40-1000.jpg",
+        "a3": "",
+        "t1": "STRATEGY",
+        "t2": "JUL 18, 2026",
+        "t3": "7 MIN READ",
+        "t4": "Choosing where to play when every market looks crowded"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1551288049-bebda4e38f71-1000.jpg",
+        "a3": "",
+        "t1": "RISK",
+        "t2": "JUL 03, 2026",
+        "t3": "6 MIN READ",
+        "t4": "Building a risk framework the board will actually use"
+       }
+      ]
+     }
+    },
+    {
+     "type": "newsletter-section",
+     "content": {
+      "t1": "NEWSLETTER",
+      "t2": "One considered note",
+      "t3": "a month.",
+      "a1": "Your work email",
+      "t4": "Subscribe",
+      "t5": "No spam. Unsubscribe at any time."
+     }
+    },
+    {
+     "type": "cta-section",
+     "content": {
+      "v1": null,
+      "t1": "START A CONVERSATION",
+      "t2": "Have a decision in front of you?",
+      "t3": "Let’s talk.",
+      "a1": "/contact#contact",
+      "t4": "Book a consultation",
+      "a2": "tel:+12126205682",
+      "t5": "+1 212 620 5682"
+     }
+    }
+   ]
+  },
+  {
+   "key": "contact",
+   "slug": "contact",
+   "title": "Contact",
+   "meta_title": "Home 01 – Contact | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "assets/images/photo-1497366216548-37526070297c-2400.jpg",
+      "a2": "",
+      "a3": "/",
+      "t1": "HOME",
+      "t2": "CONTACT",
+      "t3": "Let’s start",
+      "t4": "a conversation.",
+      "t5": "Tell us about the decision in front of you. A partner will reply within one business day.",
+      "g1": [
+       {
+        "a1": "#contact",
+        "t1": "Send a request"
+       },
+       {
+        "a1": "#offices",
+        "t1": "Our offices"
+       },
+       {
+        "a1": "#faq",
+        "t1": "FAQ"
+       }
+      ]
+     }
+    },
+    {
+     "type": "contact-form-section",
+     "content": {
+      "t1": "GET IN TOUCH",
+      "t2": "Tell us what’s",
+      "t3": "on the table.",
+      "t4": "Share a few details and a partner, not a sales team, will come back to you within one business day.",
+      "g1": [
+       {
+        "a1": "mailto:hello@northvale.co",
+        "v1": "mask: url(data:image/svg+xml,%3Csvg%20class%3D%22lucide%20lucide-mail%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20xmlns%3Ac2pa%3D%22http%3A%2F%2Fc2pa.org%2Fmanifest%22%3E%3Cmetadata%3E%3Cc2pa%3Amanifest%3EAAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2OGNlZDYwMS0wMjA2LTRjZGEtOGQ1NC0yMTM1YWJlODUzNmIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNZL1z86uk%2BYj%2FSLMxV4PvkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplNjRlOWVlOC1jYzJmLTRlOTEtODc3OC01YjEzNWRlYmI5MjRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoe4Pj99S98rRhKK59mGXK%2FgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggXulCAEra%2B%2BagGOjw4LnUtKMk1HTebE8YE9wOK7vNx%2BqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNPQkERsFSVX0OoNG32NZXkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFQdjm6LLUCr99w7AGvVKVYiYPiO1sumYT%2BL6FkVJMLmZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQEPZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjY4Y2VkNjAxLTAyMDYtNGNkYS04ZDU0LTIxMzVhYmU4NTM2Yi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjEyMzI5YWZhLTMzYTUtNDBjMy04ZGQ4LTEwODVhYzBkMjM3NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBe6UIAStr75qAY6PDgudS0oyTUdN5sTxgT3A4ru83H6qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggj8pQKMIgYsGPiwuETELFDtWlzO4juPVEkGfoM74OTxKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggn4RgmLG4zY0mWKyV4UvIiODSXXIMe3VxFHnm6t2EChB0Y2xhaW1fZ2VuZXJhdG9yX2luZm%2BjZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g%2FoGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd%2F3cyjxFA3Qo5S46fX0%2FihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB%2FwQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB%2FwQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj%2BOPEz5o%2BnMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn%2FaArXyTwFAZfKrPzxF2vPoJNf1%2BUCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9%2B1rdDwSPLMOPOjKuiXjoU%2FpUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNLQwXbwM%2FITTHWP4t1H2gPAxDonp%2BiqNxqdTINd1xvPL9D3B%2FG0LU%2FeqCxNdKQE2TRFKAme1EaSYHQKQiMHQDs%3D%3C%2Fc2pa%3Amanifest%3E%3C%2Fmetadata%3E%20%3Crect%20width%3D%2220%22%20height%3D%2216%22%20x%3D%222%22%20y%3D%224%22%20rx%3D%222%22%3E%3C%2Frect%3E%20%3Cpath%20d%3D%22m22%207-8.97%205.7a1.94%201.94%200%200%201-2.06%200L2%207%22%3E%3C%2Fpath%3E%20%3C%2Fsvg%3E) center center / contain no-repeat;",
+        "t1": "EMAIL US",
+        "t2": "hello@northvale.co"
+       },
+       {
+        "a1": "tel:+12126205682",
+        "v1": "mask: url(data:image/svg+xml,%3Csvg%20class%3D%22lucide%20lucide-phone%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20xmlns%3Ac2pa%3D%22http%3A%2F%2Fc2pa.org%2Fmanifest%22%3E%3Cmetadata%3E%3Cc2pa%3Amanifest%3EAAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0ODEzMWFmOS03ZDQxLTQxMTYtOTA2NC01ODhlYmEyODBhODEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDgPsofanKEfcSPwmBk1EAcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4YzBmZGE2ZC00NWExLTQxMzMtOTNlYS00NTI0YTcyYzM4ZTZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNottTtASZYs0iCKZN7xeTsBQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggINKrk6%2BFXKBrojlLVBhh9%2FGn0d2WbFww7GAk13QfQuykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBKrONtkbP9qndlyGBMH4p0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGJm4COCbDEb6Q6XqVhstGEINYVHWSRuA3icpYZz%2BKAUZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQEQZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQ4MTMxYWY5LTdkNDEtNDExNi05MDY0LTU4OGViYTI4MGE4MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjViYzljM2M4LTg0NDUtNGZiYy1hOThiLWVhZDE1NmQ1NmRiNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAg0quTr4VcoGuiOUtUGGH38afR3ZZsXDDsYCTXdB9C7KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggF0d7h6N6I9w%2FMKbqkLZ%2BPO6nGa6b%2Fw%2Bb4tsJVYvm%2BR%2BiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg1T03wKtd%2BW4PiSyl8pd3miRy0LqAeU6Hpa6sj%2FMk%2FJl0Y2xhaW1fZ2VuZXJhdG9yX2luZm%2BjZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g%2FoGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd%2F3cyjxFA3Qo5S46fX0%2FihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB%2FwQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB%2FwQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj%2BOPEz5o%2BnMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn%2FaArXyTwFAZfKrPzxF2vPoJNf1%2BUCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9%2B1rdDwSPLMOPOjKuiXjoU%2FpUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDUn%2FvOXhblFMaQS0%2Ft%2BuX8%2B78lEYsK0fGcllp%2BKxdEpOvBHpFmDaxekipbz0BbOZDjotzlR0zsyPrdoymEiCBw%3D%3C%2Fc2pa%3Amanifest%3E%3C%2Fmetadata%3E%20%3Cpath%20d%3D%22M22%2016.92v3a2%202%200%200%201-2.18%202%2019.79%2019.79%200%200%201-8.63-3.07%2019.5%2019.5%200%200%201-6-6%2019.79%2019.79%200%200%201-3.07-8.67A2%202%200%200%201%204.11%202h3a2%202%200%200%201%202%201.72%2012.84%2012.84%200%200%200%20.7%202.81%202%202%200%200%201-.45%202.11L8.09%209.91a16%2016%200%200%200%206%206l1.27-1.27a2%202%200%200%201%202.11-.45%2012.84%2012.84%200%200%200%202.81.7A2%202%200%200%201%2022%2016.92z%22%3E%3C%2Fpath%3E%20%3C%2Fsvg%3E) center center / contain no-repeat;",
+        "t1": "CALL US",
+        "t2": "+1 212 620 5682"
+       },
+       {
+        "a1": "#offices",
+        "v1": "mask: url(data:image/svg+xml,%3Csvg%20class%3D%22lucide%20lucide-map-pin%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20xmlns%3Ac2pa%3D%22http%3A%2F%2Fc2pa.org%2Fmanifest%22%3E%3Cmetadata%3E%3Cc2pa%3Amanifest%3EAAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyMTE5ZGNmMS00ZDI3LTQ2ZjEtYjYwNC0zMjUxMWQ1ZDIwOTcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaC3tiZfiyutUoY0gtKkKtC4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiODE0MjVhYi04MWU3LTRlN2MtYWI4Zi1lYzJhOWJkODliODhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNomh2NfK4%2BC8EY7GHjcM7OJAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggm15pJrIL6%2FeZKiGOsbmQtjOqiTn4vuvaXZG%2Fs%2FQm91ekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBDw0nliIXYW4uO3Cpx3h7MAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICcsYCgXVDDZw5s5fqEjZppUB%2BX3iKqH0DAoxzM6%2BZ7xZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQESZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjIxMTlkY2YxLTRkMjctNDZmMS1iNjA0LTMyNTExZDVkMjA5Ny9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQ1MTBjYTJmLWE4YmItNGFkOC05ODI2LWM2MzFkM2EwN2M5OHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCbXmkmsgvr95kqIY6xuZC2M6qJOfi%2B69pdkb%2Bz9Cb3V6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg9Yy62b%2BdmeS7V3RfJDOWYjnYs2OFWuCsn%2FA4oWCh4xeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggJVHr%2Fk6fEJRJCQjXD%2F%2B1CsKG%2BOJy33NFl2gv%2BiILIcl0Y2xhaW1fZ2VuZXJhdG9yX2luZm%2BjZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g%2FoGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd%2F3cyjxFA3Qo5S46fX0%2FihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB%2FwQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB%2FwQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj%2BOPEz5o%2BnMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn%2FaArXyTwFAZfKrPzxF2vPoJNf1%2BUCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9%2B1rdDwSPLMOPOjKuiXjoU%2FpUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPZfimwLLBT%2BraVENeMjjlKqxBRysjUt9cf%2BGtcUAZM9dovsQDEHxkz0yOeNJfeReT%2FDsECeZ3rfDrv3vIyPceM%3D%3C%2Fc2pa%3Amanifest%3E%3C%2Fmetadata%3E%20%3Cpath%20d%3D%22M20%2010c0%204.993-5.539%2010.193-7.399%2011.799a1%201%200%200%201-1.202%200C9.539%2020.193%204%2014.993%204%2010a8%208%200%200%201%2016%200%22%3E%3C%2Fpath%3E%20%3Ccircle%20cx%3D%2212%22%20cy%3D%2210%22%20r%3D%223%22%3E%3C%2Fcircle%3E%20%3C%2Fsvg%3E) center center / contain no-repeat;",
+        "t1": "VISIT US",
+        "t2": "350 Park Ave, New York"
+       }
+      ],
+      "t5": "AVERAGE RESPONSE",
+      "t6": "< 24 hrs",
+      "a1": "assets/images/photo-1519085360753-af0119f7cbe7-160x160.jpg",
+      "a2": "",
+      "g2": [
+       {
+        "a1": "assets/images/photo-1494790108377-be9c29b29330-160x160.jpg",
+        "a2": ""
+       },
+       {
+        "a1": "assets/images/photo-1573496359142-b8d87734a5a2-160x160.jpg",
+        "a2": ""
+       }
+      ],
+      "t7": "Request a consultation",
+      "t8": "TAKES ABOUT 2 MINUTES",
+      "t9": "01 · WHAT DO YOU NEED HELP WITH?",
+      "g3": [
+       {
+        "v1": "border: 1.5px solid rgb(11, 19, 32); background: rgb(11, 19, 32); color: rgb(242, 240, 234);",
+        "v2": "background: var(--ac, #D4A24C);",
+        "t1": "Strategy"
+       },
+       {
+        "v1": "border: 1.5px solid rgb(198, 205, 214); background: transparent; color: var(--ink, #0B1320);",
+        "v2": "background: rgb(198, 205, 214);",
+        "t1": "M&A"
+       },
+       {
+        "v1": "border: 1.5px solid rgb(198, 205, 214); background: transparent; color: var(--ink, #0B1320);",
+        "v2": "background: rgb(198, 205, 214);",
+        "t1": "Operations"
+       },
+       {
+        "v1": "border: 1.5px solid rgb(198, 205, 214); background: transparent; color: var(--ink, #0B1320);",
+        "v2": "background: rgb(198, 205, 214);",
+        "t1": "Risk"
+       },
+       {
+        "v1": "border: 1.5px solid rgb(198, 205, 214); background: transparent; color: var(--ink, #0B1320);",
+        "v2": "background: rgb(198, 205, 214);",
+        "t1": "Not sure yet"
+       }
+      ],
+      "t10": "02 · YOUR DETAILS",
+      "g4": [
+       {
+        "t1": "FULL NAME *",
+        "v1": "text",
+        "a1": "Jane Cooper"
+       },
+       {
+        "t1": "WORK EMAIL *",
+        "v1": "email",
+        "a1": "jane@company.com"
+       },
+       {
+        "t1": "COMPANY",
+        "v1": "text",
+        "a1": "Company Inc."
+       },
+       {
+        "t1": "PHONE",
+        "v1": "tel",
+        "a1": "+1 000 000 0000"
+       }
+      ],
+      "t11": "03 · ESTIMATED BUDGET",
+      "g5": [
+       {
+        "v1": "border: 1.5px solid rgb(198, 205, 214); background: transparent; color: var(--ink, #0B1320);",
+        "v2": "background: rgb(198, 205, 214);",
+        "t1": "Under $100k"
+       },
+       {
+        "v1": "border: 1.5px solid rgb(27, 49, 80); background: rgb(27, 49, 80); color: rgb(242, 240, 234);",
+        "v2": "background: var(--ac, #D4A24C);",
+        "t1": "$100–250k"
+       },
+       {
+        "v1": "border: 1.5px solid rgb(198, 205, 214); background: transparent; color: var(--ink, #0B1320);",
+        "v2": "background: rgb(198, 205, 214);",
+        "t1": "$250–500k"
+       },
+       {
+        "v1": "border: 1.5px solid rgb(198, 205, 214); background: transparent; color: var(--ink, #0B1320);",
+        "v2": "background: rgb(198, 205, 214);",
+        "t1": "$500k+"
+       }
+      ],
+      "t12": "04 · HOW CAN WE HELP? *",
+      "a3": "A few lines about the decision, timeline and goals",
+      "t13": "I agree to Northvale processing my details to respond to this request, as described in the",
+      "a4": "/privacy-policy",
+      "t14": "Privacy Policy",
+      "t15": "Your information stays confidential.",
+      "t16": "Send request"
+     }
+    },
+    {
+     "type": "offices-section",
+     "content": {
+      "t1": "OUR OFFICES",
+      "t2": "Three cities,",
+      "t3": "one team.",
+      "g1": [
+       {
+        "v1": "--nv-d: 0.24s;",
+        "a1": "assets/images/photo-1486406146926-c627a92ad1ab-900.jpg",
+        "a2": "New York",
+        "t1": "HEADQUARTERS",
+        "t2": "New York",
+        "t3": "350 Park Avenue, 14th Floor, New York, NY 10022",
+        "a3": "tel:+12126205682",
+        "t4": "+1 212 620 5682",
+        "t5": "MON–FRI 9–18"
+       },
+       {
+        "v1": null,
+        "a1": "assets/images/photo-1513635269975-59663e0ac1ad-900.jpg",
+        "a2": "London",
+        "t1": "EUROPE",
+        "t2": "London",
+        "t3": "22 Bishopsgate, Level 31, London EC2N 4BQ",
+        "a3": "tel:+442079460321",
+        "t4": "+44 20 7946 0321",
+        "t5": "MON–FRI 9–18"
+       },
+       {
+        "v1": "--nv-d: 0.08s;",
+        "a1": "assets/images/photo-1525625293386-3f8f99389edd-900.jpg",
+        "a2": "Singapore",
+        "t1": "ASIA PACIFIC",
+        "t2": "Singapore",
+        "t3": "8 Marina View, #40-02, Singapore 018960",
+        "a3": "tel:+6567182240",
+        "t4": "+65 6718 2240",
+        "t5": "MON–FRI 9–18"
+       }
+      ],
+      "a1": "https://www.openstreetmap.org/export/embed.html?bbox=-73.9840%2C40.7520%2C-73.9660%2C40.7620&layer=mapnik&marker=40.7570%2C-73.9750",
+      "t4": "HEADQUARTERS",
+      "t5": "350 Park Avenue, 14th Floor",
+      "t6": "New York, NY 10022"
+     }
+    },
+    {
+     "type": "faq-section--2",
+     "content": {
+      "t1": "FAQ",
+      "t2": "Questions clients",
+      "t3": "ask first.",
+      "t4": "Can’t find what you need? Speak directly with a partner.",
+      "a1": "tel:+12126205682",
+      "t5": "Call +1 212 620 5682",
+      "g1": [
+       {
+        "t1": "How are engagements priced?",
+        "v1": "background: rgb(11, 19, 32); color: rgb(242, 240, 234); transform: rotate(45deg);",
+        "v2": "grid-template-rows: 1fr;",
+        "t2": "Most work is scoped at a fixed fee after a short diagnostic, so you know the cost before we start. Longer programmes can include a performance-linked component."
+       },
+       {
+        "t1": "What size of company do you work with?",
+        "v1": "background: transparent; color: var(--ink, #0B1320); transform: none;",
+        "v2": "grid-template-rows: 0fr;",
+        "t2": "Typically businesses with revenue between $50M and $2B, along with the investors and boards behind them."
+       },
+       {
+        "t1": "How quickly can you start?",
+        "v1": "background: transparent; color: var(--ink, #0B1320); transform: none;",
+        "v2": "grid-template-rows: 0fr;",
+        "t2": "A partner-led team can usually be in place within two weeks of agreeing scope."
+       },
+       {
+        "t1": "Do you work outside the United States?",
+        "v1": "background: transparent; color: var(--ink, #0B1320); transform: none;",
+        "v2": "grid-template-rows: 0fr;",
+        "t2": "Yes. Offices in New York, London and Singapore let us run engagements across North America, Europe and Asia."
+       },
+       {
+        "t1": "Will a partner really be involved day to day?",
+        "v1": "background: transparent; color: var(--ink, #0B1320); transform: none;",
+        "v2": "grid-template-rows: 0fr;",
+        "t2": "Yes. Every engagement has a named partner who attends weekly sessions and is accountable for the outcome."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "legal:privacy-policy",
+   "slug": "privacy-policy",
+   "title": "Privacy Policy",
+   "meta_title": "Privacy Policy | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section-2",
+     "content": {
+      "v1": "transform: translate3d(0px, 135px, 0px);",
+      "v2": null,
+      "a1": "assets/images/photo-1454165804606-c3d57bc86b40-2400.jpg",
+      "a2": "",
+      "a3": "/",
+      "t1": "HOME",
+      "t2": "PRIVACY",
+      "t3": "Privacy",
+      "t4": "policy.",
+      "t5": "How Northvale Partners collects, uses and protects personal information."
+     }
+    },
+    {
+     "type": "policy-section",
+     "content": {
+      "t1": "ON THIS PAGE",
+      "g1": [
+       {
+        "a1": "#sec-1",
+        "t1": "01",
+        "t2": "Who we are"
+       },
+       {
+        "a1": "#sec-2",
+        "t1": "02",
+        "t2": "Information we collect"
+       },
+       {
+        "a1": "#sec-3",
+        "t1": "03",
+        "t2": "How we use information"
+       },
+       {
+        "a1": "#sec-4",
+        "t1": "04",
+        "t2": "Sharing"
+       },
+       {
+        "a1": "#sec-5",
+        "t1": "05",
+        "t2": "International transfers"
+       },
+       {
+        "a1": "#sec-6",
+        "t1": "06",
+        "t2": "Retention"
+       },
+       {
+        "a1": "#sec-7",
+        "t1": "07",
+        "t2": "Your rights"
+       }
+      ],
+      "t2": "Questions?",
+      "t3": "We respond within two business days.",
+      "a1": "mailto:privacy@northvale.co",
+      "t4": "privacy@northvale.co",
+      "t5": "LAST UPDATED · 1 OCTOBER 2026",
+      "t6": "Applies to all visitors and clients",
+      "t7": "01",
+      "t8": "Who we are",
+      "t9": "Northvale Partners LLC is a business and agency firm headquartered at 350 Park Avenue, New York, NY 10022. This policy explains how we handle personal information collected through this website and in the course of our business.",
+      "t10": "02",
+      "t11": "Information we collect",
+      "t12": "We collect information you give us directly and information collected automatically when you use the site.",
+      "g2": [
+       {
+        "t1": "Contact details such as name, email, phone number and company"
+       },
+       {
+        "t1": "Information you include in messages and consultation requests"
+       },
+       {
+        "t1": "Technical data such as IP address, browser type and pages visited"
+       },
+       {
+        "t1": "Information provided by clients under the terms of an engagement"
+       }
+      ],
+      "g3": [
+       {
+        "v1": "sec-3",
+        "t1": "03",
+        "t2": "How we use information",
+        "t3": "We use personal information to respond to enquiries, provide and improve our services, send communications you have requested, keep our systems secure and meet legal obligations. We do not sell personal information."
+       },
+       {
+        "v1": "sec-4",
+        "t1": "04",
+        "t2": "Sharing",
+        "t3": "We share information only with service providers who process it on our behalf, professional advisers, and authorities where required by law. All providers are bound by confidentiality and data protection terms."
+       },
+       {
+        "v1": "sec-5",
+        "t1": "05",
+        "t2": "International transfers",
+        "t3": "We operate in the United States, United Kingdom and Singapore. Where information moves across borders, we use appropriate safeguards such as standard contractual clauses."
+       },
+       {
+        "v1": "sec-6",
+        "t1": "06",
+        "t2": "Retention",
+        "t3": "We keep personal information only as long as needed for the purposes described here, or as required by law."
+       },
+       {
+        "v1": "sec-7",
+        "t1": "07",
+        "t2": "Your rights",
+        "t3": "Depending on where you live, you may have the right to access, correct, delete or restrict use of your information. To exercise these rights, email privacy@northvale.co."
+       }
+      ],
+      "g4": [
+       {
+        "a1": "/terms-of-service",
+        "t1": "Terms of Service"
+       },
+       {
+        "a1": "/cookie-policy",
+        "t1": "Cookie Policy"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "legal:terms-of-service",
+   "slug": "terms-of-service",
+   "title": "Terms of Service",
+   "meta_title": "Terms of Service | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section-2",
+     "content": {
+      "v1": "transform: translate3d(0px, 135px, 0px);",
+      "v2": null,
+      "a1": "assets/images/photo-1460925895917-afdab827c52f-2400.jpg",
+      "a2": "",
+      "a3": "/",
+      "t1": "HOME",
+      "t2": "TERMS",
+      "t3": "Terms of",
+      "t4": "service.",
+      "t5": "The terms that apply when you use the Northvale Partners website."
+     }
+    },
+    {
+     "type": "policy-section",
+     "content": {
+      "t1": "ON THIS PAGE",
+      "g1": [
+       {
+        "a1": "#sec-1",
+        "t1": "01",
+        "t2": "Acceptance"
+       },
+       {
+        "a1": "#sec-2",
+        "t1": "02",
+        "t2": "Use of the site"
+       },
+       {
+        "a1": "#sec-3",
+        "t1": "03",
+        "t2": "No professional advice"
+       },
+       {
+        "a1": "#sec-4",
+        "t1": "04",
+        "t2": "Intellectual property"
+       },
+       {
+        "a1": "#sec-5",
+        "t1": "05",
+        "t2": "Limitation of liability"
+       },
+       {
+        "a1": "#sec-6",
+        "t1": "06",
+        "t2": "Governing law"
+       }
+      ],
+      "t2": "Questions?",
+      "t3": "We respond within two business days.",
+      "a1": "mailto:privacy@northvale.co",
+      "t4": "privacy@northvale.co",
+      "t5": "LAST UPDATED · 1 OCTOBER 2026",
+      "t6": "Applies to all visitors and clients",
+      "t7": "01",
+      "t8": "Acceptance",
+      "t9": "By accessing or using this website you agree to these terms. If you do not agree, please do not use the site.",
+      "t10": "02",
+      "t11": "Use of the site",
+      "t12": "You may use the site for lawful purposes only. You agree not to:",
+      "g2": [
+       {
+        "t1": "Attempt to gain unauthorised access to the site or its systems"
+       },
+       {
+        "t1": "Introduce malicious code or interfere with its operation"
+       },
+       {
+        "t1": "Scrape or copy content by automated means without permission"
+       },
+       {
+        "t1": "Misrepresent your identity when contacting us"
+       }
+      ],
+      "g3": [
+       {
+        "v1": "sec-3",
+        "t1": "03",
+        "t2": "No professional advice",
+        "t3": "Content on this site is provided for general information and is not advice. Advisory services are provided only under a signed engagement letter."
+       },
+       {
+        "v1": "sec-4",
+        "t1": "04",
+        "t2": "Intellectual property",
+        "t3": "All content, trademarks and logos on this site belong to Northvale Partners or its licensors."
+       },
+       {
+        "v1": "sec-5",
+        "t1": "05",
+        "t2": "Limitation of liability",
+        "t3": "To the extent permitted by law, Northvale is not liable for any indirect or consequential loss arising from use of the site."
+       },
+       {
+        "v1": "sec-6",
+        "t1": "06",
+        "t2": "Governing law",
+        "t3": "These terms are governed by the laws of the State of New York."
+       }
+      ],
+      "g4": [
+       {
+        "a1": "/privacy-policy",
+        "t1": "Privacy Policy"
+       },
+       {
+        "a1": "/cookie-policy",
+        "t1": "Cookie Policy"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "legal:cookie-policy",
+   "slug": "cookie-policy",
+   "title": "Cookie Policy",
+   "meta_title": "Cookie Policy | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section-2",
+     "content": {
+      "v1": null,
+      "v2": "r59a8b2e",
+      "a1": "assets/images/photo-1551288049-bebda4e38f71-2400.jpg",
+      "a2": "",
+      "a3": "/",
+      "t1": "HOME",
+      "t2": "COOKIES",
+      "t3": "Cookie",
+      "t4": "policy.",
+      "t5": "What cookies we use on this website and how you can control them."
+     }
+    },
+    {
+     "type": "policy-section",
+     "content": {
+      "t1": "ON THIS PAGE",
+      "g1": [
+       {
+        "a1": "#sec-1",
+        "t1": "01",
+        "t2": "What are cookies"
+       },
+       {
+        "a1": "#sec-2",
+        "t1": "02",
+        "t2": "Cookies we use"
+       },
+       {
+        "a1": "#sec-3",
+        "t1": "03",
+        "t2": "Managing cookies"
+       },
+       {
+        "a1": "#sec-4",
+        "t1": "04",
+        "t2": "Retention"
+       },
+       {
+        "a1": "#sec-5",
+        "t1": "05",
+        "t2": "Contact"
+       }
+      ],
+      "t2": "Questions?",
+      "t3": "We respond within two business days.",
+      "a1": "mailto:privacy@northvale.co",
+      "t4": "privacy@northvale.co",
+      "t5": "LAST UPDATED · 1 OCTOBER 2026",
+      "t6": "Applies to all visitors and clients",
+      "t7": "01",
+      "t8": "What are cookies",
+      "t9": "Cookies are small text files stored on your device when you visit a website. They help the site work and tell us how it is used.",
+      "t10": "02",
+      "t11": "Cookies we use",
+      "t12": "We use the following categories of cookies:",
+      "g2": [
+       {
+        "t1": "Strictly necessary, for security and core functionality"
+       },
+       {
+        "t1": "Preferences, to remember your settings"
+       },
+       {
+        "t1": "Analytics, to understand how the site is used"
+       },
+       {
+        "t1": "Marketing, only with your consent"
+       }
+      ],
+      "g3": [
+       {
+        "v1": "sec-3",
+        "t1": "03",
+        "t2": "Managing cookies",
+        "t3": "You can accept or reject non-essential cookies through our cookie banner and change your choice at any time. Most browsers also let you block or delete cookies."
+       },
+       {
+        "v1": "sec-4",
+        "t1": "04",
+        "t2": "Retention",
+        "t3": "Session cookies are deleted when you close your browser. Persistent cookies last no longer than 13 months."
+       },
+       {
+        "v1": "sec-5",
+        "t1": "05",
+        "t2": "Contact",
+        "t3": "Questions about cookies can be sent to privacy@northvale.co."
+       }
+      ],
+      "g4": [
+       {
+        "a1": "/privacy-policy",
+        "t1": "Privacy Policy"
+       },
+       {
+        "a1": "/terms-of-service",
+        "t1": "Terms of Service"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

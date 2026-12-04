@@ -1,0 +1,89 @@
+{
+ "label": "Article header",
+ "id": "top",
+ "pages": [
+  "post"
+ ],
+ "fields": [
+  {
+   "k": "a1",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "a2",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Label",
+   "tag": "span"
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "span"
+  },
+  {
+   "k": "t5",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "span"
+  },
+  {
+   "k": "t6",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "a3",
+   "kind": "image",
+   "label": "Image",
+   "tag": "img"
+  },
+  {
+   "k": "a4",
+   "kind": "alt",
+   "label": "Image alt text",
+   "tag": "img"
+  },
+  {
+   "k": "t7",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "t8",
+   "kind": "text",
+   "label": "Text",
+   "tag": "div"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Links",
+   "hidden": true,
+   "fields": [],
+   "min": 0
+  }
+ ]
+}

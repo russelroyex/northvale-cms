@@ -1,0 +1,6 @@
+/* Generated from the per-page inline rules of the source HTML. Ids are derived from the rule itself, so a
+   section keeps its responsive behaviour on any page it is placed on. */
+.nv-scrolled [data-h="hf23284e"]{padding:14px clamp(20px, 3vw, 48px) !important}
+@media (max-width:900px){
+[data-r="ra14e664"]{grid-column:span 1 !important}
+}

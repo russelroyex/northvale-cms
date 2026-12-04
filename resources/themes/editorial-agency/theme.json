@@ -1,0 +1,859 @@
+{
+ "name": "Editorial Agency",
+ "slug": "editorial-agency",
+ "source_prefix": "home-02",
+ "description": "Bold editorial agency layout in charcoal and vermilion with arched imagery and magazine-style journal.",
+ "version": "1.0.0",
+ "preview": "themes/editorial-agency/preview.jpg",
+ "css": {
+  "home": [
+   "themes/editorial-agency/css/home-02/custom.css",
+   "themes/editorial-agency/css/main.css",
+   "themes/editorial-agency/css/responsive.css"
+  ],
+  "inner": [
+   "themes/editorial-agency/css/home-02/custom-inner.css",
+   "themes/editorial-agency/css/main.css",
+   "themes/editorial-agency/css/responsive.css"
+  ],
+  "legal": [
+   "themes/editorial-agency/css/home-02/custom-inner.css",
+   "themes/editorial-agency/css/main.css",
+   "themes/editorial-agency/css/responsive.css"
+  ]
+ },
+ "fonts_css": "themes/editorial-agency/css/fonts.css",
+ "js": [
+  "themes/editorial-agency/js/main.js"
+ ],
+ "theme_color": "#1B3150",
+ "page_div": {
+  "style": "--ac: #E0482B;",
+  "class": "page__div"
+ },
+ "colours": {
+  "brand": "#23211E",
+  "dark": "#121110",
+  "accent": "#E0482B",
+  "extra": [],
+  "sans": "Manrope",
+  "serif": "Montserrat"
+ },
+ "pages": {
+  "home": {
+   "title": "Home",
+   "slug": "",
+   "file": "home-02.html",
+   "sections": [
+    "hero-section",
+    "services-section",
+    "about-section",
+    "process-section",
+    "case-studies-section",
+    "testimonial-section",
+    "journal-section",
+    "cta-section",
+    "faq-section"
+   ]
+  },
+  "about": {
+   "title": "About Us",
+   "slug": "about-us",
+   "file": "home-02-about-us.html",
+   "sections": [
+    "page-header-section",
+    "our-story-section",
+    "values-section",
+    "numbers-section",
+    "leadership-section",
+    "cta-section-2"
+   ]
+  },
+  "team": {
+   "title": "Team",
+   "slug": "team",
+   "file": "home-02-team.html",
+   "sections": [
+    "page-header-section",
+    "leadership-section-2",
+    "people-section",
+    "culture-section",
+    "cta-section-3"
+   ]
+  },
+  "service": {
+   "title": "Service Details",
+   "slug": null,
+   "file": "home-02-service-details.html",
+   "sections": [
+    "page-header-section",
+    "overview-section",
+    "deliverables-section",
+    "related-work-section",
+    "faq-section-2",
+    "cta-section-2"
+   ]
+  },
+  "services": {
+   "title": "Services",
+   "slug": "services",
+   "file": "home-02-services.html",
+   "sections": [
+    "page-header-section",
+    "services-section-2",
+    "process-section-2",
+    "faq-section--2",
+    "cta-section-3"
+   ]
+  },
+  "portfolio": {
+   "title": "Portfolio",
+   "slug": "portfolio",
+   "file": "home-02-portfolio.html",
+   "sections": [
+    "page-header-section",
+    "portfolio-section",
+    "results-section",
+    "cta-section-2"
+   ]
+  },
+  "post": {
+   "title": "Blog Details",
+   "slug": null,
+   "file": "home-02-blog-details.html",
+   "sections": [
+    "page-header-section",
+    "article-section",
+    "related-section"
+   ]
+  },
+  "blog": {
+   "title": "Blog",
+   "slug": "blog",
+   "file": "home-02-blog.html",
+   "sections": [
+    "page-header-section",
+    "featured-section",
+    "articles-section",
+    "cta-section-3"
+   ]
+  },
+  "contact": {
+   "title": "Contact",
+   "slug": "contact",
+   "file": "home-02-contact.html",
+   "sections": [
+    "page-header-section",
+    "contact-form-section",
+    "offices-section"
+   ]
+  }
+ },
+ "sections": {
+  "hero-section": {
+   "label": "Hero",
+   "anchor": "top",
+   "from": [
+    "home"
+   ]
+  },
+  "services-section": {
+   "label": "Services",
+   "anchor": "services",
+   "from": [
+    "home"
+   ]
+  },
+  "about-section": {
+   "label": "About",
+   "anchor": "about",
+   "from": [
+    "home"
+   ]
+  },
+  "process-section": {
+   "label": "Process",
+   "anchor": "process",
+   "from": [
+    "home"
+   ]
+  },
+  "case-studies-section": {
+   "label": "Case studies",
+   "anchor": "work",
+   "from": [
+    "home"
+   ]
+  },
+  "testimonial-section": {
+   "label": "Testimonial",
+   "anchor": "voices",
+   "from": [
+    "home"
+   ]
+  },
+  "journal-section": {
+   "label": "Journal",
+   "anchor": "journal",
+   "from": [
+    "home"
+   ]
+  },
+  "cta-section": {
+   "label": "Cta",
+   "anchor": "cta",
+   "from": [
+    "home"
+   ]
+  },
+  "faq-section": {
+   "label": "Faq",
+   "anchor": "faq",
+   "from": [
+    "home"
+   ]
+  },
+  "page-header-section": {
+   "label": "Page header",
+   "anchor": "top",
+   "from": [
+    "about",
+    "team",
+    "service",
+    "services",
+    "portfolio",
+    "post",
+    "blog",
+    "contact"
+   ]
+  },
+  "our-story-section": {
+   "label": "Our story",
+   "anchor": "story",
+   "from": [
+    "about"
+   ]
+  },
+  "values-section": {
+   "label": "Values",
+   "anchor": "values",
+   "from": [
+    "about"
+   ]
+  },
+  "numbers-section": {
+   "label": "Numbers",
+   "anchor": "numbers",
+   "from": [
+    "about"
+   ]
+  },
+  "leadership-section": {
+   "label": "Leadership",
+   "anchor": "leaders",
+   "from": [
+    "about"
+   ]
+  },
+  "cta-section-2": {
+   "label": "Cta 2",
+   "anchor": "cta",
+   "from": [
+    "about",
+    "service",
+    "portfolio"
+   ]
+  },
+  "leadership-section-2": {
+   "label": "Leadership 2",
+   "anchor": "leaders",
+   "from": [
+    "team"
+   ]
+  },
+  "people-section": {
+   "label": "People",
+   "anchor": "people",
+   "from": [
+    "team"
+   ]
+  },
+  "culture-section": {
+   "label": "Culture",
+   "anchor": "culture",
+   "from": [
+    "team"
+   ]
+  },
+  "cta-section-3": {
+   "label": "Cta 3",
+   "anchor": "cta",
+   "from": [
+    "team",
+    "services",
+    "blog"
+   ]
+  },
+  "overview-section": {
+   "label": "Overview",
+   "anchor": "overview",
+   "from": [
+    "service"
+   ]
+  },
+  "deliverables-section": {
+   "label": "Deliverables",
+   "anchor": "deliverables",
+   "from": [
+    "service"
+   ]
+  },
+  "related-work-section": {
+   "label": "Related work",
+   "anchor": "related",
+   "from": [
+    "service"
+   ]
+  },
+  "faq-section-2": {
+   "label": "Faq 2",
+   "anchor": "faq",
+   "from": [
+    "service"
+   ]
+  },
+  "services-section-2": {
+   "label": "Services 2",
+   "anchor": "services",
+   "from": [
+    "services"
+   ]
+  },
+  "process-section-2": {
+   "label": "Process 2",
+   "anchor": "process",
+   "from": [
+    "services"
+   ]
+  },
+  "faq-section--2": {
+   "label": "Faq",
+   "anchor": "faq",
+   "from": [
+    "services"
+   ]
+  },
+  "portfolio-section": {
+   "label": "Portfolio",
+   "anchor": "work",
+   "from": [
+    "portfolio"
+   ]
+  },
+  "results-section": {
+   "label": "Results",
+   "anchor": "results",
+   "from": [
+    "portfolio"
+   ]
+  },
+  "article-section": {
+   "label": "Article",
+   "anchor": "article",
+   "from": [
+    "post"
+   ]
+  },
+  "related-section": {
+   "label": "Related",
+   "anchor": "related",
+   "from": [
+    "post"
+   ]
+  },
+  "featured-section": {
+   "label": "Featured",
+   "anchor": "featured",
+   "from": [
+    "blog"
+   ]
+  },
+  "articles-section": {
+   "label": "Articles",
+   "anchor": "articles",
+   "from": [
+    "blog"
+   ]
+  },
+  "contact-form-section": {
+   "label": "Contact form",
+   "anchor": "contact",
+   "from": [
+    "contact"
+   ]
+  },
+  "offices-section": {
+   "label": "Offices",
+   "anchor": "offices",
+   "from": [
+    "contact"
+   ]
+  }
+ },
+ "link_map": {
+  "home-01-about-us.html": "/",
+  "home-01-blog-details.html": "/",
+  "home-01-blog.html": "/",
+  "home-01-case-studies.html": "/",
+  "home-01-contact.html": "/",
+  "home-01-services.html": "/",
+  "home-01.html": "/",
+  "home-02-about-us.html": "/about-us",
+  "home-02-blog-details.html": "/blog/__first_post__",
+  "home-02-blog.html": "/blog",
+  "home-02-contact.html": "/contact",
+  "home-02-portfolio.html": "/portfolio",
+  "home-02-service-details.html": "/services/__first_service__",
+  "home-02-services.html": "/services",
+  "home-02-team.html": "/team",
+  "home-02.html": "/",
+  "home-03-about-us.html": "/",
+  "home-03-blog-details.html": "/",
+  "home-03-blog.html": "/",
+  "home-03-contact.html": "/",
+  "home-03-portfolio.html": "/",
+  "home-03-service-details.html": "/",
+  "home-03-services.html": "/",
+  "home-03-team.html": "/",
+  "home-03.html": "/",
+  "home-04-about-us.html": "/",
+  "home-04-blog-details.html": "/",
+  "home-04-blog.html": "/",
+  "home-04-contact.html": "/",
+  "home-04-portfolio.html": "/",
+  "home-04-service-details.html": "/",
+  "home-04-services.html": "/",
+  "home-04-team.html": "/",
+  "home-04.html": "/",
+  "home-05-about-us.html": "/",
+  "home-05-blog-details.html": "/",
+  "home-05-blog.html": "/",
+  "home-05-contact.html": "/",
+  "home-05-portfolio.html": "/",
+  "home-05-service-details.html": "/",
+  "home-05-services.html": "/",
+  "home-05-team.html": "/",
+  "home-05.html": "/",
+  "home-06-about-us.html": "/",
+  "home-06-blog-details.html": "/",
+  "home-06-blog.html": "/",
+  "home-06-contact.html": "/",
+  "home-06-portfolio.html": "/",
+  "home-06-service-details.html": "/",
+  "home-06-services.html": "/",
+  "home-06-team.html": "/",
+  "home-06.html": "/",
+  "index.html": "/"
+ },
+ "bindings": {
+  "services-section": {
+   "g1": {
+    "source": "services",
+    "map": {
+     "a1": "url",
+     "t1": "title",
+     "t2": "summary"
+    }
+   }
+  },
+  "services-section-2": {
+   "g1": {
+    "source": "services",
+    "map": {
+     "a1": "url",
+     "t1": "title",
+     "t2": "summary",
+     "g1": {
+      "each": "features",
+      "map": {
+       "t1": "$"
+      }
+     }
+    }
+   }
+  },
+  "process-section": {
+   "g1": {
+    "source": "process",
+    "map": {
+     "t1": "title",
+     "t2": "description"
+    }
+   }
+  },
+  "process-section-2": {
+   "g1": {
+    "source": "process",
+    "map": {
+     "t1": "title",
+     "t2": "description"
+    }
+   }
+  },
+  "case-studies-section": {
+   "$root": {
+    "source": "case_studies",
+    "map": {
+     "a3": "image",
+     "a4": "image_alt",
+     "t5": "{result_value} {result_label}",
+     "t6": "client|upper",
+     "t7": "industry",
+     "a2": "url"
+    }
+   },
+   "g1": {
+    "source": "case_studies",
+    "offset": 1,
+    "limit": 2,
+    "map": {
+     "a2": "image",
+     "a3": "image_alt",
+     "t1": "{result_value} {result_label}",
+     "t2": "client|upper",
+     "t3": "industry",
+     "a1": "url"
+    }
+   },
+   "$root:3": {
+    "source": "case_studies",
+    "offset": 3,
+    "map": {
+     "a6": "image",
+     "a7": "image_alt",
+     "t8": "{result_value} {result_label}",
+     "t9": "client|upper",
+     "t10": "industry",
+     "a5": "url"
+    }
+   }
+  },
+  "testimonial-section": {
+   "$root": {
+    "source": "testimonials",
+    "map": {
+     "a1": "photo",
+     "a2": "author",
+     "t2": "quote",
+     "t3": "=",
+     "t4": "author",
+     "t5": "role_company|upper"
+    }
+   }
+  },
+  "journal-section": {
+   "$root": {
+    "source": "posts",
+    "exclude_featured": true,
+    "map": {
+     "a2": "url",
+     "a3": "image",
+     "a4": "image_alt",
+     "t5": "category",
+     "t6": "{read_minutes} min read · {date|date:M Y}",
+     "t7": "title"
+    }
+   },
+   "g1": {
+    "source": "posts",
+    "exclude_featured": true,
+    "offset": 1,
+    "limit": 3,
+    "map": {
+     "a1": "url",
+     "a2": "image",
+     "a3": "image_alt",
+     "t1": "category",
+     "t2": "· {read_minutes} min read",
+     "t3": "title"
+    }
+   }
+  },
+  "faq-section": {
+   "g1": {
+    "source": "faqs",
+    "map": {
+     "t1": "{index|pad:2}",
+     "t2": "question",
+     "t3": "answer"
+    }
+   }
+  },
+  "faq-section-2": {
+   "g1": {
+    "source": "faqs",
+    "map": {
+     "t1": "question",
+     "t2": "answer"
+    }
+   }
+  },
+  "faq-section--2": {
+   "g1": {
+    "source": "faqs",
+    "map": {
+     "t1": "question",
+     "t2": "answer"
+    }
+   }
+  },
+  "numbers-section": {
+   "g1": {
+    "source": "stats",
+    "map": {
+     "t1": "value",
+     "t2": "label|upper"
+    }
+   }
+  },
+  "results-section": {
+   "g1": {
+    "source": "stats",
+    "map": {
+     "t1": "value",
+     "t2": "label|upper"
+    }
+   },
+   "$root": {
+    "source": "testimonials",
+    "map": {
+     "t4": "“{quote}”",
+     "a1": "photo",
+     "a2": "author",
+     "t5": "author",
+     "t6": "role_company|upper"
+    }
+   }
+  },
+  "leadership-section": {
+   "g1": {
+    "source": "team",
+    "limit": 4,
+    "map": {
+     "a2": "photo",
+     "a3": "name",
+     "t1": "role|upper",
+     "t2": "name"
+    }
+   }
+  },
+  "leadership-section-2": {
+   "g1": {
+    "source": "team",
+    "limit": 4,
+    "map": {
+     "a2": "photo",
+     "a3": "name",
+     "t1": "role|upper",
+     "t2": "name"
+    }
+   }
+  },
+  "people-section": {
+   "g1": {
+    "source": "team_all",
+    "map": {
+     "a2": "photo",
+     "a3": "name",
+     "t1": "role|upper",
+     "t2": "name"
+    }
+   }
+  },
+  "related-work-section": {
+   "g1": {
+    "source": "case_studies",
+    "limit": 3,
+    "map": {
+     "a2": "image",
+     "a3": "image_alt",
+     "t1": "client|upper",
+     "t2": "year",
+     "t3": "industry",
+     "t4": "{result_value} {result_label}",
+     "a1": "url"
+    }
+   }
+  },
+  "portfolio-section": {
+   "g1": {
+    "source": "case_studies",
+    "map": {
+     "a2": "image",
+     "a3": "image_alt",
+     "t1": "client|upper",
+     "t2": "year",
+     "t3": "industry",
+     "t4": "{result_value} {result_label}",
+     "a1": "url"
+    }
+   }
+  },
+  "related-section": {
+   "g1": {
+    "source": "related_posts",
+    "limit": 3,
+    "map": {
+     "a1": "url",
+     "a2": "image",
+     "a3": "image_alt",
+     "t1": "category|upper",
+     "t2": "{read_minutes} MIN READ",
+     "t3": "title"
+    }
+   }
+  },
+  "articles-section": {
+   "g1": {
+    "source": "posts",
+    "exclude_featured": true,
+    "paginate": true,
+    "limit": 6,
+    "map": {
+     "a1": "url",
+     "a2": "image",
+     "a3": "image_alt",
+     "t1": "category|upper",
+     "t2": "{read_minutes} MIN READ",
+     "t3": "title"
+    }
+   }
+  },
+  "featured-section": {
+   "$root": {
+    "source": "posts_featured",
+    "map": {
+     "a1": "url",
+     "a2": "image",
+     "a3": "image_alt",
+     "t1": "FEATURED · {category|upper}",
+     "t2": "title",
+     "t3": "excerpt"
+    }
+   }
+  },
+  "offices-section": {
+   "g1": {
+    "source": "offices",
+    "map": {
+     "a1": "phone_link",
+     "a2": "image",
+     "a3": "image_alt",
+     "t1": "city|upper",
+     "t2": "address",
+     "t3": "phone"
+    }
+   }
+  },
+  "page-header-section": {
+   "$root": {
+    "source": "context.service",
+    "map": {
+     "t2": "/ SERVICES / {title|upper}",
+     "t4": "title_line1",
+     "t5": "title_line2",
+     "t6": "summary",
+     "a2": "image"
+    }
+   },
+   "$root:post": {
+    "source": "context.post",
+    "map": {
+     "t4": "title_line1",
+     "t5": "title_line2",
+     "t6": "meta_line",
+     "a2": "image"
+    }
+   },
+   "$root:page": {
+    "source": "context.page",
+    "templates": [
+     "legal"
+    ],
+    "map": {
+     "t2": "/ {title|upper}",
+     "t4": "title_line1",
+     "t5": "title_line2",
+     "t6": "excerpt"
+    }
+   }
+  },
+  "overview-section": {
+   "g1": {
+    "source": "context.service.paragraphs",
+    "map": {
+     "t1": "$"
+    }
+   },
+   "g2": {
+    "source": "context.service.features",
+    "map": {
+     "t1": "$"
+    }
+   },
+   "$root": {
+    "source": "context.service",
+    "map": {
+     "a1": "image",
+     "a2": "image_alt"
+    }
+   },
+   "$root:nav1": {
+    "source": "services",
+    "map": {
+     "a3": "url",
+     "t5": "title"
+    }
+   },
+   "$root:nav2": {
+    "source": "services",
+    "offset": 1,
+    "map": {
+     "a4": "url",
+     "t6": "title"
+    }
+   },
+   "g3": {
+    "source": "services",
+    "offset": 2,
+    "map": {
+     "a1": "url",
+     "t1": "title"
+    }
+   }
+  }
+ },
+ "compose": {
+  "custom": [
+   "page-header-section",
+   "cta-section-2"
+  ],
+  "legal": [
+   "page-header-section",
+   "article-section",
+   "cta-section-2"
+  ]
+ },
+ "prose": {
+  "p": "article__p",
+  "first_p": "article__p",
+  "h2": "article__h3",
+  "h2_tag": "h3",
+  "h3": "article__h3",
+  "blockquote": "article__blockquote",
+  "ul": "article__ul",
+  "ol": "article__ul",
+  "li": "article__li",
+  "li_prefix": "<span class=\"article__span\"></span>"
+ }
+}

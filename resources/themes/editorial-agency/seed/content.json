@@ -1,0 +1,1773 @@
+{
+ "header": {
+  "a1": "#top",
+  "t1": "Northvale",
+  "t2": "PARTNERS",
+  "a2": "#contact",
+  "t3": "Let’s talk",
+  "_variants": {},
+  "_default": {}
+ },
+ "footer": {
+  "t1": "Let’s build something",
+  "t2": "that lasts.",
+  "a1": "/contact",
+  "t3": "Start a project",
+  "t4": "Northvale",
+  "t5": "A full-service digital marketing agency for ambitious companies.",
+  "g1": [
+   {
+    "v1": "LinkedIn",
+    "v2": "footer__span-4"
+   },
+   {
+    "v1": "X",
+    "v2": "footer__span-5"
+   },
+   {
+    "v1": "Instagram",
+    "v2": "footer__span-6"
+   },
+   {
+    "v1": "YouTube",
+    "v2": "footer__span-7"
+   }
+  ],
+  "g2": [
+   {
+    "t1": "COMPANY",
+    "g1": [
+     {
+      "a1": "/about-us",
+      "t1": "About"
+     },
+     {
+      "a1": "/about-us#team",
+      "t1": "Leadership"
+     },
+     {
+      "a1": "/portfolio",
+      "t1": "Case studies"
+     },
+     {
+      "a1": "/blog",
+      "t1": "Insights"
+     },
+     {
+      "a1": "/contact",
+      "t1": "Contact"
+     }
+    ]
+   },
+   {
+    "t1": "SERVICES",
+    "g1": [
+     {
+      "a1": "/services",
+      "t1": "SEO & organic growth"
+     },
+     {
+      "a1": "/services",
+      "t1": "Paid media"
+     },
+     {
+      "a1": "/services",
+      "t1": "Social media marketing"
+     },
+     {
+      "a1": "/services",
+      "t1": "Content marketing"
+     }
+    ]
+   },
+   {
+    "t1": "OFFICES",
+    "g1": [
+     {
+      "a1": "/contact#offices",
+      "t1": "New York"
+     },
+     {
+      "a1": "/contact#offices",
+      "t1": "London"
+     },
+     {
+      "a1": "/contact#offices",
+      "t1": "Singapore"
+     }
+    ]
+   }
+  ],
+  "t6": "© 2026 Northvale Partners LLC. All rights reserved.",
+  "g3": [
+   {
+    "a1": "privacy-policy.html",
+    "t1": "Privacy"
+   },
+   {
+    "a1": "terms-of-service.html",
+    "t1": "Terms"
+   },
+   {
+    "a1": "cookie-policy.html",
+    "t1": "Cookies"
+   }
+  ],
+  "_variants": {},
+  "_default": {}
+ },
+ "pages": [
+  {
+   "key": "home",
+   "slug": "",
+   "title": "Home",
+   "meta_title": "Home 02 | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "hero-section",
+     "content": {
+      "t1": "NEW",
+      "t2": "Our 2026 Digital Marketing Benchmark Report is out",
+      "t3": "Stories that",
+      "t4": "move",
+      "t5": "business",
+      "t6": "forward.",
+      "t7": "Northvale is a digital marketing agency. We plan, run and optimise SEO, paid media, social and content campaigns that turn attention into revenue.",
+      "a1": "/contact",
+      "t8": "Start a project",
+      "a2": "#work",
+      "t9": "See our work",
+      "a3": "assets/images/photo-1560250097-0b93528c311a-160x160.jpg",
+      "a4": "",
+      "g1": [
+       {
+        "a1": "assets/images/photo-1438761681033-6461ffad8d80-160x160.jpg",
+        "a2": ""
+       },
+       {
+        "a1": "assets/images/photo-1507003211169-0a1dd7228f2d-160x160.jpg",
+        "a2": ""
+       },
+       {
+        "a1": "assets/images/photo-1494790108377-be9c29b29330-160x160.jpg",
+        "a2": ""
+       }
+      ],
+      "t10": "4.9/5",
+      "t11": "from 400+ brands",
+      "a5": "assets/images/photo-1522071820081-009f0129c71c-1200.jpg",
+      "a6": "Northvale editorial team",
+      "a7": "assets/images/photo-1478737270239-2f02b77fc618-800.jpg",
+      "a8": "Podcast recording",
+      "t12": "1,200",
+      "t13": "stories published for clients",
+      "t14": "+340%",
+      "t15": "organic readers",
+      "g2": [
+       {
+        "t1": "Fable & Finch"
+       },
+       {
+        "t1": "OPENFIELD"
+       },
+       {
+        "t1": "Carrow Health"
+       },
+       {
+        "t1": "ATLAS RAIL"
+       },
+       {
+        "t1": "Brightwater"
+       },
+       {
+        "t1": "HALCYON LABS"
+       },
+       {
+        "t1": "Fable & Finch"
+       },
+       {
+        "t1": "OPENFIELD"
+       },
+       {
+        "t1": "Carrow Health"
+       },
+       {
+        "t1": "ATLAS RAIL"
+       },
+       {
+        "t1": "Brightwater"
+       },
+       {
+        "t1": "HALCYON LABS"
+       }
+      ]
+     }
+    },
+    {
+     "type": "services-section",
+     "content": {
+      "t1": "WHAT WE DO",
+      "t2": "Marketing that",
+      "t3": "earns attention.",
+      "t4": "Six channels under one roof, so search, paid, social, content, email and analytics are planned together and measured together.",
+      "g1": [
+       {
+        "a1": "/services/__first_service__",
+        "v1": "--nv-d: 0.08s;",
+        "v2": "services__span-4",
+        "t1": "SEO & organic growth",
+        "t2": "Technical, on-page and content SEO that brings qualified traffic every month.",
+        "t3": "Learn more"
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": "--nv-d: 0.16s;",
+        "v2": "services__span-7",
+        "t1": "Paid media",
+        "t2": "Google, Meta, LinkedIn and TikTok campaigns managed for return on ad spend.",
+        "t3": "Learn more"
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": "--nv-d: 0.24s;",
+        "v2": "services__span-8",
+        "t1": "Social media marketing",
+        "t2": "Always-on content, community management and creator partnerships.",
+        "t3": "Learn more"
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": null,
+        "v2": "services__span-9",
+        "t1": "Content marketing",
+        "t2": "Media relations, thought leadership and launch campaigns.",
+        "t3": "Learn more"
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": "--nv-d: 0.08s;",
+        "v2": "services__span-10",
+        "t1": "Email & CRM",
+        "t2": "Scripted and documentary video, podcasts and social series.",
+        "t3": "Learn more"
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": "--nv-d: 0.16s;",
+        "v2": "services__span-11",
+        "t1": "Analytics & CRO",
+        "t2": "Research and analytics that show what readers actually value.",
+        "t3": "Learn more"
+       }
+      ]
+     }
+    },
+    {
+     "type": "about-section",
+     "content": {
+      "a1": "assets/images/photo-1552664730-d307ca884978-1200.jpg",
+      "a2": "",
+      "a3": "assets/images/photo-1600880292203-757bb62b4baf-800.jpg",
+      "a4": "",
+      "t1": "14",
+      "t2": "years of",
+      "t3": "growth marketing",
+      "t4": "ABOUT NORTHVALE",
+      "t5": "An agency of",
+      "t6": "editors, not account managers.",
+      "t7": "Founded in 2012, Northvale brings SEO specialists, media buyers, social strategists and analysts together on one team. Every client works directly with the people who run their campaigns.",
+      "g1": [
+       {
+        "v1": "about__span-6",
+        "t1": "Award-winning",
+        "t2": "24 industry awards"
+       },
+       {
+        "v1": "about__span-9",
+        "t1": "Senior team",
+        "t2": "24 certified marketers"
+       },
+       {
+        "v1": "about__span-10",
+        "t1": "Long-term partner",
+        "t2": "91% client retention"
+       },
+       {
+        "v1": "about__span-11",
+        "t1": "Global reach",
+        "t2": "Clients in 18 countries"
+       }
+      ],
+      "a5": "/about-us",
+      "t8": "About the agency"
+     }
+    },
+    {
+     "type": "process-section",
+     "content": {
+      "t1": "HOW WE WORK",
+      "t2": "From first draft to",
+      "t3": "front page.",
+      "g1": [
+       {
+        "v1": "--nv-d: 0.16s;",
+        "v2": "process__span-3",
+        "v3": "process__span-4",
+        "v4": "process__span-5",
+        "t1": "Listen",
+        "t2": "Audit your channels, competitors and data to find the fastest growth opportunities."
+       },
+       {
+        "v1": "--nv-d: 0.24s;",
+        "v2": "process__span-3",
+        "v3": "process__span-6",
+        "v4": "process__span-5",
+        "t1": "Plan",
+        "t2": "A channel plan with targets, budgets, audiences and a launch calendar."
+       },
+       {
+        "v1": null,
+        "v2": "process__span-7",
+        "v3": "process__span-8",
+        "v4": "process__span-9",
+        "t1": "Create",
+        "t2": "Campaigns, ads and content built and launched by our in-house team."
+       },
+       {
+        "v1": "--nv-d: 0.08s;",
+        "v2": "process__span-3",
+        "v3": "process__span-10",
+        "v4": "process__span-5",
+        "t1": "Grow",
+        "t2": "Distribution, testing and monthly reports tied to business goals."
+       }
+      ]
+     }
+    },
+    {
+     "type": "case-studies-section",
+     "content": {
+      "t1": "SELECTED WORK",
+      "t2": "Stories with",
+      "t3": "results.",
+      "a1": "/portfolio",
+      "t4": "All case studies",
+      "a2": "/portfolio",
+      "a3": "assets/images/photo-1556761175-5973dc0f32e7-1400.jpg",
+      "a4": "",
+      "t5": "+340% organic readers",
+      "t6": "FABLE & FINCH",
+      "t7": "SEO and content programme",
+      "g1": [
+       {
+        "a1": "/portfolio",
+        "v1": null,
+        "a2": "assets/images/photo-1492691527719-9d1e07e534b4-1400.jpg",
+        "a3": "",
+        "t1": "2.1M views",
+        "t2": "OPENFIELD TRUST",
+        "t3": "Annual report and impact film"
+       },
+       {
+        "a1": "/portfolio",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1551288049-bebda4e38f71-1400.jpg",
+        "a3": "",
+        "t1": "12k subscribers",
+        "t2": "CARROW HEALTH",
+        "t3": "Thought-leadership series for clinicians"
+       }
+      ],
+      "a5": "/portfolio",
+      "a6": "assets/images/photo-1460925895917-afdab827c52f-1400.jpg",
+      "a7": "",
+      "t8": "480 press mentions",
+      "t9": "ATLAS RAIL",
+      "t10": "Launch communications for a new line"
+     }
+    },
+    {
+     "type": "testimonial-section",
+     "content": {
+      "a1": "assets/images/photo-1573496359142-b8d87734a5a2-900.jpg",
+      "a2": "Sarah Whitfield",
+      "t1": "CLIENT VOICE",
+      "t2": "Organic traffic tripled in a year and our leads now come from search, not just ads. They track",
+      "t3": "every piece.",
+      "t4": "Sarah Whitfield",
+      "t5": "CEO · FABLE & FINCH",
+      "g1": [
+       {
+        "t1": "4.9",
+        "t2": "Average rating"
+       },
+       {
+        "t1": "400+",
+        "t2": "Brands served"
+       }
+      ]
+     }
+    },
+    {
+     "type": "journal-section",
+     "content": {
+      "t1": "THE JOURNAL",
+      "t2": "Notes from the",
+      "t3": "newsroom.",
+      "a1": "/blog",
+      "t4": "Read the journal",
+      "a2": "/blog/__first_post__",
+      "a3": "assets/images/photo-1455390582262-044cdead277a-1400.jpg",
+      "a4": "",
+      "t5": "Strategy",
+      "t6": "8 min read · Oct 2026",
+      "t7": "How to build a content calendar that drives organic leads",
+      "g1": [
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1557804506-669a67965ba0-500.jpg",
+        "a3": "",
+        "t1": "Brand",
+        "t2": "· 6 min read",
+        "t3": "When to scale your paid media budget"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": null,
+        "a2": "assets/images/photo-1478737270239-2f02b77fc618-500.jpg",
+        "a3": "",
+        "t1": "Podcasts",
+        "t2": "· 6 min read",
+        "t3": "Why B2B podcasts work best as a series, not a show"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1551288049-bebda4e38f71-500.jpg",
+        "a3": "",
+        "t1": "Insight",
+        "t2": "· 6 min read",
+        "t3": "The marketing metrics that predict revenue"
+       }
+      ]
+     }
+    },
+    {
+     "type": "cta-section",
+     "content": {
+      "t1": "Ready to grow your",
+      "t2": "telling?",
+      "t3": "Tell us about your goals. We reply within one business day with a free marketing audit, not a sales deck.",
+      "a1": "/contact",
+      "t4": "Start a project",
+      "a2": "mailto:hello@northvale.co",
+      "t5": "hello@northvale.co"
+     }
+    },
+    {
+     "type": "faq-section",
+     "content": {
+      "t1": "FAQ",
+      "t2": "Questions,",
+      "t3": "answered.",
+      "t4": "Everything you need to know before working with us. Can’t find your answer? Our team replies within one business day.",
+      "a1": "#contact",
+      "t5": "Ask a question",
+      "g1": [
+       {
+        "t1": "01",
+        "t2": "How are engagements priced?",
+        "v1": "flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: rgb(35, 33, 30); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: center; font-size: 20px; transition: transform 0.35s; transform: rotate(45deg);",
+        "v2": "display: grid; grid-template-rows: 1fr; transition: grid-template-rows 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);",
+        "t3": "Most work is scoped at a fixed fee after a short diagnostic, so you know the cost before we start."
+       },
+       {
+        "t1": "02",
+        "t2": "What size of company do you work with?",
+        "v1": "flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: rgb(35, 33, 30); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: center; font-size: 20px; transition: transform 0.35s; transform: none;",
+        "v2": "display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);",
+        "t3": "Typically growing brands spending from $5k to $500k a month on marketing."
+       },
+       {
+        "t1": "03",
+        "t2": "How quickly can you start?",
+        "v1": "flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: rgb(35, 33, 30); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: center; font-size: 20px; transition: transform 0.35s; transform: none;",
+        "v2": "display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);",
+        "t3": "A senior-led team can usually be in place within two weeks of agreeing scope."
+       },
+       {
+        "t1": "04",
+        "t2": "Do you work internationally?",
+        "v1": "flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: rgb(35, 33, 30); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: center; font-size: 20px; transition: transform 0.35s; transform: none;",
+        "v2": "display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);",
+        "t3": "Yes. Offices in New York, London and Singapore let us support clients across three continents."
+       },
+       {
+        "t1": "05",
+        "t2": "Who will I work with day to day?",
+        "v1": "flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; background: rgb(35, 33, 30); color: rgb(255, 255, 255); display: flex; align-items: center; justify-content: center; font-size: 20px; transition: transform 0.35s; transform: none;",
+        "v2": "display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);",
+        "t3": "A named senior lead attends every key session and is accountable for the outcome."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "about",
+   "slug": "about-us",
+   "title": "About Us",
+   "meta_title": "Home 02 – About Us | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "/",
+      "t1": "HOME",
+      "t2": "/ ABOUT US",
+      "t3": "NORTHVALE · DIGITAL MARKETING",
+      "t4": "We are",
+      "t5": "Northvale",
+      "t6": "An independent digital marketing agency founded in 2012, with offices in New York, London and Singapore.",
+      "a2": "assets/images/photo-1552664730-d307ca884978-1600.jpg",
+      "a3": ""
+     }
+    },
+    {
+     "type": "our-story-section",
+     "content": {
+      "a1": "assets/images/photo-1522071820081-009f0129c71c-1100.jpg",
+      "a2": "Northvale team",
+      "t1": "OUR STORY",
+      "t2": "Small by choice,",
+      "t3": "senior by default.",
+      "g1": [
+       {
+        "t1": "Northvale started with a simple idea: the people who plan your campaigns should run them. 14 years in, we are 24 specialists across SEO, paid media, social, content and analytics, still working that way."
+       },
+       {
+        "t1": "We take on a limited number of clients each year so every project gets real attention from start to launch and beyond."
+       }
+      ],
+      "a3": "/contact",
+      "t4": "Work with us",
+      "a4": "/team",
+      "t5": "Meet the team"
+     }
+    },
+    {
+     "type": "values-section",
+     "content": {
+      "t1": "WHAT WE BELIEVE",
+      "t2": "Four principles,",
+      "t3": "every project.",
+      "g1": [
+       {
+        "v1": "--nv-d: 0.24s;",
+        "v2": "values__span-3",
+        "t1": "Clarity first",
+        "t2": "We look at the data before we spend a dollar."
+       },
+       {
+        "v1": null,
+        "v2": "values__span-4",
+        "t1": "Senior attention",
+        "t2": "The people you meet are the people who do the work."
+       },
+       {
+        "v1": "--nv-d: 0.08s;",
+        "v2": "values__span-5",
+        "t1": "Honest advice",
+        "t2": "We say what we think, even when it is not what you hoped."
+       },
+       {
+        "v1": "--nv-d: 0.16s;",
+        "v2": "values__span-6",
+        "t1": "Long relationships",
+        "t2": "Most clients have worked with us for more than five years."
+       }
+      ]
+     }
+    },
+    {
+     "type": "numbers-section",
+     "content": {
+      "g1": [
+       {
+        "v1": "--nv-d: 0.24s;",
+        "t1": "1,200",
+        "t2": "STORIES PUBLISHED"
+       },
+       {
+        "v1": null,
+        "t1": "91%",
+        "t2": "CLIENT RETENTION"
+       },
+       {
+        "v1": "--nv-d: 0.08s;",
+        "t1": "24",
+        "t2": "CERTIFIED MARKETERS"
+       },
+       {
+        "v1": "--nv-d: 0.16s;",
+        "t1": "14",
+        "t2": "YEARS IN BUSINESS"
+       }
+      ]
+     }
+    },
+    {
+     "type": "leadership-section",
+     "content": {
+      "t1": "LEADERSHIP",
+      "t2": "The people",
+      "t3": "you will meet.",
+      "g1": [
+       {
+        "a1": "/team",
+        "v1": null,
+        "a2": "assets/images/photo-1560250097-0b93528c311a-900.jpg",
+        "a3": "",
+        "t1": "MANAGING DIRECTOR",
+        "t2": "Robert Lancaster"
+       },
+       {
+        "a1": "/team",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1580489944761-15a19d654956-900.jpg",
+        "a3": "",
+        "t1": "HEAD OF SEO",
+        "t2": "Elena Marsh"
+       },
+       {
+        "a1": "/team",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1507003211169-0a1dd7228f2d-900.jpg",
+        "a3": "",
+        "t1": "HEAD OF PAID MEDIA",
+        "t2": "Daniel Okoro"
+       },
+       {
+        "a1": "/team",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1438761681033-6461ffad8d80-900.jpg",
+        "a3": "",
+        "t1": "HEAD OF DIGITAL",
+        "t2": "Grace Whitman"
+       }
+      ]
+     }
+    },
+    {
+     "type": "cta-section-2",
+     "content": {
+      "v1": null,
+      "t1": "START A PROJECT",
+      "t2": "Let’s build what’s",
+      "t3": "next.",
+      "t4": "Tell us your growth goals. A marketing lead will reply within one business day.",
+      "a1": "/contact",
+      "t5": "Start a project",
+      "a2": "mailto:hello@northvale.co",
+      "t6": "hello@northvale.co"
+     }
+    }
+   ]
+  },
+  {
+   "key": "team",
+   "slug": "team",
+   "title": "Team",
+   "meta_title": "Home 02 – Team | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "/",
+      "t1": "HOME",
+      "t2": "/ TEAM",
+      "t3": "NORTHVALE · DIGITAL MARKETING",
+      "t4": "Meet the",
+      "t5": "team",
+      "t6": "SEO specialists, media buyers, social strategists and analysts who work as one team on every account.",
+      "a2": "assets/images/photo-1531482615713-2afd69097998-1600.jpg",
+      "a3": ""
+     }
+    },
+    {
+     "type": "leadership-section-2",
+     "content": {
+      "t1": "LEADERSHIP",
+      "t2": "Marketers who",
+      "t3": "lead the work.",
+      "g1": [
+       {
+        "a1": "/team",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1560250097-0b93528c311a-900.jpg",
+        "a3": "",
+        "t1": "MANAGING DIRECTOR",
+        "t2": "Robert Lancaster"
+       },
+       {
+        "a1": "/team",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1580489944761-15a19d654956-900.jpg",
+        "a3": "",
+        "t1": "HEAD OF SEO",
+        "t2": "Elena Marsh"
+       },
+       {
+        "a1": "/team",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1507003211169-0a1dd7228f2d-900.jpg",
+        "a3": "",
+        "t1": "HEAD OF PAID MEDIA",
+        "t2": "Daniel Okoro"
+       },
+       {
+        "a1": "/team",
+        "v1": null,
+        "a2": "assets/images/photo-1438761681033-6461ffad8d80-900.jpg",
+        "a3": "",
+        "t1": "HEAD OF DIGITAL",
+        "t2": "Grace Whitman"
+       }
+      ]
+     }
+    },
+    {
+     "type": "people-section",
+     "content": {
+      "t1": "THE TEAM",
+      "t2": "Specialists",
+      "t3": "across six disciplines.",
+      "g1": [
+       {
+        "a1": "/team",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1500648767791-00dcc994a43e-900.jpg",
+        "a3": "",
+        "t1": "SENIOR MEDIA BUYER",
+        "t2": "James Carter"
+       },
+       {
+        "a1": "/team",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1494790108377-be9c29b29330-900.jpg",
+        "a3": "",
+        "t1": "SOCIAL MEDIA LEAD",
+        "t2": "Sofia Reyes"
+       },
+       {
+        "a1": "/team",
+        "v1": null,
+        "a2": "assets/images/photo-1472099645785-5658abf4ff4e-900.jpg",
+        "a3": "",
+        "t1": "LEAD ENGINEER",
+        "t2": "Liam Chen"
+       },
+       {
+        "a1": "/team",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1534528741775-53994a69daeb-900.jpg",
+        "a3": "",
+        "t1": "GROWTH LEAD",
+        "t2": "Ava Patel"
+       },
+       {
+        "a1": "/team",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1506794778202-cad84cf45f1d-900.jpg",
+        "a3": "",
+        "t1": "DATA ANALYST",
+        "t2": "Noah Kim"
+       },
+       {
+        "a1": "/team",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1573496359142-b8d87734a5a2-900.jpg",
+        "a3": "",
+        "t1": "PROJECT DIRECTOR",
+        "t2": "Mia Rossi"
+       }
+      ]
+     }
+    },
+    {
+     "type": "culture-section",
+     "content": {
+      "t1": "CAREERS",
+      "t2": "Do the best work",
+      "t3": "of your career.",
+      "t4": "We hire experienced people and give them real responsibility. Flexible hours, four weeks of paid leave, a learning budget and offices in three cities.",
+      "a1": "/contact",
+      "t5": "See open roles",
+      "a2": "assets/images/photo-1521737604893-d14cc237f11d-1200.jpg",
+      "a3": ""
+     }
+    },
+    {
+     "type": "cta-section-3",
+     "content": {
+      "v1": "--nv-d: 0.16s;",
+      "t1": "START A PROJECT",
+      "t2": "Let’s build what’s",
+      "t3": "next.",
+      "t4": "Tell us your growth goals. A marketing lead will reply within one business day.",
+      "a1": "/contact",
+      "t5": "Start a project",
+      "a2": "mailto:hello@northvale.co",
+      "t6": "hello@northvale.co"
+     }
+    }
+   ]
+  },
+  {
+   "key": "service",
+   "slug": null,
+   "title": "Service Details",
+   "meta_title": "Home 02 – Service Details | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "/",
+      "t1": "HOME",
+      "t2": "/ SERVICES / PAID MEDIA",
+      "t3": "NORTHVALE · DIGITAL MARKETING",
+      "t4": "Brand &",
+      "t5": "growth",
+      "t6": "Technical, on-page and content SEO that makes a company easy to find and easy to choose.",
+      "a2": "assets/images/photo-1557804506-669a67965ba0-1600.jpg",
+      "a3": ""
+     }
+    },
+    {
+     "type": "overview-section",
+     "content": {
+      "t1": "OVERVIEW",
+      "t2": "Ads people",
+      "t3": "remember.",
+      "g1": [
+       {
+        "t1": "Most companies do not have a traffic problem. They have a targeting problem. We start with your customers, margins and goals, then build campaigns on Google, Meta and LinkedIn that pay for themselves."
+       },
+       {
+        "t1": "Every campaign is run by a certified media buyer and an analyst working side by side, with weekly reports for your team."
+       }
+      ],
+      "g2": [
+       {
+        "t1": "Typical timeline of 8 to 12 weeks"
+       },
+       {
+        "t1": "Fixed monthly retainer agreed after a free audit"
+       },
+       {
+        "t1": "Guidelines and files your team can use from day one"
+       }
+      ],
+      "a1": "assets/images/photo-1533750349088-cd871a92f312-1400.jpg",
+      "a2": "",
+      "t4": "ALL SERVICES",
+      "a3": "/services/__first_service__",
+      "t5": "SEO & organic growth",
+      "a4": "/services/__first_service__",
+      "t6": "Paid media",
+      "g3": [
+       {
+        "a1": "/services/__first_service__",
+        "v1": "overview__span-6",
+        "t1": "Social media marketing"
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": "overview__span-7",
+        "t1": "Content marketing"
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": "overview__span-8",
+        "t1": "Email & CRM"
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": "overview__span-9",
+        "t1": "Analytics & CRO"
+       }
+      ],
+      "t7": "Have a marketing question?",
+      "t8": "Book a free 30-minute marketing audit call.",
+      "a5": "/contact",
+      "t9": "Book a call"
+     }
+    },
+    {
+     "type": "deliverables-section",
+     "content": {
+      "t1": "WHAT YOU GET",
+      "t2": "Six deliverables,",
+      "t3": "one system.",
+      "g1": [
+       {
+        "v1": "--nv-d: 0.24s;",
+        "v2": "deliverables__span-3",
+        "t1": "Brand audit",
+        "t2": "Review of your market, competitors and current perception."
+       },
+       {
+        "v1": null,
+        "v2": "deliverables__span-4",
+        "t1": "Audit",
+        "t2": "A clear statement of who you serve and why you win."
+       },
+       {
+        "v1": "--nv-d: 0.08s;",
+        "v2": "deliverables__span-5",
+        "t1": "Naming & messaging",
+        "t2": "Names, tagline and the key messages for each audience."
+       },
+       {
+        "v1": "--nv-d: 0.16s;",
+        "v2": "deliverables__span-6",
+        "t1": "SEO & search",
+        "t2": "Keyword research, content plan and on-page fixes."
+       },
+       {
+        "v1": "--nv-d: 0.24s;",
+        "v2": "deliverables__span-7",
+        "t1": "Campaign playbook",
+        "t2": "Audiences, budgets and creative tests documented for your team."
+       },
+       {
+        "v1": null,
+        "v2": "deliverables__span-8",
+        "t1": "Launch support",
+        "t2": "Website, campaign and internal roll-out."
+       }
+      ]
+     }
+    },
+    {
+     "type": "related-work-section",
+     "content": {
+      "t1": "RELATED WORK",
+      "t2": "Brands we",
+      "t3": "have built.",
+      "g1": [
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1556761175-5973dc0f32e7-900.jpg",
+        "a3": "",
+        "t1": "FABLE & FINCH",
+        "t2": "2025",
+        "t3": "SEO and content programme",
+        "t4": "+340% organic readers"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1542744173-8e7e53415bb0-900.jpg",
+        "a3": "",
+        "t1": "OPENFIELD TRUST",
+        "t2": "2025",
+        "t3": "Annual report and impact film",
+        "t4": "2.1M views"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": null,
+        "a2": "assets/images/photo-1519389950473-47ba0277781c-900.jpg",
+        "a3": "",
+        "t1": "CARROW HEALTH",
+        "t2": "2025",
+        "t3": "Thought-leadership series for clinicians",
+        "t4": "12k subscribers"
+       }
+      ]
+     }
+    },
+    {
+     "type": "faq-section-2",
+     "content": {
+      "t1": "FAQ",
+      "t2": "Questions,",
+      "t3": "answered.",
+      "g1": [
+       {
+        "v1": "--nv-d: 0.16s;",
+        "t1": "How are projects priced?",
+        "t2": "Most work is a fixed monthly retainer agreed after a free audit, so you know the cost before we start."
+       },
+       {
+        "v1": "--nv-d: 0.24s;",
+        "t1": "How quickly can you start?",
+        "t2": "A senior team can usually begin within two weeks of agreeing scope."
+       },
+       {
+        "v1": null,
+        "t1": "Do you work with startups?",
+        "t2": "Yes. We work with funded startups, mid-sized companies and established groups."
+       },
+       {
+        "v1": "--nv-d: 0.08s;",
+        "t1": "Can you work with our in-house team?",
+        "t2": "Often we do. We can lead the work or support your team where it needs extra hands."
+       },
+       {
+        "v1": "--nv-d: 0.16s;",
+        "t1": "Where are you based?",
+        "t2": "Offices in New York, London and Singapore, with clients across three continents."
+       }
+      ]
+     }
+    },
+    {
+     "type": "cta-section-2",
+     "content": {
+      "v1": "--nv-d: 0.24s;",
+      "t1": "START A PROJECT",
+      "t2": "Let’s build what’s",
+      "t3": "next.",
+      "t4": "Tell us your growth goals. A marketing lead will reply within one business day.",
+      "a1": "/contact",
+      "t5": "Start a project",
+      "a2": "mailto:hello@northvale.co",
+      "t6": "hello@northvale.co"
+     }
+    }
+   ]
+  },
+  {
+   "key": "services",
+   "slug": "services",
+   "title": "Services",
+   "meta_title": "Home 02 – Services | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "/",
+      "t1": "HOME",
+      "t2": "/ SERVICES",
+      "t3": "NORTHVALE · DIGITAL MARKETING",
+      "t4": "What we",
+      "t5": "do best",
+      "t6": "Six connected channels run by one team, so search, paid, social and content work together from day one.",
+      "a2": "assets/images/photo-1517048676732-d65bc937f952-1600.jpg",
+      "a3": ""
+     }
+    },
+    {
+     "type": "services-section-2",
+     "content": {
+      "t1": "OUR SERVICES",
+      "t2": "Six disciplines,",
+      "t3": "one team.",
+      "t4": "Use one service or combine them into a single programme.",
+      "g1": [
+       {
+        "a1": "/services/__first_service__",
+        "v1": "--nv-d: 0.08s;",
+        "v2": "services__span-14",
+        "t1": "SEO & organic growth",
+        "t2": "Technical, on-page and content SEO that brings qualified traffic every month.",
+        "g1": [
+         {
+          "t1": "Marketing strategy"
+         },
+         {
+          "t1": "Market entry"
+         },
+         {
+          "t1": "Marketing audits"
+         }
+        ]
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": "--nv-d: 0.16s;",
+        "v2": "services__span-16",
+        "t1": "Paid media",
+        "t2": "Google, Meta, LinkedIn and TikTok campaigns managed for return on ad spend.",
+        "g1": [
+         {
+          "t1": "Audit"
+         },
+         {
+          "t1": "Naming"
+         },
+         {
+          "t1": "SEO & search"
+         }
+        ]
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": "--nv-d: 0.24s;",
+        "v2": "services__span-17",
+        "t1": "Social media marketing",
+        "t2": "Always-on content, community management and creator partnerships.",
+        "g1": [
+         {
+          "t1": "Websites"
+         },
+         {
+          "t1": "Web apps"
+         },
+         {
+          "t1": "Mobile apps"
+         }
+        ]
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": null,
+        "v2": "services__span-18",
+        "t1": "Content marketing",
+        "t2": "Media relations, thought leadership and launch campaigns.",
+        "g1": [
+         {
+          "t1": "Campaigns"
+         },
+         {
+          "t1": "Content"
+         },
+         {
+          "t1": "Paid media"
+         }
+        ]
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": "--nv-d: 0.08s;",
+        "v2": "services__span-19",
+        "t1": "Email & CRM",
+        "t2": "Scripted and documentary video, podcasts and social series.",
+        "g1": [
+         {
+          "t1": "Funnel optimisation"
+         },
+         {
+          "t1": "Systems"
+         },
+         {
+          "t1": "Marketing automation"
+         }
+        ]
+       },
+       {
+        "a1": "/services/__first_service__",
+        "v1": "--nv-d: 0.16s;",
+        "v2": "services__span-20",
+        "t1": "Analytics & CRO",
+        "t2": "Research and analytics that show what readers actually value.",
+        "g1": [
+         {
+          "t1": "Dashboards"
+         },
+         {
+          "t1": "Forecasting"
+         },
+         {
+          "t1": "Customer insight"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "process-section-2",
+     "content": {
+      "t1": "HOW WE WORK",
+      "t2": "A clear path",
+      "t3": "from brief to results.",
+      "g1": [
+       {
+        "v1": null,
+        "v2": "process__span-12",
+        "t1": "Diagnose",
+        "t2": "Channel, competitor and data audit to find the fastest wins."
+       },
+       {
+        "v1": "--nv-d: 0.08s;",
+        "v2": "process__span-13",
+        "t1": "Launch",
+        "t2": "Channels, audiences and creative tested together and optimised weekly."
+       },
+       {
+        "v1": "--nv-d: 0.16s;",
+        "v2": "process__span-14",
+        "t1": "Build",
+        "t2": "One team ships the website, platform or programme to an agreed scope."
+       },
+       {
+        "v1": "--nv-d: 0.24s;",
+        "v2": "process__span-15",
+        "t1": "Grow",
+        "t2": "Monthly reviews and optimisation against the targets we set."
+       }
+      ]
+     }
+    },
+    {
+     "type": "faq-section--2",
+     "content": {
+      "t1": "FAQ",
+      "t2": "Questions,",
+      "t3": "answered.",
+      "g1": [
+       {
+        "v1": "--nv-d: 0.08s;",
+        "t1": "How are projects priced?",
+        "t2": "Most work is a fixed monthly retainer agreed after a free audit, so you know the cost before we start."
+       },
+       {
+        "v1": "--nv-d: 0.16s;",
+        "t1": "How quickly can you start?",
+        "t2": "A senior team can usually begin within two weeks of agreeing scope."
+       },
+       {
+        "v1": "--nv-d: 0.24s;",
+        "t1": "Do you work with startups?",
+        "t2": "Yes. We work with funded startups, mid-sized companies and established groups."
+       },
+       {
+        "v1": null,
+        "t1": "Can you work with our in-house team?",
+        "t2": "Often we do. We can lead the work or support your team where it needs extra hands."
+       },
+       {
+        "v1": "--nv-d: 0.08s;",
+        "t1": "Where are you based?",
+        "t2": "Offices in New York, London and Singapore, with clients across three continents."
+       }
+      ]
+     }
+    },
+    {
+     "type": "cta-section-3",
+     "content": {
+      "v1": "--nv-d: 0.16s;",
+      "t1": "START A PROJECT",
+      "t2": "Let’s build what’s",
+      "t3": "next.",
+      "t4": "Tell us your growth goals. A marketing lead will reply within one business day.",
+      "a1": "/contact",
+      "t5": "Start a project",
+      "a2": "mailto:hello@northvale.co",
+      "t6": "hello@northvale.co"
+     }
+    }
+   ]
+  },
+  {
+   "key": "portfolio",
+   "slug": "portfolio",
+   "title": "Portfolio",
+   "meta_title": "Home 02 – Portfolio | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "/",
+      "t1": "HOME",
+      "t2": "/ PORTFOLIO",
+      "t3": "NORTHVALE · DIGITAL MARKETING",
+      "t4": "Work that",
+      "t5": "speaks",
+      "t6": "A selection of recent campaigns across SEO, paid media, social and content.",
+      "a2": "assets/images/photo-1556761175-5973dc0f32e7-1600.jpg",
+      "a3": ""
+     }
+    },
+    {
+     "type": "portfolio-section",
+     "content": {
+      "t1": "SELECTED WORK",
+      "t2": "Recent",
+      "t3": "projects.",
+      "t4": "SEO, paid media, social and content programmes for brands in twelve industries.",
+      "g1": [
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1556761175-5973dc0f32e7-900.jpg",
+        "a3": "",
+        "t1": "FABLE & FINCH",
+        "t2": "2025",
+        "t3": "SEO and content programme",
+        "t4": "+340% organic readers"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1542744173-8e7e53415bb0-900.jpg",
+        "a3": "",
+        "t1": "OPENFIELD TRUST",
+        "t2": "2025",
+        "t3": "Annual report and impact film",
+        "t4": "2.1M views"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1519389950473-47ba0277781c-900.jpg",
+        "a3": "",
+        "t1": "CARROW HEALTH",
+        "t2": "2025",
+        "t3": "Thought-leadership series for clinicians",
+        "t4": "12k subscribers"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": null,
+        "a2": "assets/images/photo-1600880292203-757bb62b4baf-900.jpg",
+        "a3": "",
+        "t1": "ATLAS RAIL",
+        "t2": "2025",
+        "t3": "Launch communications for a new line",
+        "t4": "480 press mentions"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1460925895917-afdab827c52f-900.jpg",
+        "a3": "",
+        "t1": "BRIGHTWATER",
+        "t2": "2025",
+        "t3": "Content and SEO strategy",
+        "t4": "4 markets aligned"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1551288049-bebda4e38f71-900.jpg",
+        "a3": "",
+        "t1": "HALCYON LABS",
+        "t2": "2025",
+        "t3": "Podcast series and social cut-downs",
+        "t4": "Top 3 business podcast"
+       }
+      ]
+     }
+    },
+    {
+     "type": "results-section",
+     "content": {
+      "t1": "THE IMPACT",
+      "t2": "Numbers our clients",
+      "t3": "feel.",
+      "g1": [
+       {
+        "v1": null,
+        "t1": "1,200",
+        "t2": "STORIES PUBLISHED"
+       },
+       {
+        "v1": "--nv-d: 0.08s;",
+        "t1": "91%",
+        "t2": "CLIENT RETENTION"
+       },
+       {
+        "v1": "--nv-d: 0.16s;",
+        "t1": "24",
+        "t2": "CERTIFIED MARKETERS"
+       },
+       {
+        "v1": "--nv-d: 0.24s;",
+        "t1": "14",
+        "t2": "YEARS IN BUSINESS"
+       }
+      ],
+      "t4": "“Organic traffic tripled in a year and our leads now come from search, not just ads.”",
+      "a1": "assets/images/photo-1560250097-0b93528c311a-160x160.jpg",
+      "a2": "",
+      "t5": "Sarah Whitfield",
+      "t6": "CEO · FABLE & FINCH"
+     }
+    },
+    {
+     "type": "cta-section-2",
+     "content": {
+      "v1": "--nv-d: 0.08s;",
+      "t1": "START A PROJECT",
+      "t2": "Let’s build what’s",
+      "t3": "next.",
+      "t4": "Tell us your growth goals. A marketing lead will reply within one business day.",
+      "a1": "/contact",
+      "t5": "Start a project",
+      "a2": "mailto:hello@northvale.co",
+      "t6": "hello@northvale.co"
+     }
+    }
+   ]
+  },
+  {
+   "key": "post",
+   "slug": null,
+   "title": "Blog Details",
+   "meta_title": "Home 02 – Blog Details | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "/",
+      "t1": "HOME",
+      "t2": "/ BLOG",
+      "t3": "NORTHVALE · DIGITAL MARKETING",
+      "t4": "Five questions",
+      "t5": "before a new market",
+      "t6": "SEO · 6 min read · By Elena Marsh, Head of SEO",
+      "a2": "assets/images/photo-1460925895917-afdab827c52f-1600.jpg",
+      "a3": ""
+     }
+    },
+    {
+     "type": "article-section",
+     "content": {
+      "t1": "Entering a new market is one of the biggest bets a company makes. Most of the failures we see were not caused by bad execution. They came from questions nobody asked early enough.",
+      "t2": "1. Who is the first customer?",
+      "t3": "Describe one real buyer in detail: their role, budget, current supplier and the reason they would switch. If the team cannot agree on this person, the plan is not ready.",
+      "t4": "2. What has to be true?",
+      "t5": "List the assumptions behind the forecast, then rank them by risk. Test the top three with cheap experiments before hiring or leasing anything.",
+      "t6": "A market entry plan is a list of bets. Name them, price them and test the riskiest one first.",
+      "t7": "3. What will we stop doing?",
+      "t8": "New markets take attention. Decide in advance which projects pause so the core business does not suffer.",
+      "g1": [
+       {
+        "t1": "Agree a single owner with authority to decide"
+       },
+       {
+        "t1": "Set a review date with clear go and no-go criteria"
+       },
+       {
+        "t1": "Budget for local hires, not only travel"
+       }
+      ],
+      "t9": "4. How will we know it is working?",
+      "t10": "Pick two leading indicators you can measure within ninety days, such as qualified meetings or trial conversions.",
+      "t11": "5. What does exit look like?",
+      "t12": "Write down the conditions under which you will withdraw. It is far easier to agree this before money is spent.",
+      "a1": "assets/images/photo-1580489944761-15a19d654956-200.jpg",
+      "a2": "",
+      "t13": "Elena Marsh",
+      "t14": "Head of SEO at Northvale. Fifteen years growing organic traffic for growth-stage and listed brands."
+     }
+    },
+    {
+     "type": "related-section",
+     "content": {
+      "t1": "KEEP READING",
+      "t2": "Related",
+      "t3": "articles.",
+      "g1": [
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1557804506-669a67965ba0-900.jpg",
+        "a3": "",
+        "t1": "BRAND",
+        "t2": "6 MIN READ",
+        "t3": "When to scale your paid media budget"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1551288049-bebda4e38f71-900.jpg",
+        "a3": "",
+        "t1": "DIGITAL",
+        "t2": "6 MIN READ",
+        "t3": "Building products customers come back to"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1454165804606-c3d57bc86b40-900.jpg",
+        "a3": "",
+        "t1": "PAID MEDIA",
+        "t2": "6 MIN READ",
+        "t3": "The hidden cost of slow decisions"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "blog",
+   "slug": "blog",
+   "title": "Blog",
+   "meta_title": "Home 02 – Blog | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "/",
+      "t1": "HOME",
+      "t2": "/ BLOG",
+      "t3": "NORTHVALE · DIGITAL MARKETING",
+      "t4": "Ideas from",
+      "t5": "the agency",
+      "t6": "Practical thinking on SEO, paid media, social and analytics from the Northvale team.",
+      "a2": "assets/images/photo-1460925895917-afdab827c52f-1600.jpg",
+      "a3": ""
+     }
+    },
+    {
+     "type": "featured-section",
+     "content": {
+      "a1": "/blog/__first_post__",
+      "a2": "assets/images/photo-1460925895917-afdab827c52f-1400.jpg",
+      "a3": "",
+      "t1": "FEATURED · SEO",
+      "t2": "Five questions to ask before entering a new market",
+      "t3": "A short checklist we use with leadership teams before committing budget to a new country or segment.",
+      "t4": "Read the article"
+     }
+    },
+    {
+     "type": "articles-section",
+     "content": {
+      "t1": "LATEST",
+      "t2": "All",
+      "t3": "articles.",
+      "g1": [
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1557804506-669a67965ba0-900.jpg",
+        "a3": "",
+        "t1": "BRAND",
+        "t2": "6 MIN READ",
+        "t3": "When to scale your paid media budget"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1551288049-bebda4e38f71-900.jpg",
+        "a3": "",
+        "t1": "DIGITAL",
+        "t2": "6 MIN READ",
+        "t3": "Building products customers come back to"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": null,
+        "a2": "assets/images/photo-1454165804606-c3d57bc86b40-900.jpg",
+        "a3": "",
+        "t1": "PAID MEDIA",
+        "t2": "6 MIN READ",
+        "t3": "The hidden cost of slow decisions"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1432888498266-38ffec3eaf0a-900.jpg",
+        "a3": "",
+        "t1": "GROWTH",
+        "t2": "6 MIN READ",
+        "t3": "What good marketing reporting looks like"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.16s;",
+        "a2": "assets/images/photo-1533750349088-cd871a92f312-900.jpg",
+        "a3": "",
+        "t1": "BRAND",
+        "t2": "6 MIN READ",
+        "t3": "Naming a company: a practical guide"
+       },
+       {
+        "a1": "/blog/__first_post__",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1460925895917-afdab827c52f-900.jpg",
+        "a3": "",
+        "t1": "STRATEGY",
+        "t2": "6 MIN READ",
+        "t3": "Five questions to ask before entering a new market"
+       }
+      ]
+     }
+    },
+    {
+     "type": "cta-section-3",
+     "content": {
+      "v1": null,
+      "t1": "START A PROJECT",
+      "t2": "Let’s build what’s",
+      "t3": "next.",
+      "t4": "Tell us your growth goals. A marketing lead will reply within one business day.",
+      "a1": "/contact",
+      "t5": "Start a project",
+      "a2": "mailto:hello@northvale.co",
+      "t6": "hello@northvale.co"
+     }
+    }
+   ]
+  },
+  {
+   "key": "contact",
+   "slug": "contact",
+   "title": "Contact",
+   "meta_title": "Home 02 – Contact | Northvale – Business & Digital Marketing Agency",
+   "meta_description": "Northvale is a digital marketing and business agency offering SEO, paid media, social media, content and analytics services that help brands grow.",
+   "og_image": "https://northvale.co/assets/images/photo-1557804506-669a67965ba0-1200x630.jpg",
+   "sections": [
+    {
+     "type": "page-header-section",
+     "content": {
+      "a1": "/",
+      "t1": "HOME",
+      "t2": "/ CONTACT",
+      "t3": "NORTHVALE · DIGITAL MARKETING",
+      "t4": "Let’s start a",
+      "t5": "conversation",
+      "t6": "Tell us about your project. We reply to every enquiry within one business day.",
+      "a2": "assets/images/photo-1553877522-43269d4ea984-1600.jpg",
+      "a3": ""
+     }
+    },
+    {
+     "type": "contact-form-section",
+     "content": {
+      "t1": "GET IN TOUCH",
+      "t2": "We would love",
+      "t3": "to hear from you.",
+      "g1": [
+       {
+        "a1": "mailto:hello@northvale.co",
+        "v1": "contact-form__span-3",
+        "t1": "EMAIL",
+        "t2": "hello@northvale.co"
+       },
+       {
+        "a1": "tel:+12126205682",
+        "v1": "contact-form__span-6",
+        "t1": "PHONE",
+        "t2": "+1 212 620 5682"
+       },
+       {
+        "a1": "#offices",
+        "v1": "contact-form__span-7",
+        "t1": "AGENCY",
+        "t2": "350 Park Avenue, New York"
+       },
+       {
+        "a1": "#offices",
+        "v1": "contact-form__span-8",
+        "t1": "HOURS",
+        "t2": "Mon–Fri, 9:00–18:00 ET"
+       }
+      ],
+      "t4": "Send us a message",
+      "g2": [
+       {
+        "t1": "FULL NAME *",
+        "v1": "text",
+        "a1": "Jane Cooper"
+       },
+       {
+        "t1": "WORK EMAIL *",
+        "v1": "email",
+        "a1": "jane@company.com"
+       },
+       {
+        "t1": "COMPANY",
+        "v1": "text",
+        "a1": "Company Inc."
+       },
+       {
+        "t1": "PHONE",
+        "v1": "tel",
+        "a1": "+1 555 000 0000"
+       }
+      ],
+      "t5": "SERVICE",
+      "g3": [
+       {
+        "t1": "SEO & organic growth"
+       },
+       {
+        "t1": "Paid media"
+       },
+       {
+        "t1": "Social media marketing"
+       },
+       {
+        "t1": "Content marketing"
+       },
+       {
+        "t1": "Email & CRM"
+       },
+       {
+        "t1": "Analytics & CRO"
+       }
+      ],
+      "t6": "HOW CAN WE HELP? *",
+      "a1": "A few lines about your project, timeline and goals",
+      "t7": "Send message"
+     }
+    },
+    {
+     "type": "offices-section",
+     "content": {
+      "t1": "OUR OFFICES",
+      "t2": "Three cities,",
+      "t3": "one team.",
+      "g1": [
+       {
+        "a1": "tel:+12126205682",
+        "v1": "--nv-d: 0.24s;",
+        "a2": "assets/images/photo-1611162616305-c69b3fa7fbe0-900.jpg",
+        "a3": "",
+        "t1": "NEW YORK",
+        "t2": "350 Park Avenue, 14th Floor, NY 10022",
+        "t3": "+1 212 620 5682"
+       },
+       {
+        "a1": "tel:+442079460321",
+        "v1": null,
+        "a2": "assets/images/photo-1553877522-43269d4ea984-900.jpg",
+        "a3": "",
+        "t1": "LONDON",
+        "t2": "1 Finsbury Avenue, London EC2M 2PF",
+        "t3": "+44 20 7946 0321"
+       },
+       {
+        "a1": "tel:+6568124400",
+        "v1": "--nv-d: 0.08s;",
+        "a2": "assets/images/photo-1600880292203-757bb62b4baf-900.jpg",
+        "a3": "",
+        "t1": "SINGAPORE",
+        "t2": "8 Marina View, Asia Square Tower 1",
+        "t3": "+65 6812 4400"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

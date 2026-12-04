@@ -1,0 +1,36 @@
+{
+ "label": "Article header block",
+ "id": null,
+ "pages": [
+  "post"
+ ],
+ "fields": [
+  {
+   "k": "a1",
+   "kind": "image",
+   "label": "Image",
+   "tag": "img"
+  },
+  {
+   "k": "a2",
+   "kind": "alt",
+   "label": "Image alt text",
+   "tag": "img"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Text",
+     "tag": "span"
+    }
+   ],
+   "min": 0
+  }
+ ]
+}

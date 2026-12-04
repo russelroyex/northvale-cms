@@ -1,0 +1,115 @@
+{
+ "label": "Footer",
+ "fields": [
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Text",
+     "tag": "span"
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "a1",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t3",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "g2",
+   "kind": "group",
+   "label": "Links",
+   "hidden": true,
+   "fields": [],
+   "min": 0
+  },
+  {
+   "k": "g3",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Label",
+     "tag": "span"
+    },
+    {
+     "k": "g1",
+     "kind": "group",
+     "label": "Links",
+     "hidden": false,
+     "fields": [
+      {
+       "k": "a1",
+       "kind": "link",
+       "label": "Link URL",
+       "tag": "a"
+      },
+      {
+       "k": "t1",
+       "kind": "text",
+       "label": "Button text",
+       "tag": "a"
+      }
+     ],
+     "min": 0
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "g4",
+   "kind": "group",
+   "label": "Links",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "a1",
+     "kind": "link",
+     "label": "Link URL",
+     "tag": "a"
+    },
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "a"
+    }
+   ],
+   "min": 0
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+<section class="team-section" data-screen-label="Team" id="team">
+<div class="team__div">
+<div class="team__div-2 nv-reveal" data-reveal="" style="--nv-d: 0.16s;"><div class="team__div-3"><span class="team__span"></span>{{ $c['t1'] ?? '' }}</div><h2 class="team__h2">{{ $c['t2'] ?? '' }} <span class="team__span-2">{{ $c['t3'] ?? '' }}</span></h2></div>
+<div class="team__div-4" data-r="rdfa6d9e" style="grid-template-columns: repeat(4, minmax(0px, 1fr));">@foreach(($c['g1'] ?? []) as $g1)<div class="team__div-5 nv-reveal" data-reveal="" @if(isset($g1['v1']))style="{{ $g1['v1'] }}"@endif><img alt="{{ $g1['a2'] ?? '' }}" class="team__img" src="{{ $g1['a1'] ?? '' }}"/><div class="team__div-6"></div><div class="team__div-7"><div><div class="team__div-8">{{ $g1['t1'] ?? '' }}</div><div class="team__div-9">{{ $g1['t2'] ?? '' }}</div></div><div class="team__div-10">@foreach(($g1['g1'] ?? []) as $g2)<a aria-label="{{ $g2['v1'] ?? '' }}" class="team__a" href="#"><span class="{{ $g2['v2'] ?? '' }}"></span></a>@endforeach</div></div></div>@endforeach</div>
+</div></section>

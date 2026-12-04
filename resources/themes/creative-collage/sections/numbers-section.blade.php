@@ -1,0 +1,2 @@
+<section class="numbers-section" data-screen-label="Numbers" id="numbers">
+<div class="numbers__div" data-r="rdfa6d9e" style="grid-template-columns: repeat(4, minmax(0px, 1fr));">@foreach(($c['g1'] ?? []) as $g1)<div class="numbers__div-2 nv-reveal" data-reveal="" @if(isset($g1['v1']))style="{{ $g1['v1'] }}"@endif><span class="{{ $g1['v2'] ?? '' }}"><span class="{{ $g1['v3'] ?? '' }}"></span></span><div><div class="numbers__div-3">{{ $g1['t1'] ?? '' }}</div><div class="numbers__div-4">{{ $g1['t2'] ?? '' }}</div></div></div>@endforeach</div></section>

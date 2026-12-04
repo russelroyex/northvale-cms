@@ -1,0 +1,30 @@
+{
+ "label": "Numbers",
+ "id": "numbers",
+ "pages": [
+  "about"
+ ],
+ "fields": [
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Number",
+     "tag": "div"
+    },
+    {
+     "k": "t2",
+     "kind": "text",
+     "label": "Label",
+     "tag": "div"
+    }
+   ],
+   "min": 0
+  }
+ ]
+}

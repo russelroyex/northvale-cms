@@ -1,0 +1,140 @@
+{
+ "label": "Footer",
+ "fields": [
+  {
+   "k": "t1",
+   "kind": "text",
+   "label": "Heading",
+   "tag": "h2"
+  },
+  {
+   "k": "t2",
+   "kind": "text",
+   "label": "Heading (highlighted part)",
+   "tag": "span"
+  },
+  {
+   "k": "t3",
+   "kind": "textarea",
+   "label": "Paragraph",
+   "tag": "p"
+  },
+  {
+   "k": "a1",
+   "kind": "placeholder",
+   "label": "Placeholder",
+   "tag": "input"
+  },
+  {
+   "k": "t4",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "button"
+  },
+  {
+   "k": "t5",
+   "kind": "text",
+   "label": "Label",
+   "tag": "span"
+  },
+  {
+   "k": "a2",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t6",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "a3",
+   "kind": "link",
+   "label": "Link URL",
+   "tag": "a"
+  },
+  {
+   "k": "t7",
+   "kind": "text",
+   "label": "Button text",
+   "tag": "a"
+  },
+  {
+   "k": "t8",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "t9",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "g1",
+   "kind": "group",
+   "label": "Items",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Label",
+     "tag": "span"
+    },
+    {
+     "k": "g1",
+     "kind": "group",
+     "label": "Links",
+     "hidden": false,
+     "fields": [
+      {
+       "k": "a1",
+       "kind": "link",
+       "label": "Link URL",
+       "tag": "a"
+      },
+      {
+       "k": "t1",
+       "kind": "text",
+       "label": "Button text",
+       "tag": "a"
+      }
+     ],
+     "min": 0
+    }
+   ],
+   "min": 0
+  },
+  {
+   "k": "t10",
+   "kind": "text",
+   "label": "Text",
+   "tag": "span"
+  },
+  {
+   "k": "g2",
+   "kind": "group",
+   "label": "Links",
+   "hidden": false,
+   "fields": [
+    {
+     "k": "a1",
+     "kind": "link",
+     "label": "Link URL",
+     "tag": "a"
+    },
+    {
+     "k": "t1",
+     "kind": "text",
+     "label": "Button text",
+     "tag": "a"
+    }
+   ],
+   "min": 0
+  }
+ ]
+}
